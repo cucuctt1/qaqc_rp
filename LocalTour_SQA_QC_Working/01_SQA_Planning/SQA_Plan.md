@@ -1,0 +1,43 @@
+# KẾ HOẠCH ĐẢM BẢO CHẤT LƯỢNG PHẦN MỀM (SQA PLAN) — LOCALTOUR
+
+| Thuộc tính | Giá trị |
+| --- | --- |
+| Mã tài liệu | SUPPLEMENT_SQA_Plan_v1.0 |
+| Phiên bản / Ngày | 1.0 — 2026-12-02 |
+| Trạng thái | Khung SQA hồi tố & bổ sung (Retrospective + Proposed SQA Framework) |
+| Phụ trách | QA/QC Agent (hỗ trợ Hồ Duy Hải, Đỗ Sơn Thành) |
+| Baseline tham chiếu | SRS v1.2 (US-01–US-39, FR-01–FR-36, NFR-01–NFR-10), Repo `LocalTour_Project` @ `c3859d5` (nhánh QA `cd46c1f`), Drive 64 tệp |
+
+> **Lưu ý liêm chính (Evidence Integrity):** Hồ sơ lịch sử của dự án không có tài liệu SQA Plan chính thức trong quá trình phát triển Sprint 1–6. Tài liệu này phân tách rõ hoạt động **đã diễn ra trong lịch sử**, hoạt động **kiểm chứng bổ sung ngày 2026-12-02**, và quy trình **đề xuất** cho các đợt tiếp theo.
+
+## 1. Mục đích và chính sách chất lượng
+Thiết lập khung đảm bảo chất lượng (QA — định hướng quy trình) và kiểm soát chất lượng (QC — định hướng sản phẩm) thống nhất cho LocalTour nhằm:
+- Đảm bảo mọi yêu cầu trong SRS v1.2 được truy vết hai chiều đến thiết kế, mã nguồn, cơ sở dữ liệu, Test Case và UAT.
+- Ngăn ngừa lỗi lặp lại về phân quyền, bảo mật, lệch múi giờ, và không nhất quán tài liệu.
+- Tách biệt rạch ròi: **Verification** (kiểm thử nội bộ/tự động), **Validation** (UAT độc lập của PCG) và **Nghiệm thu chính thức**.
+
+## 2. Tổng quan sản phẩm và kiến trúc đã kiểm chứng
+- **Ứng dụng:** PHP 8.2+ thuần, MVC tự xây, không dùng Composer/framework (`44` controller, `36` model, `12` service, `67` view, `152` route: `73 GET`, `79 POST`).
+- **Cơ sở dữ liệu:** MariaDB/MySQL (`utf8mb4`), `42` script đánh số (`01`–`42`) + `db_localtour.sql`, gồm **40 bảng** và **184 stored procedure**. 100% truy cập dữ liệu qua `Core\Database::call()` có tham số và whitelist tên procedure.
+- **Tích hợp:** VNPay sandbox (HMAC-SHA512), VietQR (đối chiếu thủ công), Leaflet/Overpass API, Google OAuth 2.0 (tùy chọn).
+
+## 3. Phân định QA vs QC và bản đồ hoạt động theo giai đoạn
+
+| Hoạt động | Phân loại | Tình trạng thực tế | Vai trò phụ trách | Đầu vào / Đầu ra | Minh chứng hiện có |
+| --- | --- | --- | --- | --- | --- |
+| Rà soát SRS, Backlog, CR1/CR2 | QA (Review) | Thực hiện lịch sử + Rà soát bổ sung 02/12 | BA/QA (Hải, Thành) | SRS v1.2 / `Requirements_Review_Record.md` | SRS v1.2 (lưu ý thiếu chữ ký CR2: NC-01) |
+| Kiểm tra tĩnh cú pháp PHP, SQL trực tiếp, CSRF, bí mật | QA/QC (Static) | Thực hiện bổ sung 2026-12-02 | QA/QC Agent | 182 tệp PHP / `results.json` | 182/182 `php -l` OK; 0 SQL trực tiếp; 78/78 web POST có CSRF |
+| Kiểm thử đơn vị (VNPay, VietQR, Helpers, Router, Guard) | QC (Unit Auto) | Thực hiện bổ sung 2026-12-02 | QA/QC Agent | `tests/automated/run.php` / `junit.xml` | 19/19 Pass (70 assertions), 1 DB integration SKIP |
+| Kiểm thử hệ thống & tích hợp Sprint 3–5 | QC (System/Int) | Đã thực hiện lịch sử (26/10–11/11) | Nhóm LocalTour | `TC-LT-01`–`TC-LT-118` / `Test Documentation.xlsx` | Sprint 3 (43/43), Sprint 4 (42/42), Sprint 5 (45/45) |
+| Chạy thử nội bộ trước UAT (13–15/11) | QC (Pre-UAT) | Đã thực hiện lịch sử | Nhóm LocalTour | `UAT-01`–`UAT-64` / Bảng C.2 | 64/64 (53 Đạt + 11 Đạt*); repo thiếu bảng từng ca |
+| UAT độc lập (19/11) | Validation (UAT) | Đã thực hiện lịch sử (chưa chạy lại) | Nhóm PCG | Trang demo / Báo cáo UAT PCG | 28 Đạt, 32 Một phần, 2 Fail, 2 Blocked |
+| Kiểm toán cấu hình & nhất quán tài liệu | QA (Audit) | Thực hiện bổ sung 2026-12-02 | QA/QC Agent | 64 tệp Drive + 399 tệp Repo / `Consistency_Register.xlsx` | Phát hiện 11 chênh lệch (CON-01–CON-11) & 4 NC |
+| Kiểm thử tải JMeter / Selenium UI chụp ảnh / SonarQube | QC (Tool-based) | **Tạm dừng** chờ chỉ thị chụp ảnh | QA/Dev | Postman/JMeter specs đã chuẩn bị | Chưa thực thi |
+
+## 4. Tiêu chuẩn, Quản lý cấu hình và Quản lý lỗi
+- **Chuẩn tham chiếu:** ISO/IEC/IEEE 29119-2/3, ISO/IEC 25010 (chỉ áp dụng đặc tính đo được), ISTQB CTFL v4.0.1.
+- **Quản lý cấu hình:** Không sửa trực tiếp nhánh `main` hay tệp baseline Drive; mọi bổ sung đi qua nhánh riêng (`qa/sqa-qc-completion`) và `03_Change_Log.xlsx`.
+- **Quản lý lỗi & Nonconformance:** Phân biệt lỗi sản phẩm (`DEF-01`–`DEF-21` trong `Defect_Register.xlsx`) với điểm không phù hợp quy trình/hồ sơ (`NC-01`–`NC-04` trong `Nonconformance_Register.xlsx`).
+
+## 5. Điều kiện vào / ra và giới hạn
+Chi tiết 32 tiêu chí vào/ra áp dụng theo `qa-qc-test-completion.md` và được đánh giá tại `06_Final_Audit/Report_Readiness_Checklist.xlsx`.

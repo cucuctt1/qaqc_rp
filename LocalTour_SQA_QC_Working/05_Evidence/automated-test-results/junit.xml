@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="LocalTour Automated Suite" tests="20" failures="0" skipped="1" time="0.2116">
+  <testcase classname="VnpayGatewayUnit" name="enabled_requires_all_config_fields" time="0.0031"></testcase>
+  <testcase classname="VnpayGatewayUnit" name="paymentUrl_signs_and_verifies_roundtrip" time="0.0002"></testcase>
+  <testcase classname="VnpayGatewayUnit" name="paymentUrl_clamps_expiry_to_hold_deadline" time="0.0000"></testcase>
+  <testcase classname="VnpayGatewayUnit" name="verify_rejects_tampered_amount_or_tmn_or_missing_hash" time="0.0000"></testcase>
+  <testcase classname="VnpayGatewayUnit" name="message_maps_known_and_unknown_codes" time="0.0000"></testcase>
+  <testcase classname="VietQrUnit" name="enabled_validates_bank_id_and_account_format" time="0.0010"></testcase>
+  <testcase classname="VietQrUnit" name="imageUrl_encodes_amount_reference_and_account" time="0.0000"></testcase>
+  <testcase classname="HelpersAndSecurityUnit" name="e_escapes_xss_payloads" time="0.0001"></testcase>
+  <testcase classname="HelpersAndSecurityUnit" name="safe_next_path_blocks_open_redirects" time="0.0000"></testcase>
+  <testcase classname="HelpersAndSecurityUnit" name="price_duration_rating_and_missing_formatting" time="0.0000"></testcase>
+  <testcase classname="HelpersAndSecurityUnit" name="cancellation_policy_lines_covers_boundaries" time="0.0000"></testcase>
+  <testcase classname="HelpersAndSecurityUnit" name="customer_booking_status_shows_reconciliation_label_for_vietqr" time="0.0000"></testcase>
+  <testcase classname="CoreGuardsUnit" name="database_rejects_invalid_or_injected_procedure_names" time="0.0008"></testcase>
+  <testcase classname="CoreGuardsUnit" name="router_pathFromUri_and_isApiPath" time="0.0008"></testcase>
+  <testcase classname="CoreGuardsUnit" name="env_loader_parses_temp_env_file_safely" time="0.0052"></testcase>
+  <testcase classname="StaticSecurityAndArchitecture" name="zero_direct_sql_queries_in_app_layer" time="0.0580"></testcase>
+  <testcase classname="StaticSecurityAndArchitecture" name="all_web_post_routes_enforce_csrf_except_external_webhook" time="0.0174"></testcase>
+  <testcase classname="StaticSecurityAndArchitecture" name="database_scripts_define_40_tables_and_184_procedures" time="0.0274"></testcase>
+  <testcase classname="StaticSecurityAndArchitecture" name="zero_hardcoded_secrets_in_src" time="0.0975"></testcase>
+  <testcase classname="DatabaseIntegration" name="disposable_db_connection_and_tour_list_procedure" time="0.0000">
+    <skipped message="LOCALTOUR_TEST_DB env var not set (MySQL port 3308 requires credentials; skipping to protect non-disposable DBs)"/>
+  </testcase>
+</testsuite>

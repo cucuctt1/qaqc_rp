@@ -1,0 +1,153 @@
+{
+    "executed_at": "2026-12-02T17:18:45+07:00",
+    "php_version": "8.4.0",
+    "os": "Windows 10.0",
+    "total": 20,
+    "passed": 19,
+    "failed": 0,
+    "skipped": 1,
+    "assertions": 70,
+    "duration_ms": 211.62,
+    "results": [
+        {
+            "suite": "VnpayGatewayUnit",
+            "name": "enabled_requires_all_config_fields",
+            "status": "PASS",
+            "time_ms": 3.12,
+            "message": ""
+        },
+        {
+            "suite": "VnpayGatewayUnit",
+            "name": "paymentUrl_signs_and_verifies_roundtrip",
+            "status": "PASS",
+            "time_ms": 0.16,
+            "message": ""
+        },
+        {
+            "suite": "VnpayGatewayUnit",
+            "name": "paymentUrl_clamps_expiry_to_hold_deadline",
+            "status": "PASS",
+            "time_ms": 0.02,
+            "message": ""
+        },
+        {
+            "suite": "VnpayGatewayUnit",
+            "name": "verify_rejects_tampered_amount_or_tmn_or_missing_hash",
+            "status": "PASS",
+            "time_ms": 0.03,
+            "message": ""
+        },
+        {
+            "suite": "VnpayGatewayUnit",
+            "name": "message_maps_known_and_unknown_codes",
+            "status": "PASS",
+            "time_ms": 0.01,
+            "message": ""
+        },
+        {
+            "suite": "VietQrUnit",
+            "name": "enabled_validates_bank_id_and_account_format",
+            "status": "PASS",
+            "time_ms": 0.99,
+            "message": ""
+        },
+        {
+            "suite": "VietQrUnit",
+            "name": "imageUrl_encodes_amount_reference_and_account",
+            "status": "PASS",
+            "time_ms": 0.01,
+            "message": ""
+        },
+        {
+            "suite": "HelpersAndSecurityUnit",
+            "name": "e_escapes_xss_payloads",
+            "status": "PASS",
+            "time_ms": 0.06,
+            "message": ""
+        },
+        {
+            "suite": "HelpersAndSecurityUnit",
+            "name": "safe_next_path_blocks_open_redirects",
+            "status": "PASS",
+            "time_ms": 0.01,
+            "message": ""
+        },
+        {
+            "suite": "HelpersAndSecurityUnit",
+            "name": "price_duration_rating_and_missing_formatting",
+            "status": "PASS",
+            "time_ms": 0.02,
+            "message": ""
+        },
+        {
+            "suite": "HelpersAndSecurityUnit",
+            "name": "cancellation_policy_lines_covers_boundaries",
+            "status": "PASS",
+            "time_ms": 0.01,
+            "message": ""
+        },
+        {
+            "suite": "HelpersAndSecurityUnit",
+            "name": "customer_booking_status_shows_reconciliation_label_for_vietqr",
+            "status": "PASS",
+            "time_ms": 0.01,
+            "message": ""
+        },
+        {
+            "suite": "CoreGuardsUnit",
+            "name": "database_rejects_invalid_or_injected_procedure_names",
+            "status": "PASS",
+            "time_ms": 0.82,
+            "message": ""
+        },
+        {
+            "suite": "CoreGuardsUnit",
+            "name": "router_pathFromUri_and_isApiPath",
+            "status": "PASS",
+            "time_ms": 0.85,
+            "message": ""
+        },
+        {
+            "suite": "CoreGuardsUnit",
+            "name": "env_loader_parses_temp_env_file_safely",
+            "status": "PASS",
+            "time_ms": 5.24,
+            "message": ""
+        },
+        {
+            "suite": "StaticSecurityAndArchitecture",
+            "name": "zero_direct_sql_queries_in_app_layer",
+            "status": "PASS",
+            "time_ms": 57.95,
+            "message": ""
+        },
+        {
+            "suite": "StaticSecurityAndArchitecture",
+            "name": "all_web_post_routes_enforce_csrf_except_external_webhook",
+            "status": "PASS",
+            "time_ms": 17.35,
+            "message": ""
+        },
+        {
+            "suite": "StaticSecurityAndArchitecture",
+            "name": "database_scripts_define_40_tables_and_184_procedures",
+            "status": "PASS",
+            "time_ms": 27.43,
+            "message": ""
+        },
+        {
+            "suite": "StaticSecurityAndArchitecture",
+            "name": "zero_hardcoded_secrets_in_src",
+            "status": "PASS",
+            "time_ms": 97.52,
+            "message": ""
+        },
+        {
+            "suite": "DatabaseIntegration",
+            "name": "disposable_db_connection_and_tour_list_procedure",
+            "status": "SKIP",
+            "time_ms": 0.01,
+            "message": "LOCALTOUR_TEST_DB env var not set (MySQL port 3308 requires credentials; skipping to protect non-disposable DBs)"
+        }
+    ]
+}

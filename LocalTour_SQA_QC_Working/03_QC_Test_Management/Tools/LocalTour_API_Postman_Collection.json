@@ -1,0 +1,226 @@
+{
+  "info": {
+    "name": "LocalTour API QA Collection (Postman CLI Ready)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection kiem thu API LocalTour danh cho Postman CLI (postman-cli@1.96.0). Dung bien {{base_url}}, khong luu bi mat."
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8088"
+    },
+    {
+      "key": "tour_id",
+      "value": "c0000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "item": [
+    {
+      "name": "GET /api/tours (Catalog List - FR-01)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/tours"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('JSON response with success=true', () => {",
+              "  const j = pm.response.json();",
+              "  pm.expect(j).to.have.property('success', true);",
+              "  pm.expect(j).to.have.property('data');",
+              "});",
+              "pm.test('Response time < 3000ms (NFR-03)', () => pm.expect(pm.response.responseTime).to.be.below(3000));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /api/tours?price_min=900000&price_max=500000 (Invalid Filter 422 - FR-06)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/tours?price_min=900000&price_max=500000"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 400 or 422 on invalid price range', () => pm.expect(pm.response.code).to.be.oneOf([400, 422]));",
+              "pm.test('JSON error payload has success=false', () => {",
+              "  const j = pm.response.json();",
+              "  pm.expect(j).to.have.property('success', false);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /api/destinations (FR-01)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/destinations"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('JSON has success=true and data array', () => {",
+              "  const j = pm.response.json();",
+              "  pm.expect(j).to.have.property('success', true);",
+              "  pm.expect(j.data).to.be.an('array');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /api/categories (FR-01)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/categories"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('JSON has success=true and data array', () => {",
+              "  const j = pm.response.json();",
+              "  pm.expect(j).to.have.property('success', true);",
+              "  pm.expect(j.data).to.be.an('array');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /api/tours/{{tour_id}} (Tour Detail - FR-02)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/tours/{{tour_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200 or 404 (valid UUID lookup)', () => pm.expect(pm.response.code).to.be.oneOf([200, 404]));",
+              "pm.test('Response is valid JSON', () => pm.response.to.be.json);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /api/tours/invalid-uuid (400 Bad Request - NFR-06)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/tours/invalid-uuid"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 400 or 404 on malformed UUID', () => pm.expect(pm.response.code).to.be.oneOf([400, 404, 422]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /api/compare?ids={{tour_id}} (422 <2 tours - FR-15)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/compare?ids={{tour_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 400 or 422 when <2 tours compared', () => pm.expect(pm.response.code).to.be.oneOf([400, 422]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /api/tours/{{tour_id}}/comments (FR-34)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/tours/{{tour_id}}/comments"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200 or 404', () => pm.expect(pm.response.code).to.be.oneOf([200, 404]));",
+              "pm.test('Response is JSON', () => pm.response.to.be.json);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST /api/tours/{{tour_id}}/like (No Auth -> 401 - NFR-04)",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/api/tours/{{tour_id}}/like"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Unauthenticated POST rejected (401/403)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET /admin (Unauthenticated -> 303 Redirect or Login Page - NFR-04)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/admin"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Unauthenticated /admin protected (302/303/401/403 or login redirect 200)', () => {",
+              "  pm.expect(pm.response.code).to.be.oneOf([200, 302, 303, 401, 403]);",
+              "  if (pm.response.code === 200) {",
+              "    pm.expect(pm.response.text().toLowerCase()).to.include('login');",
+              "  }",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

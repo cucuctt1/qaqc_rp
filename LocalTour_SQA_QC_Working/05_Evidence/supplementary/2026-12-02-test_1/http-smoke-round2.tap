@@ -1,0 +1,63 @@
+TAP version 13
+# Subtest: Tour list renders the catalog
+ok 1 - Tour list renders the catalog
+  ---
+  duration_ms: 78.001
+  type: 'test'
+  ...
+# Subtest: Seeded tour detail renders the tour heading
+ok 2 - Seeded tour detail renders the tour heading
+  ---
+  duration_ms: 39.1929
+  type: 'test'
+  ...
+# Subtest: Unknown tour returns 404
+ok 3 - Unknown tour returns 404
+  ---
+  duration_ms: 18.9305
+  type: 'test'
+  ...
+# Subtest: Guest is redirected from the admin dashboard
+ok 4 - Guest is redirected from the admin dashboard
+  ---
+  duration_ms: 12.0002
+  type: 'test'
+  ...
+# Subtest: QA admin can sign in and open the dashboard
+not ok 5 - QA admin can sign in and open the dashboard
+  ---
+  duration_ms: 87.2956
+  type: 'test'
+  location: 'C:\\Users\\phong\\OneDrive\\lập trình\\Project\\qaqc_rp\\LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\local_http_smoke.mjs:41:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    401 !== 422
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 422
+  actual: 401
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_http_smoke.mjs:56:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: Customer registration, booking, hold, and duplicate submission
+ok 6 - Customer registration, booking, hold, and duplicate submission
+  ---
+  duration_ms: 219.3252
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 5
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 525.1111

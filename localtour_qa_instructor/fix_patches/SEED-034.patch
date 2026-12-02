@@ -1,0 +1,39 @@
+--- a/src/app/controllers/AdminPayoutController.php
++++ b/src/app/controllers/AdminPayoutController.php
+@@ -149,36 +149,6 @@
+         };
+     }
+ 
+-    private function classifyPayoutDisplayState(string $status, bool $verified, bool $hasBank, int $amount, bool $hasRefund): string
+-    {
+-        if ($status === 'paid') {
+-            if ($amount > 0) {
+-                if ($hasRefund) {
+-                    return 'paid_refunded';
+-                } else {
+-                    return 'paid_clean';
+-                }
+-            } else {
+-                return 'paid_zero';
+-            }
+-        } elseif ($status === 'pending') {
+-            if ($hasBank) {
+-                if ($verified) {
+-                    if ($hasRefund) {
+-                        return 'pending_refund';
+-                    } else {
+-                        return $amount > 0 ? 'ready' : 'zero';
+-                    }
+-                } else {
+-                    return 'unverified';
+-                }
+-            } else {
+-                return 'missing_bank';
+-            }
+-        }
+-        return 'other';
+-    }
+-
+     /** @return array<string, mixed> */
+     private function findOrFail(string $id): array
+     {

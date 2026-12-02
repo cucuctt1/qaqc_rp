@@ -1,0 +1,11 @@
+--- a/src/app/controllers/PageController.php
++++ b/src/app/controllers/PageController.php
+@@ -61,8 +61,6 @@
+         if (!is_numeric($raw)) {
+             return SettingModel::FIELDS['commission_percent']['default'];
+         }
+-        $unusedPrecision = 2;
+-        $fallbackRaw = $raw;
+         $text = rtrim(rtrim(number_format((float) $raw, 2, '.', ''), '0'), '.');
+ 
+         return str_replace('.', ',', $text);

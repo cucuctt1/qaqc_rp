@@ -1,0 +1,144 @@
+4:     ok 1 - one above capacity is refused; booking exactly the remaining seats succeeds
+9:     ok 2 - two separate PHP workers compete for the last seat
+14: ok 1 - TC-08: real bookings at capacity, above capacity, and two requests for the last seat
+22:     not ok 1 - TC-25: pending provider is blocked, approved provider can sign in, and customer role is separate
+25:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:199:19'
+27:       error: |-
+212:       expected:
+213:       actual: |-
+512: not ok 2 - TC-25â€“TC-26 follow-up: provider account states and tour approval lifecycle
+515:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:179:1'
+517:   error: '1 subtest failed'
+522:     ok 1 - Provider 1 sees its own records in both lists
+527:     ok 2 - Provider 1 has no access to the other fixture or admin portal
+532:     not ok 3 - TC-27: provider 1 sees only the permitted booking fields and read-only controls
+535:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:339:23'
+537:       error: |-
+628:       expected:
+629:       actual: |-
+725:     ok 4 - Provider 2 sees its own records in both lists
+730:     ok 5 - Provider 2 has no access to the other fixture or admin portal
+735:     not ok 6 - TC-27: provider 2 sees only the permitted booking fields and read-only controls
+738:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:339:23'
+740:       error: |-
+822:       expected:
+823:       actual: |-
+910:     ok 7 - TC-26: owner can create and discard a revision of an approved tour
+915: not ok 3 - TC-25â€“TC-27: seeded providers sign in and see only their own tours and orders
+918:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:289:1'
+920:   error: '2 subtests failed'
+925:     not ok 1 - TC-13: sweep preserves live and reconciling orders, and releases an expired hold once
+928:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:440:19'
+930:       error: 'Command failed: C:\\xampp\\php\\php.exe d:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\LocalTour_Project\\src\\scripts\\expire_holds.php'
+945:     ok 2 - TC-23: only a legacy pending booking offers confirmation of seat and price
+950:     not ok 3 - TC-24: cancellation requires a reason and records it before releasing an unpaid hold
+953:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:485:19'
+955:       error: |-
+1143:       expected:
+1144:       actual: |-
+1436:     ok 4 - TC-24: cancelling a paid synthetic order creates exactly one refund request
+1441: not ok 4 - TC-13/TC-23/TC-24: order expiry and administrative cancellation
+1444:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:406:1'
+1446:   error: '2 subtests failed'
+1451: not ok 5 - TC-15: public review list and score use approved reviews only
+1454:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:521:1'
+1456:   error: 'false == true'
+1459:   expected: true
+1460:   actual: false
+1469: not ok 6 - TC-16: customer registration, password boundaries, login and logout session checks
+1472:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:558:1'
+1474:   error: '7-character password is rejected'
+1477:   expected: true
+1478:   actual: false
+1487: ok 7 - TC-29: admin settings validate boundaries, update booking rules and preserve audit history
+1494:     ok 1 - TC-31: setting the same like twice is idempotent and count resets after removal
+1499:     ok 2 - TC-32: saved tours are visible only in the owner list and can be removed
+1504:     not ok 3 - TC-34: comment length, rate limit, ownership and totals
+1507:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:751:19'
+1509:       error: |-
+1516:       expected: 201
+1517:       actual: 422
+1529:     ok 4 - TC-35: admin hide/show requires a reason and updates public count and audit
+1534: not ok 8 - Batch TC-31/32/34/35: likes, personal saves and comment moderation
+1537:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:705:1'
+1539:   error: '1 subtest failed'
+1544:     not ok 1 - TC-36: validates boundaries and eligibility, and edits one pending review
+1547:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:823:19'
+1549:       error: 'false == true'
+1552:       expected: true
+1553:       actual: false
+1564:     not ok 2 - TC-37: rejects with a reason, requires resubmission, approves and removes
+1567:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:844:19'
+1569:       error: |-
+1576:       expected:
+1577:       actual: ''
+1591: not ok 9 - Batch TC-36/37: customer rating and administrator moderation lifecycle
+1594:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:790:1'
+1596:   error: '2 subtests failed'
+1601:     ok 1 - TC-01: public catalog matches eligible tour records and their summaries
+1606:     ok 2 - TC-02: detail matches the selected tour and omits unavailable optional data
+1611:     ok 3 - TC-30: date, price, duration and language filters apply and invalid ranges are rejected
+1616:     not ok 4 - TC-39: help and terms are public and render the operating information
+1619:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:914:19'
+1621:       error: |-
+1628:       expected: true
+1629:       actual: false
+1640: not ok 10 - Batch TC-01/02/30/39: public catalog, tour detail, advanced filters and help pages
+1643:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:869:1'
+1645:   error: '1 subtest failed'
+1650:     not ok 1 - TC-17: customer total and active/locked counts exclude non-customers
+1653:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:934:19'
+1655:       error: |-
+1662:       expected: true
+1663:       actual: false
+1677:     not ok 2 - TC-18: tour counts by state match eligible main/revision counts
+1680:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:939:19'
+1682:       error: |-
+1689:       expected: true
+1690:       actual: false
+1704:     not ok 3 - TC-19: all six order statuses and date-filtered day/month/year totals match
+1707:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:945:19'
+1709:       error: 'day'
+1712:       expected: true
+1713:       actual: false
+1727:     not ok 4 - TC-20: revenue is paid gross less completed refunds grouped by payment day
+1730:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:959:19'
+1732:       error: |-
+1739:       expected: true
+1740:       actual: false
+1754: not ok 11 - Batch TC-17/18/19/20: admin dashboard totals and date filters reconcile to MariaDB
+1757:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:924:1'
+1759:   error: '4 subtests failed'
+1764:     ok 1 - TC-07/46: admin edit validates the source and only a verified tour receives a verification date
+1769:     ok 2 - TC-21/47: only admin may approve, then a content edit affects only the target public tour
+1774:     not ok 3 - TC-31/32: provider cannot like and a saved tour remains removable after it is archived
+1777:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:1018:19'
+1779:       error: |-
+1786:       expected: true
+1787:       actual: false
+1798: not ok 12 - Batch TC-07/21/31/32/46/47: admin content and source metadata, owner rules and saved archived tours
+1801:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:968:1'
+1803:   error: '1 subtest failed'
+1807: not ok 13 - Batch TC-38: profile atomicity, avatar upload and password change
+1810:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:1037:1'
+1812:   error: |-
+1819:   expected: 303
+1820:   actual: 422
+1831:     not ok 1 - TC-05: one adult, one child, a per-group surcharge and a per-person add-on
+1834:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:1098:19'
+1836:       error: |-
+1843:       expected: true
+1854:     ok 2 - TC-06: packaged order starts awaiting payment with the offered price and hold
+1859:     not ok 3 - TC-09/12: refusing unpaid confirmation and recording one reconciled fixture payment
+1862:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:1135:19'
+1864:       error: |-
+1871:       expected: '1'
+1872:       actual: '0'
+1883:     not ok 4 - TC-14: customer change date and cancel with a recorded admin decision
+1886:       location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:1156:19'
+1888:       error: |-
+1896:       expected: 'confirmed'
+1897:       actual: 'awaiting_payment'
+1911: not ok 14 - Batch TC-05/06/09/12/14: group and package prices, local payment decisions and customer change requests
+1914:   location: 'd:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\scripts\\round1_http_db_qa.mjs:1085:1'
+1916:   error: '3 subtests failed'

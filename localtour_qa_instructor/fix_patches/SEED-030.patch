@@ -1,0 +1,14 @@
+--- a/src/app/controllers/TourSocialController.php
++++ b/src/app/controllers/TourSocialController.php
+@@ -63,10 +63,7 @@
+ 
+         $user = Auth::user();
+         $viewer = $user === null ? 'guest' : ($user['role'] === 'customer' ? 'customer' : 'other');
+-        $states = [];
+-        foreach (array_keys($ids) as $singleId) {
+-            $states += $this->social->states($viewer === 'customer' ? $user['user_id'] : null, [$singleId]);
+-        }
++        $states = $this->social->states($viewer === 'customer' ? $user['user_id'] : null, array_keys($ids));
+ 
+         // (object): không có tour nào vẫn trả {} chứ không phải [].
+         $this->json(true, '', ['viewer' => $viewer, 'tours' => (object) $states]);

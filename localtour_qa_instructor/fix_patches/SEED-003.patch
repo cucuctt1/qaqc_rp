@@ -1,0 +1,11 @@
+--- a/src/app/controllers/CompareController.php
++++ b/src/app/controllers/CompareController.php
+@@ -60,7 +60,7 @@
+     public function apiIndex(): void
+     {
+         [$ids] = $this->requestedIds();
+-        if (count($ids) >= CompareModel::MAX_TOURS) {
++        if (count($ids) > CompareModel::MAX_TOURS) {
+             $this->json(false, 'Chỉ so sánh tối đa ' . CompareModel::MAX_TOURS . ' tour.', ['max' => CompareModel::MAX_TOURS], 422);
+         }
+         if (count($ids) < CompareModel::MIN_TOURS) {

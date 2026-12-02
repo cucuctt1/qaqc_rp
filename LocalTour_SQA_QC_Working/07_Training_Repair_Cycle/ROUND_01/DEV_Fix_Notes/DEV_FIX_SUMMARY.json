@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0.0",
+  "round": "ROUND_01",
+  "developer_run_number": 1,
+  "maximum_developer_runs": 3,
+  "submitted_at": "2026-12-02T23:40:00+07:00",
+  "target_repository": "localtour_project_recovery",
+  "baseline_commit": "b6e648c2364455c2515c4c5ee6498f82f8b35ea2",
+  "baseline_tag": "recovery-baseline",
+  "submitted_commit": "5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c",
+  "submitted_tag": "recovery-run-01",
+  "database_migration_required": false,
+  "qa_acceptance_claimed": false,
+  "summary_counts": {
+    "total_reported_defects": 12,
+    "fixed_retest_pending": 12,
+    "fixed_with_verification_blocker": 1,
+    "deferred": 0,
+    "cannot_reproduce": 0
+  },
+  "defects": [
+    {
+      "defect_id": "TRN-DEF-001",
+      "priority": "P1",
+      "severity": "High",
+      "commit": "e9be321",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/BookingController.php",
+        "src/public/assets/js/booking.js"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-001.md",
+      "developer_verification": "PASS (Selenium Chrome Headless + Screenshot AFTER_TRN-DEF-001_booking_per_person_addon.png)"
+    },
+    {
+      "defect_id": "TRN-DEF-002",
+      "priority": "P1",
+      "severity": "High",
+      "commit": "5c05489",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/ScheduleController.php",
+        "src/app/controllers/BookingController.php",
+        "src/public/assets/js/tour-detail.js",
+        "src/public/assets/js/booking.js"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-002.md",
+      "developer_verification": "PASS (Postman 29/29 + HTTP boundary N=50 vs N=51 -> 422 in after_trn_def_002_passenger_boundary.log)"
+    },
+    {
+      "defect_id": "TRN-DEF-003",
+      "priority": "P1",
+      "severity": "High",
+      "commit": "539dfdb",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/CompareController.php",
+        "src/public/assets/js/compare.js"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-003.md",
+      "developer_verification": "PASS (Postman 29/29 + Selenium Chrome Headless + Screenshot AFTER_TRN-DEF-003_compare_3_of_3.png)"
+    },
+    {
+      "defect_id": "TRN-DEF-004",
+      "priority": "P1",
+      "severity": "High",
+      "commit": "0861105",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/AdminChangeRequestController.php"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-004.md",
+      "developer_verification": "PASS (Node HTTP/DB: refund=100% paid -> 303, +1 VND -> 422)"
+    },
+    {
+      "defect_id": "TRN-DEF-005",
+      "priority": "P2",
+      "severity": "Medium",
+      "commit": "bf542ca",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/AdminDashboardController.php"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-005.md",
+      "developer_verification": "PASS (Selenium Chrome Headless + Screenshot AFTER_TRN-DEF-005_admin_stats_month_label.png)"
+    },
+    {
+      "defect_id": "TRN-DEF-006",
+      "priority": "P2",
+      "severity": "Medium",
+      "commit": "3a79a73",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/AdminSettingController.php"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-006.md",
+      "developer_verification": "PASS (Node HTTP/DB: commission_percent=100 -> 303, 100.01 -> 422, restored to 10)"
+    },
+    {
+      "defect_id": "TRN-DEF-007",
+      "priority": "P2",
+      "severity": "Medium",
+      "commit": "47b6a6a",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/TourListController.php",
+        "src/public/assets/js/tour-list.js"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-007.md",
+      "developer_verification": "PASS (Postman 29/29 + Selenium Chrome Headless + Screenshot AFTER_TRN-DEF-007_tour_list_date_and_badge.png)"
+    },
+    {
+      "defect_id": "TRN-DEF-008",
+      "priority": "P2",
+      "severity": "Medium",
+      "commit": "2674866",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/ReviewController.php"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-008.md",
+      "developer_verification": "PASS (Node HTTP/DB: 9-char review rejected / 0 rows, 10-char review accepted / 1 row)"
+    },
+    {
+      "defect_id": "TRN-DEF-009",
+      "priority": "P2",
+      "severity": "Medium",
+      "commit": "aa91c16",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/TourCommentController.php",
+        "src/public/assets/js/tour-comments.js"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-009.md",
+      "developer_verification": "PASS (Postman 29/29 + Node HTTP/DB: 1000-char CONTENT_MAX_LENGTH -> 201, 1001-char -> 422, has_more=false)",
+      "notes": "Both LocalTour_Project and localtour_project_legacy define TourCommentModel::CONTENT_MAX_LENGTH = 1000 (QA report mentioned 500); kept 1000 per reference ground truth."
+    },
+    {
+      "defect_id": "TRN-DEF-010",
+      "priority": "P2",
+      "severity": "Medium",
+      "commit": "cdc5829",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/TourSocialController.php",
+        "src/public/assets/js/tour-social.js"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-010.md",
+      "developer_verification": "PASS (Postman 29/29 + Selenium Chrome Headless + Screenshot AFTER_TRN-DEF-010_social_zero_like_hidden.png)"
+    },
+    {
+      "defect_id": "TRN-DEF-011",
+      "priority": "P1",
+      "severity": "High",
+      "commit": "5e5d677",
+      "developer_status": "Fixed — Retest Pending",
+      "files_changed": [
+        "src/app/controllers/TourListController.php",
+        "src/app/controllers/TourDetailController.php",
+        "src/app/controllers/TourCommentController.php",
+        "src/app/controllers/TourSocialController.php",
+        "src/app/controllers/CompareController.php",
+        "src/app/controllers/ScheduleController.php"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-011.md",
+      "developer_verification": "PASS (JMeter 5.6.3 10 VU x 5 loops: Avg 169.4 -> 22.1 ms [-87.0%], p95 322 -> 58 ms [-82.0%], 0.00% error)"
+    },
+    {
+      "defect_id": "TRN-DEF-012",
+      "priority": "P3",
+      "severity": "Low",
+      "commit": "5fb5ba6",
+      "developer_status": "Fixed — Retest Pending (SonarQube Verification Blocked)",
+      "files_changed": [
+        "src/app/controllers/AccountController.php",
+        "src/app/controllers/AdminBookingController.php",
+        "src/app/controllers/AdminCommentController.php",
+        "src/app/controllers/AdminPayoutController.php",
+        "src/app/controllers/AdminReviewController.php",
+        "src/app/controllers/AdminTourController.php",
+        "src/app/controllers/CustomerBookingController.php",
+        "src/app/controllers/HostTourController.php",
+        "src/app/controllers/PageController.php",
+        "src/public/assets/js/app.js"
+      ],
+      "fix_note": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/FIX_NOTES/TRN-DEF-012.md",
+      "developer_verification": "PARTIAL / BLOCKED (Manual static review + php -l 182/182 + regression PASS; SonarQube server stopped on port 9000 and sonar-scanner not in PATH)"
+    }
+  ],
+  "verification_metrics": {
+    "php_lint": {
+      "files_checked": 182,
+      "errors": 0
+    },
+    "php_automated_suite": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 1
+    },
+    "postman_round1_regression": {
+      "before_passed": 20,
+      "before_failed": 9,
+      "after_passed": 29,
+      "after_failed": 0
+    },
+    "postman_baseline_smoke": {
+      "after_passed": 17,
+      "after_failed": 0
+    },
+    "jmeter_10vu_5loops": {
+      "samples": 150,
+      "before_avg_ms": 169.4,
+      "after_avg_ms": 22.1,
+      "before_p50_ms": 161,
+      "after_p50_ms": 21,
+      "before_p95_ms": 322,
+      "after_p95_ms": 58,
+      "before_max_ms": 425,
+      "after_max_ms": 72,
+      "before_throughput_rps": 24.1,
+      "after_throughput_rps": 31.9,
+      "error_rate_percent": 0.0
+    },
+    "sonarqube_quality_gate": "BLOCKED"
+  },
+  "evidence_index_path": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/EVIDENCE_INDEX.csv",
+  "recommended_next_action": "Submit localtour_project_recovery commit 5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c (tag recovery-run-01) to independent QA/QC department for Round 2 retest and regression verification."
+}

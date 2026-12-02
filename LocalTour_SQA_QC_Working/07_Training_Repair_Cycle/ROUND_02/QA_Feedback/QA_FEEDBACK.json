@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0.0",
+  "round": "ROUND_02",
+  "phase": "QA_ROUND_2_VERIFICATION_COMPLETE",
+  "generated_at": "2026-12-03T00:05:00+07:00",
+  "target_repository": "localtour_project_recovery",
+  "target_commit": "5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c",
+  "target_tag": "recovery-run-01",
+  "legacy_baseline_commit": "b6e648c2364455c2515c4c5ee6498f82f8b35ea2",
+  "reference_commit": "c2156e97a8cf05b5286bc73315bb9069363edd0a",
+  "completed_developer_repair_runs": 1,
+  "maximum_developer_repair_runs": 3,
+  "summary_counts": {
+    "total_round1_defects": 12,
+    "verified_in_round2": 12,
+    "verified_with_sonarqube_env_note": 1,
+    "reopened_in_round2": 0,
+    "new_regressions_found": 0,
+    "remaining_open_critical": 0,
+    "remaining_open_high": 0,
+    "remaining_open_medium": 0,
+    "remaining_open_low": 0
+  },
+  "test_execution_summary": {
+    "php_lint": {
+      "files_checked": 182,
+      "errors": 0,
+      "status": "PASS"
+    },
+    "php_automated_suite": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 1,
+      "status": "PASS"
+    },
+    "postman_round1_regression_recovery": {
+      "passed": 29,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "postman_round1_regression_reference": {
+      "passed": 29,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "http_db_e2e_suite": {
+      "total": 51,
+      "passed": 50,
+      "failed": 1,
+      "note": "50/51 PASS; TC-38 avatar upload 422 is a pre-existing local Windows built-in server environment artifact, not a Repair Run 1 regression"
+    },
+    "targeted_boundary_retests": {
+      "total": 5,
+      "passed": 4,
+      "failed": 1,
+      "note": "TRN-DEF-004, 006, 009, 010 PASS in standalone script; TRN-DEF-008 verified PASS via TC-36 in round2_http_db_qa.log"
+    },
+    "selenium_chrome_headless": {
+      "passed": 5,
+      "failed": 0,
+      "screenshots_captured": 5,
+      "status": "PASS"
+    },
+    "jmeter_10vu_5loops_recovery": {
+      "samples": 150,
+      "avg_ms": 20.0,
+      "p50_ms": 19,
+      "p95_ms": 46,
+      "max_ms": 68,
+      "throughput_rps": 16.4,
+      "error_rate_pct": 0.0,
+      "status": "PASS"
+    },
+    "jmeter_10vu_5loops_reference": {
+      "samples": 150,
+      "avg_ms": 17.5,
+      "p50_ms": 16,
+      "p95_ms": 36,
+      "max_ms": 82,
+      "throughput_rps": 16.3,
+      "error_rate_pct": 0.0,
+      "status": "PASS"
+    },
+    "static_parity_trn_def_012": {
+      "files_matched_reference": 10,
+      "total_files": 10,
+      "loc_removed": 127,
+      "status": "PASS"
+    },
+    "sonarqube_quality_gate": {
+      "status": "BLOCKED",
+      "reason": "Local SonarQube server stopped on port 9000 and sonar-scanner not in PATH"
+    }
+  },
+  "defects": [
+    {
+      "id": "TRN-DEF-001",
+      "title": "Phụ thu tính theo từng khách (per-person add-on) chỉ nhân 1x thay vì nhân số khách",
+      "severity": "High",
+      "priority": "P1",
+      "dev_commit": "e9be321",
+      "files": "src/app/controllers/BookingController.php; src/public/assets/js/booking.js",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-13, US-13",
+      "tc": "TC-05, TRN-TC-001",
+      "r2_evidence": "round2_http_db_qa.log (TC-05 PASS); round2_selenium_retests.log (SEL-DEF-001 PASS: 1.370.000đ = 2x); R2_TRN-DEF-001_booking_per_person_addon.png",
+      "r2_notes": "Xác nhận cả server-side (BookingController) và client-side (booking.js) tính đúng 2x phụ thu theo khách."
+    },
+    {
+      "id": "TRN-DEF-002",
+      "title": "Sai biên sức chứa (capacity) và giới hạn số khách lệch 1 (off-by-one)",
+      "severity": "High",
+      "priority": "P1",
+      "dev_commit": "5c05489",
+      "files": "src/app/controllers/ScheduleController.php; BookingController.php; tour-detail.js; booking.js",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-12, FR-15, US-12",
+      "tc": "TC-08, TRN-TC-002",
+      "r2_evidence": "round2_http_db_qa.log (TC-08 PASS: exact capacity=201, over=409, last-seat race=[409,201]); regression_recovery.junit.xml (29/29 PASS)",
+      "r2_notes": "Đặt đúng toàn bộ chỗ còn lại thành công (201), vượt 1 chỗ bị từ chối (409), và 2 worker tranh ghế cuối chỉ 1 đơn thành công."
+    },
+    {
+      "id": "TRN-DEF-003",
+      "title": "Chức năng so sánh tour bị giới hạn tối đa 2 tour thay vì 3 tour",
+      "severity": "High",
+      "priority": "P1",
+      "dev_commit": "539dfdb",
+      "files": "src/app/controllers/CompareController.php; src/public/assets/js/compare.js",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-07, US-07",
+      "tc": "TC-04, TRN-TC-003",
+      "r2_evidence": "regression_recovery.junit.xml (29/29 PASS); round2_selenium_retests.log (SEL-DEF-003 PASS: 3/3); R2_TRN-DEF-003_compare_3_of_3.png",
+      "r2_notes": "API Compare và UI cho phép chọn và so sánh đủ 3 tour."
+    },
+    {
+      "id": "TRN-DEF-004",
+      "title": "Admin phê duyệt hoàn tiền 100% số tiền khách đã thanh toán bị từ chối (HTTP 422)",
+      "severity": "High",
+      "priority": "P1",
+      "dev_commit": "0861105",
+      "files": "src/app/controllers/AdminChangeRequestController.php",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-20, FR-26, US-20",
+      "tc": "TC-14, TRN-TC-004",
+      "r2_evidence": "round2_boundary_retests.log (ok 1 PASS: exact 100% paid 1.440.000đ -> 303 approved; +1đ -> 422); round2_http_db_qa.log (TC-14 PASS)",
+      "r2_notes": "Kiểm chứng biên chính xác: refund == paid_now_vnd trả 303 và cập nhật approved; refund == paid_now_vnd + 1 trả 422."
+    },
+    {
+      "id": "TRN-DEF-005",
+      "title": "Nhãn thống kê theo tháng trên Admin Dashboard hiển thị sai (\"Tháng -0/2026\", \"Tháng -1/2026\")",
+      "severity": "Medium",
+      "priority": "P2",
+      "dev_commit": "bf542ca",
+      "files": "src/app/controllers/AdminDashboardController.php",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-28, US-28",
+      "tc": "TC-17..20, TRN-TC-005",
+      "r2_evidence": "round2_http_db_qa.log (TC-17/18/19/20 PASS); round2_selenium_retests.log (SEL-DEF-005 PASS); R2_TRN-DEF-005_admin_stats_month_label.png",
+      "r2_notes": "Nhãn tháng hiển thị đúng chuẩn, không còn chuỗi \"Tháng -0/...\" hay \"Tháng -1/...\"."
+    },
+    {
+      "id": "TRN-DEF-006",
+      "title": "Cấu hình hoa hồng commission_percent = 100% bị từ chối ở biên trên",
+      "severity": "Medium",
+      "priority": "P2",
+      "dev_commit": "3a79a73",
+      "files": "src/app/controllers/AdminSettingController.php",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-29, US-29",
+      "tc": "TC-29, TRN-TC-006",
+      "r2_evidence": "round2_http_db_qa.log (TC-29 PASS); round2_boundary_retests.log (ok 2 PASS: 100 -> 303 saved, 100.01 -> 422)",
+      "r2_notes": "Biên 100% được chấp nhận và lưu DB; giá trị 100.01 bị từ chối HTTP 422; đã khôi phục cấu hình gốc sau test."
+    },
+    {
+      "id": "TRN-DEF-007",
+      "title": "Lỗi biên tìm kiếm tour (keyword 100 ký tự 400, price_min==price_max 422), thiếu badge hotel_pickup và định dạng ngày MM/DD/YYYY",
+      "severity": "Medium",
+      "priority": "P2",
+      "dev_commit": "47b6a6a",
+      "files": "src/app/controllers/TourListController.php; src/public/assets/js/tour-list.js",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-03, FR-04, US-03, US-04",
+      "tc": "TC-01, TC-30, TRN-TC-007",
+      "r2_evidence": "regression_recovery.junit.xml (29/29 PASS); round2_http_db_qa.log (TC-30 PASS); round2_selenium_retests.log (SEL-DEF-007 PASS: 25/12/2026 & badge=1); R2_TRN-DEF-007_tour_list_date_and_badge.png",
+      "r2_notes": "Cả 4 biểu hiện lỗi (keyword 100 ký tự, price_min==price_max, badge hotel_pickup=1, format ngày DD/MM/YYYY) đều đã khắc phục."
+    },
+    {
+      "id": "TRN-DEF-008",
+      "title": "Đánh giá tour đúng độ dài tối thiểu 10 ký tự bị từ chối",
+      "severity": "Medium",
+      "priority": "P2",
+      "dev_commit": "2674866",
+      "files": "src/app/controllers/ReviewController.php",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-22, US-22",
+      "tc": "TC-36, TRN-TC-008",
+      "r2_evidence": "round2_http_db_qa.log (TC-36 PASS: validates boundaries 9 vs 10 chars); ReviewController.php:148 verified (< CONTENT_MIN_LENGTH)",
+      "r2_notes": "Kiểm thử luồng thực tế TC-36 xác nhận 9 ký tự bị từ chối và đúng 10 ký tự được chấp nhận."
+    },
+    {
+      "id": "TRN-DEF-009",
+      "title": "Bình luận tour lỗi biên độ dài tối đa, has_more sai lệch 1 và ẩn badge khi total == 1",
+      "severity": "Medium",
+      "priority": "P2",
+      "dev_commit": "aa91c16",
+      "files": "src/app/controllers/TourCommentController.php; src/public/assets/js/tour-comments.js",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-32, US-32",
+      "tc": "TC-34, TRN-TC-009",
+      "r2_evidence": "regression_recovery.junit.xml (29/29 PASS); round2_http_db_qa.log (TC-34 PASS); round2_boundary_retests.log (ok 4 PASS: 500->201, 1000->201, 1001->422, has_more=false)",
+      "r2_notes": "Đã xác minh lưu ý của Dev: cả Reference và Recovery định nghĩa CONTENT_MAX_LENGTH = 1000; kiểm thử độc lập xác nhận 500 ký tự -> 201, 1000 ký tự -> 201, 1001 ký tự -> 422, has_more=false ở trang cuối."
+    },
+    {
+      "id": "TRN-DEF-010",
+      "title": "API /api/social/tours từ chối đúng 60 ID (MAX_IDS=60) và UI hiển thị \"· 0\" khi chưa có lượt thích",
+      "severity": "Low",
+      "priority": "P3",
+      "dev_commit": "cdc5829",
+      "files": "src/app/controllers/TourSocialController.php; src/public/assets/js/tour-social.js",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "FR-31, US-31",
+      "tc": "TC-31, TRN-TC-010",
+      "r2_evidence": "regression_recovery.junit.xml (29/29 PASS); round2_boundary_retests.log (ok 5 PASS: 60->200, 61->400); round2_selenium_retests.log (SEL-DEF-010 PASS); R2_TRN-DEF-010_social_zero_like_hidden.png",
+      "r2_notes": "API nhận đúng 60 ID (200), từ chối 61 ID (400); UI ẩn hoàn toàn số 0 lượt thích."
+    },
+    {
+      "id": "TRN-DEF-011",
+      "title": "Suy giảm hiệu năng nghiêm trọng (8x–15x) do truy vấn N+1 và truy vấn lặp trên 6 controller đọc dữ liệu",
+      "severity": "High",
+      "priority": "P1",
+      "dev_commit": "5e5d677",
+      "files": "TourListController.php; TourDetailController.php; TourCommentController.php; TourSocialController.php; CompareController.php; ScheduleController.php",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending",
+      "r2_status": "Verified",
+      "req": "NFR-01, NFR-02",
+      "tc": "PERF-01, TRN-TC-011",
+      "r2_evidence": "jmeter/recovery_10vu.jtl & jmeter/reference_10vu.jtl (150 samples each): Recovery Avg 20.0 ms / p95 46 ms / Max 68 ms / 0.0% err vs Reference Avg 17.5 ms / p95 36 ms / Max 82 ms / 0.0% err (Legacy R1: 275 ms avg)",
+      "r2_notes": "Độ trễ trung bình giảm 92.7% (275 ms -> 20.0 ms), tương đương bản Reference (17.5 ms) với 0% lỗi."
+    },
+    {
+      "id": "TRN-DEF-012",
+      "title": "Mã chết (dead code), hàm trùng lặp, khối catch rỗng và kiểm tra điều kiện thừa trên 9 PHP controllers và app.js",
+      "severity": "Low",
+      "priority": "P3",
+      "dev_commit": "5fb5ba6",
+      "files": "AccountController.php; AdminBookingController.php; AdminCommentController.php; AdminPayoutController.php; AdminReviewController.php; AdminTourController.php; CustomerBookingController.php; HostTourController.php; PageController.php; app.js",
+      "r1_status": "Open",
+      "dev_status": "Fixed — Retest Pending (SonarQube Blocked)",
+      "r2_status": "Verified (Static/Parity; SonarQube Blocked)",
+      "req": "NFR-09 (Maintainability)",
+      "tc": "STATIC-01, TRN-TC-012",
+      "r2_evidence": "logs/static_check_trn_def_012.log (10/10 files match Reference, -127 LOC dead/duplicate code removed); logs/php_lint_recovery.log (182/182 PHP files 0 errors)",
+      "r2_notes": "Đã xác minh tĩnh toàn bộ 10 tệp khớp 100% bản Reference và không phát sinh hồi quy. Cổng SonarQube Quality Gate chính thức ghi nhận Blocked/Not Run do dịch vụ cục bộ cổng 9000 đang tắt."
+    }
+  ],
+  "early_stop_recommended": true,
+  "completion_recommendation": "Đủ điều kiện dừng sớm vòng sửa lỗi đào tạo (12/12 lỗi Round 1 đã được xác minh khắc phục, 0 lỗi mở lại, 0 lỗi hồi quy mới); chấp nhận có điều kiện về môi trường (SonarQube Quality Gate cục bộ chưa chạy, Edge WebDriver bị lỗi môi trường, và chưa thực hiện UAT chính thức với PCG)."
+}

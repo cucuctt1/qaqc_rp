@@ -1,0 +1,14 @@
+SonarQube port 9000 listening: False
+
+src/app/controllers/AccountController.php: matches_reference=True, changed_from_legacy=True, line_delta=-30
+src/app/controllers/AdminBookingController.php: matches_reference=True, changed_from_legacy=True, line_delta=+0
+src/app/controllers/AdminCommentController.php: matches_reference=True, changed_from_legacy=True, line_delta=-5
+src/app/controllers/AdminPayoutController.php: matches_reference=True, changed_from_legacy=True, line_delta=-30
+src/app/controllers/AdminReviewController.php: matches_reference=True, changed_from_legacy=True, line_delta=-4
+src/app/controllers/AdminTourController.php: matches_reference=True, changed_from_legacy=True, line_delta=-14
+src/app/controllers/CustomerBookingController.php: matches_reference=True, changed_from_legacy=True, line_delta=-5
+src/app/controllers/HostTourController.php: matches_reference=True, changed_from_legacy=True, line_delta=-13
+src/app/controllers/PageController.php: matches_reference=True, changed_from_legacy=True, line_delta=-2
+src/public/assets/js/app.js: matches_reference=True, changed_from_legacy=True, line_delta=-24
+
+ALL 10 TRN-DEF-012 FILES MATCH REFERENCE: True

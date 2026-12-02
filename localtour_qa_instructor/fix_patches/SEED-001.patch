@@ -1,0 +1,11 @@
+--- a/src/app/controllers/TourListController.php
++++ b/src/app/controllers/TourListController.php
+@@ -126,7 +126,7 @@
+             }
+             $filters[$key] = (int) $value;
+         }
+-        if ($filters['price_min'] !== null && $filters['price_max'] !== null && $filters['price_min'] >= $filters['price_max']) {
++        if ($filters['price_min'] !== null && $filters['price_max'] !== null && $filters['price_min'] > $filters['price_max']) {
+             $this->json(false, 'Giá thấp nhất không được lớn hơn giá cao nhất.', null, 422);
+         }
+ 

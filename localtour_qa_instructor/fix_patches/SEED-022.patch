@@ -1,0 +1,11 @@
+--- a/src/app/controllers/AdminDashboardController.php
++++ b/src/app/controllers/AdminDashboardController.php
+@@ -106,7 +106,7 @@
+             $key = (string) $row['period_key'];
+             $row['label'] = match ($period) {
+                 'day' => format_date($key),
+-                'month' => 'Tháng ' . substr($key, 4, 2) . '/' . substr($key, 0, 4),
++                'month' => 'Tháng ' . substr($key, 5, 2) . '/' . substr($key, 0, 4),
+                 default => 'Năm ' . $key,
+             };
+ 

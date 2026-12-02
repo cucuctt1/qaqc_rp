@@ -1,0 +1,11 @@
+--- a/src/app/controllers/AdminSettingController.php
++++ b/src/app/controllers/AdminSettingController.php
+@@ -85,7 +85,7 @@
+             $value = $old[$name];
+             if ($name === 'commission_percent') {
+                 // Số từ 0 đến 100, tối đa 2 chữ số thập phân; nhận cả dấu phẩy và dấu chấm.
+-                $valid = preg_match('/^\d{1,3}([.,]\d{1,2})?$/', $value) === 1 && (float) str_replace(',', '.', $value) < 100;
++                $valid = preg_match('/^\d{1,3}([.,]\d{1,2})?$/', $value) === 1 && (float) str_replace(',', '.', $value) <= 100;
+             } else {
+                 $valid = ctype_digit($value) && strlen($value) <= 4 && (int) $value >= $field['min'] && (int) $value <= $field['max'];
+             }

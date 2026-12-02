@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-02T16:32:09.966Z",
+  "target_url": "http://127.0.0.1:8091",
+  "commit": "5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c",
+  "results": [
+    {
+      "id": "DEV-HTTP-006",
+      "defect": "TRN-DEF-006",
+      "tool": "Node HTTP/DB",
+      "status": "PASS",
+      "detail": "commission_percent=100 accepted (303), 100.01 rejected (422), restored to 10",
+      "screenshot": null,
+      "timestamp": "2026-12-02T16:31:55.915Z"
+    },
+    {
+      "id": "DEV-HTTP-004",
+      "defect": "TRN-DEF-004",
+      "tool": "Node HTTP/DB",
+      "status": "FAIL",
+      "detail": "No confirmed paid booking found for TRN-DEF-004 test",
+      "screenshot": null,
+      "timestamp": "2026-12-02T16:31:56.013Z"
+    },
+    {
+      "id": "DEV-HTTP-008",
+      "defect": "TRN-DEF-008",
+      "tool": "Node HTTP/DB",
+      "status": "PASS",
+      "detail": "Review 9 chars rejected (0 rows in DB); 10 chars accepted (1 row saved in DB)",
+      "screenshot": null,
+      "timestamp": "2026-12-02T16:31:56.267Z"
+    },
+    {
+      "id": "DEV-HTTP-009",
+      "defect": "TRN-DEF-009",
+      "tool": "Node HTTP/DB",
+      "status": "PASS",
+      "detail": "1000-char (CONTENT_MAX_LENGTH) comment -> 201, 1001-char -> 422, has_more=false (total=5)",
+      "screenshot": null,
+      "timestamp": "2026-12-02T16:31:56.359Z"
+    },
+    {
+      "id": "DEV-HTTP-002",
+      "defect": "TRN-DEF-002",
+      "tool": "Node HTTP/DB",
+      "status": "FAIL",
+      "detail": "Expected values to be strictly equal:\n\n409 !== 422\n",
+      "screenshot": null,
+      "timestamp": "2026-12-02T16:31:56.508Z"
+    },
+    {
+      "id": "DEV-SEL-003",
+      "defect": "TRN-DEF-003",
+      "tool": "Selenium Chrome Headless",
+      "status": "PASS",
+      "detail": "Compare list holds 3/3 tours and blocks 4th tour",
+      "screenshot": "05_Evidence/training/round_01/dev_run_01/screenshots/AFTER_TRN-DEF-003_compare_3_of_3.png",
+      "timestamp": "2026-12-02T16:32:02.369Z"
+    },
+    {
+      "id": "DEV-SEL-007",
+      "defect": "TRN-DEF-007",
+      "tool": "Selenium Chrome Headless",
+      "status": "PASS",
+      "detail": "Date displays 25/12/2026 and advanced filter badge displays '1'",
+      "screenshot": "05_Evidence/training/round_01/dev_run_01/screenshots/AFTER_TRN-DEF-007_tour_list_date_and_badge.png",
+      "timestamp": "2026-12-02T16:32:03.711Z"
+    },
+    {
+      "id": "DEV-SEL-010",
+      "defect": "TRN-DEF-010",
+      "tool": "Selenium Chrome Headless",
+      "status": "PASS",
+      "detail": "No zero like count badges rendered on /tours",
+      "screenshot": "05_Evidence/training/round_01/dev_run_01/screenshots/AFTER_TRN-DEF-010_social_zero_like_hidden.png",
+      "timestamp": "2026-12-02T16:32:04.937Z"
+    },
+    {
+      "id": "DEV-SEL-001",
+      "defect": "TRN-DEF-001",
+      "tool": "Selenium Chrome Headless",
+      "status": "PASS",
+      "detail": "Per-person add-on multiplied by guests: 2 × Người lớn 1.300.000đ1 × Trẻ em 460.000đ3 × Thêm phần chè cuối tour 105.000đ",
+      "screenshot": "05_Evidence/training/round_01/dev_run_01/screenshots/AFTER_TRN-DEF-001_booking_per_person_addon.png",
+      "timestamp": "2026-12-02T16:32:07.427Z"
+    },
+    {
+      "id": "DEV-SEL-005",
+      "defect": "TRN-DEF-005",
+      "tool": "Selenium Chrome Headless",
+      "status": "PASS",
+      "detail": "Admin monthly statistics display valid Tháng MM/YYYY labels (no Tháng -X)",
+      "screenshot": "05_Evidence/training/round_01/dev_run_01/screenshots/AFTER_TRN-DEF-005_admin_stats_month_label.png",
+      "timestamp": "2026-12-02T16:32:09.850Z"
+    }
+  ],
+  "jmeterComparison": {
+    "before": {
+      "overall": {
+        "samples": 150,
+        "avg": 169.4,
+        "p50": 161,
+        "p95": 322,
+        "max": 425,
+        "errPct": 0,
+        "throughputRps": 24.1
+      },
+      "perEndpoint": {
+        "GET /api/tours": {
+          "samples": 50,
+          "avg": 225.1,
+          "p50": 225,
+          "p95": 363,
+          "max": 425,
+          "errPct": 0
+        },
+        "GET /api/destinations": {
+          "samples": 50,
+          "avg": 169.4,
+          "p50": 176,
+          "p95": 328,
+          "max": 369,
+          "errPct": 0
+        },
+        "GET /api/categories": {
+          "samples": 50,
+          "avg": 113.8,
+          "p50": 108,
+          "p95": 245,
+          "max": 315,
+          "errPct": 0
+        }
+      }
+    },
+    "after": {
+      "overall": {
+        "samples": 150,
+        "avg": 22.1,
+        "p50": 21,
+        "p95": 58,
+        "max": 72,
+        "errPct": 0,
+        "throughputRps": 31.9
+      },
+      "perEndpoint": {
+        "GET /api/tours": {
+          "samples": 50,
+          "avg": 39.6,
+          "p50": 36,
+          "p95": 64,
+          "max": 72,
+          "errPct": 0
+        },
+        "GET /api/destinations": {
+          "samples": 50,
+          "avg": 14,
+          "p50": 8,
+          "p95": 31,
+          "max": 33,
+          "errPct": 0
+        },
+        "GET /api/categories": {
+          "samples": 50,
+          "avg": 12.5,
+          "p50": 6,
+          "p95": 31,
+          "max": 32,
+          "errPct": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+--- a/src/app/controllers/TourCommentController.php
++++ b/src/app/controllers/TourCommentController.php
+@@ -49,10 +49,7 @@
+         $total = $count['total_count'];
+ 
+         $this->json(true, '', [
+-            'comments' => array_map(function (array $item) use ($tourId, $user, $page): array {
+-                $this->comments->list($tourId, $user['user_id'] ?? null, $page);
+-                return self::present($item);
+-            }, $rows),
++            'comments' => array_map([self::class, 'present'], $rows),
+             'total' => $total,
+             'page' => $page,
+             'page_size' => TourCommentModel::PAGE_SIZE,

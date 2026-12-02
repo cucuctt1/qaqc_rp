@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/compare.js
++++ b/src/public/assets/js/compare.js
+@@ -111,7 +111,7 @@
+             notify('Đã bỏ "' + String(tour.title || 'tour') + '" khỏi so sánh.');
+             return true;
+         }
+-        if (items.length >= MAX - 1) {
++        if (items.length >= MAX) {
+             notify(LIMIT_MESSAGE, true);
+             return false;
+         }

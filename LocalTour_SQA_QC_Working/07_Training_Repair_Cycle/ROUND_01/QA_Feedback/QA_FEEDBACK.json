@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0.0",
+  "round": "ROUND_01",
+  "phase": "Initial Legacy Assessment",
+  "generated_at": "2026-12-02T23:05:00+07:00",
+  "target_repository": "localtour_project_legacy",
+  "target_commit": "b6e648c2364455c2515c4c5ee6498f82f8b35ea2",
+  "reference_repository": "LocalTour_Project",
+  "reference_commit": "c2156e97a8cf05b5286bc73315bb9069363edd0a",
+  "reference_baseline_snapshot": "c3859d5",
+  "environment_id": "ENV-TRAIN-R1-LOCAL",
+  "execution_status": "Completed_With_Limitations",
+  "summary_counts": {
+    "total_confirmed_defects": 12,
+    "by_severity": {
+      "Critical": 0,
+      "High": 5,
+      "Medium": 5,
+      "Low": 2
+    },
+    "by_priority": {
+      "P1": 5,
+      "P2": 5,
+      "P3": 2
+    }
+  },
+  "confirmed_defect_ids": [
+    "TRN-DEF-001",
+    "TRN-DEF-002",
+    "TRN-DEF-003",
+    "TRN-DEF-004",
+    "TRN-DEF-005",
+    "TRN-DEF-006",
+    "TRN-DEF-007",
+    "TRN-DEF-008",
+    "TRN-DEF-009",
+    "TRN-DEF-010",
+    "TRN-DEF-011",
+    "TRN-DEF-012"
+  ],
+  "defects": [
+    {
+      "id": "TRN-DEF-001",
+      "title": "Phụ thu tính theo khách (per-person add-on) bị tính thành 1 lần thay vì nhân theo số khách",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "High",
+      "priority": "P1",
+      "status": "Open",
+      "module": "Booking & Pricing",
+      "requirement_ids": "FR-04",
+      "user_story_ids": "US-05",
+      "test_case_ids": "TC-05",
+      "uat_ids": "UAT-09",
+      "report_path": "BUG_REPORTS/TRN-DEF-001.md",
+      "evidence_ids": [
+        "EV-R1-012",
+        "EV-R1-013"
+      ],
+      "suspected_components": "src/app/controllers/BookingController.php:360; src/public/assets/js/booking.js:150",
+      "reproduction_requirements": "Khách hàng đăng nhập trên bản Legacy (127.0.0.1:8088), mở trang đặt Tour 1 với 2 vé người lớn.",
+      "acceptance_conditions": "Đặt Tour 1 với 2 người lớn + 1 trẻ em và chọn 'Thêm phần chè cuối tour' (35.000đ/người) phải hiển thị và lưu tổng phụ thu = 105.000đ (3 × 35.000đ); phụ thu theo nhóm (500.000đ/nhóm) vẫn giữ quantity = 1."
+    },
+    {
+      "id": "TRN-DEF-002",
+      "title": "Lỗi lệch biên 1 đơn vị (off-by-one) ở kiểm tra sức chứa lịch khởi hành và giới hạn số khách đặt tour",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "High",
+      "priority": "P1",
+      "status": "Open",
+      "module": "Schedule Availability & Booking",
+      "requirement_ids": "FR-05",
+      "user_story_ids": "US-08",
+      "test_case_ids": "TC-08",
+      "uat_ids": "UAT-17",
+      "report_path": "BUG_REPORTS/TRN-DEF-002.md",
+      "evidence_ids": [
+        "EV-R1-007",
+        "EV-R1-008",
+        "EV-R1-012",
+        "EV-R1-014"
+      ],
+      "suspected_components": "src/app/controllers/ScheduleController.php:69; src/app/controllers/BookingController.php:250; src/public/assets/js/tour-detail.js:174; src/public/assets/js/booking.js:127",
+      "reproduction_requirements": "Lịch khởi hành có trạng thái `bookable = true` và `remaining >= 2`.",
+      "acceptance_conditions": "Postman API-10 PASS (`enough=true` khi `people == remaining`); UI cho chọn đủ `remaining` khách (kể cả lịch còn 2 chỗ); đơn 20 khách hợp lệ được chấp nhận và đơn 21 khách bị từ chối."
+    },
+    {
+      "id": "TRN-DEF-003",
+      "title": "Tính năng So sánh tour bị giới hạn tối đa 2 tour thay vì 3 tour trên cả API và giao diện",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "High",
+      "priority": "P1",
+      "status": "Open",
+      "module": "Tour Comparison",
+      "requirement_ids": "FR-15",
+      "user_story_ids": "US-04",
+      "test_case_ids": "TC-04",
+      "uat_ids": "UAT-05",
+      "report_path": "BUG_REPORTS/TRN-DEF-003.md",
+      "evidence_ids": [
+        "EV-R1-007",
+        "EV-R1-008",
+        "EV-R1-011",
+        "EV-R1-012",
+        "EV-R1-015"
+      ],
+      "suspected_components": "src/app/controllers/CompareController.php:63; src/public/assets/js/compare.js:114",
+      "reproduction_requirements": "Truy cập danh sách `/tours` (29 tour đang hiển thị) trên Legacy 127.0.0.1:8088.",
+      "acceptance_conditions": "Chọn 3 tour thành công trên UI (`3/3 tour`), chọn tour thứ 4 bị chặn; `/api/compare` với 3 ID trả HTTP 200, với 4 ID trả HTTP 422."
+    },
+    {
+      "id": "TRN-DEF-004",
+      "title": "Quản trị viên không thể duyệt hoàn tiền 100% (số tiền hoàn bằng đúng số tiền khách đã thanh toán)",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "High",
+      "priority": "P1",
+      "status": "Open",
+      "module": "Admin Change/Cancel Requests",
+      "requirement_ids": "FR-11",
+      "user_story_ids": "US-14",
+      "test_case_ids": "TC-14",
+      "uat_ids": "UAT-28",
+      "report_path": "BUG_REPORTS/TRN-DEF-004.md",
+      "evidence_ids": [
+        "EV-R1-009"
+      ],
+      "suspected_components": "src/app/controllers/AdminChangeRequestController.php:120",
+      "reproduction_requirements": "Khách đã thanh toán đơn và gửi yêu cầu hủy tour trong khung hoàn 100%; Admin đăng nhập `/admin/change-requests`.",
+      "acceptance_conditions": "Admin nhập `refund == paid_now_vnd` được chấp nhận; nhập `refund == paid_now_vnd + 1` vẫn bị từ chối."
+    },
+    {
+      "id": "TRN-DEF-005",
+      "title": "Nhãn thống kê doanh thu theo tháng trên Admin Dashboard bị cắt sai chuỗi (hiển thị 'Tháng -1/2026')",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "Medium",
+      "priority": "P2",
+      "status": "Open",
+      "module": "Admin Statistics & Reporting",
+      "requirement_ids": "FR-20",
+      "user_story_ids": "US-20",
+      "test_case_ids": "TC-20",
+      "uat_ids": "UAT-37",
+      "report_path": "BUG_REPORTS/TRN-DEF-005.md",
+      "evidence_ids": [
+        "EV-R1-012",
+        "EV-R1-016"
+      ],
+      "suspected_components": "src/app/controllers/AdminDashboardController.php:109",
+      "reproduction_requirements": "Admin đăng nhập tại `/admin/login`.",
+      "acceptance_conditions": "Trang `/admin?period=month` hiển thị đúng `'Tháng MM/YYYY'` cho tất cả các tháng 01–12."
+    },
+    {
+      "id": "TRN-DEF-006",
+      "title": "Thông số vận hành (commission_percent) từ chối giá trị biên hợp lệ 100%",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "Medium",
+      "priority": "P2",
+      "status": "Open",
+      "module": "Admin Operating Settings",
+      "requirement_ids": "FR-29",
+      "user_story_ids": "US-29",
+      "test_case_ids": "TC-29",
+      "uat_ids": "UAT-48",
+      "report_path": "BUG_REPORTS/TRN-DEF-006.md",
+      "evidence_ids": [
+        "EV-R1-009"
+      ],
+      "suspected_components": "src/app/controllers/AdminSettingController.php:88",
+      "reproduction_requirements": "Admin đăng nhập và mở `/admin/settings`.",
+      "acceptance_conditions": "`commission_percent = 0` và `commission_percent = 100` đều lưu thành công; `-1` và `100.01` bị từ chối."
+    },
+    {
+      "id": "TRN-DEF-007",
+      "title": "Lỗi biên tìm kiếm/lọc giá và hiển thị bộ lọc nâng cao trên danh sách tour (từ khóa 100 ký tự, giá min=max, sai badge đón khách, sai định dạng ngày MM/DD/YYYY)",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "Medium",
+      "priority": "P2",
+      "status": "Open",
+      "module": "Tour Discovery & Filtering",
+      "requirement_ids": "FR-01, FR-06",
+      "user_story_ids": "US-03",
+      "test_case_ids": "TC-03, TC-30",
+      "uat_ids": "UAT-03, UAT-55",
+      "report_path": "BUG_REPORTS/TRN-DEF-007.md",
+      "evidence_ids": [
+        "EV-R1-007",
+        "EV-R1-008",
+        "EV-R1-012",
+        "EV-R1-017"
+      ],
+      "suspected_components": "src/app/controllers/TourListController.php:64,129; src/public/assets/js/tour-list.js:141,158-167",
+      "reproduction_requirements": "Truy cập `/tours` hoặc `/api/tours` trên Legacy 127.0.0.1:8088.",
+      "acceptance_conditions": "Postman API-02 và API-04 PASS; `/tours?date=2026-12-25&hotel_pickup=1` hiển thị `25/12/2026` và badge `1`."
+    },
+    {
+      "id": "TRN-DEF-008",
+      "title": "Gửi đánh giá tour từ chối nội dung có độ dài đúng ngưỡng tối thiểu (10 ký tự)",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "Medium",
+      "priority": "P2",
+      "status": "Open",
+      "module": "Customer Reviews",
+      "requirement_ids": "FR-16, FR-35",
+      "user_story_ids": "US-15, US-36",
+      "test_case_ids": "TC-36, TC-37",
+      "uat_ids": "UAT-61",
+      "report_path": "BUG_REPORTS/TRN-DEF-008.md",
+      "evidence_ids": [
+        "EV-R1-009"
+      ],
+      "suspected_components": "src/app/controllers/ReviewController.php:148",
+      "reproduction_requirements": "Khách hàng có đơn đã hoàn thành (`completed`) đủ điều kiện đánh giá.",
+      "acceptance_conditions": "Đánh giá 10 ký tự được chấp nhận; đánh giá 9 ký tự bị từ chối; TC-36 và TC-37 PASS hoàn toàn."
+    },
+    {
+      "id": "TRN-DEF-009",
+      "title": "Lỗi biên bình luận tour: từ chối bình luận đúng 500 ký tự, phân trang has_more sai khi chia hết và ẩn bộ đếm khi có đúng 1 bình luận",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "Medium",
+      "priority": "P2",
+      "status": "Open",
+      "module": "Tour Comments",
+      "requirement_ids": "FR-34",
+      "user_story_ids": "US-34",
+      "test_case_ids": "TC-34",
+      "uat_ids": "UAT-58",
+      "report_path": "BUG_REPORTS/TRN-DEF-009.md",
+      "evidence_ids": [
+        "EV-R1-009"
+      ],
+      "suspected_components": "src/app/controllers/TourCommentController.php:61,78; src/public/assets/js/tour-comments.js:63",
+      "reproduction_requirements": "Khách đăng nhập và gửi bình luận tới `POST /api/tours/{id}/comments`.",
+      "acceptance_conditions": "Bình luận 500 ký tự trả 201, 501 ký tự trả 422; `has_more` đúng ở biên trang; badge hiển thị `1` khi có 1 bình luận."
+    },
+    {
+      "id": "TRN-DEF-010",
+      "title": "API trạng thái tương tác (/api/social/tours) từ chối đúng 60 ID và UI hiển thị số '0' trên nút Thích khi tour chưa có lượt thích",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "Low",
+      "priority": "P3",
+      "status": "Open",
+      "module": "Tour Social Interactions",
+      "requirement_ids": "FR-31",
+      "user_story_ids": "US-31",
+      "test_case_ids": "TC-31",
+      "uat_ids": "UAT-55",
+      "report_path": "BUG_REPORTS/TRN-DEF-010.md",
+      "evidence_ids": [
+        "EV-R1-007",
+        "EV-R1-008",
+        "EV-R1-012",
+        "EV-R1-018"
+      ],
+      "suspected_components": "src/app/controllers/TourSocialController.php:60; src/public/assets/js/tour-social.js:97",
+      "reproduction_requirements": "Ứng dụng Legacy chạy trên 127.0.0.1:8088.",
+      "acceptance_conditions": "Postman API-12 PASS (60 ID -> 200, 61 ID -> 400); nút Thích không hiển thị số `0` khi lượt thích bằng 0."
+    },
+    {
+      "id": "TRN-DEF-011",
+      "title": "Suy giảm hiệu năng nghiêm trọng (chậm gấp 8×–15×) do truy vấn N+1 và gọi CSDL dư thừa trên các API công khai",
+      "classification": "Confirmed legacy-specific defect",
+      "severity": "High",
+      "priority": "P1",
+      "status": "Open",
+      "module": "Performance / API Controllers",
+      "requirement_ids": "NFR-03",
+      "user_story_ids": "US-01, US-02, US-03, US-04, US-31, US-34",
+      "test_case_ids": "TC-42",
+      "uat_ids": "UAT-01, UAT-02, UAT-03",
+      "report_path": "BUG_REPORTS/TRN-DEF-011.md",
+      "evidence_ids": [
+        "EV-R1-019",
+        "EV-R1-020",
+        "EV-R1-021",
+        "EV-R1-022"
+      ],
+      "suspected_components": "TourListController.php:161,170-171,214-215; TourDetailController.php:72; TourCommentController.php:54-56; TourSocialController.php:67-69; CompareController.php:73; ScheduleController.php:70",
+      "reproduction_requirements": "Hai phiên bản Legacy (8088) và Reference (8090) chạy trên cùng cấu hình PHP 8.4 + MariaDB 10.4.32 cục bộ độc lập.",
+      "acceptance_conditions": "Chạy lại `LocalTour_LoadTest.jmx` (10 VU, 5 loops) đạt trung bình <= 50 ms và p95 <= 100 ms (tiệm cận Reference 23 ms avg), loại bỏ hoàn toàn N+1."
+    },
+    {
+      "id": "TRN-DEF-012",
+      "title": "Mã chết (dead code), hàm trùng lặp, khối catch rỗng, biểu thức điều kiện dư thừa và độ phức tạp cao trên 9 controller PHP và app.js",
+      "classification": "Static-analysis finding",
+      "severity": "Low",
+      "priority": "P3",
+      "status": "Open",
+      "module": "Maintainability / Multiple Controllers & app.js",
+      "requirement_ids": "NFR-08",
+      "user_story_ids": "N/A (Cross-cutting NFR)",
+      "test_case_ids": "TC-47",
+      "uat_ids": "N/A",
+      "report_path": "BUG_REPORTS/TRN-DEF-012.md",
+      "evidence_ids": [
+        "EV-R1-001"
+      ],
+      "suspected_components": "AccountController.php; AdminBookingController.php; AdminCommentController.php; AdminPayoutController.php; AdminReviewController.php; AdminTourController.php; CustomerBookingController.php; HostTourController.php; PageController.php; public/assets/js/app.js",
+      "reproduction_requirements": "Truy cập đọc mã nguồn `localtour_project_legacy` tại commit `b6e648c`.",
+      "acceptance_conditions": "Không còn dead code, duplicate private methods, empty catch block, hoặc redundant boolean checks trong 10 tệp nêu trên; `php -l` 0 lỗi."
+    }
+  ],
+  "recommended_repair_order": [
+    "TRN-DEF-001",
+    "TRN-DEF-002",
+    "TRN-DEF-003",
+    "TRN-DEF-004",
+    "TRN-DEF-011",
+    "TRN-DEF-005",
+    "TRN-DEF-006",
+    "TRN-DEF-007",
+    "TRN-DEF-008",
+    "TRN-DEF-009",
+    "TRN-DEF-010",
+    "TRN-DEF-012"
+  ],
+  "outstanding_blockers": [
+    "SonarQube server (D:\\sonarqube-26.11.0.134175) is stopped on port 9000 and sonar-scanner is not in PATH; formal SonarQube Quality Gate is Blocked/Not Run pending user authorization to start server and generate token.",
+    "Microsoft Edge WebDriver session failed to initialize in headless mode (SessionNotCreatedError); Chrome desktop and Chrome 360px mobile executed cleanly.",
+    "VNPay sandbox credentials, real VietQR banking reconciliation, SMTP email, Google OAuth, and reCAPTCHA are intentionally disabled in isolated local training environment.",
+    "Official PCG UAT (UAT-01..UAT-64) has not been executed on the training build."
+  ],
+  "completion_recommendation": "Chưa đủ điều kiện nghiệm thu (NOT READY — 5 High defects, 5 Medium defects, 2 Low defects open; requires Developer Repair Run 1)"
+}

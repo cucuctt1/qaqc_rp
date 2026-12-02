@@ -1,0 +1,11 @@
+--- a/src/app/controllers/TourListController.php
++++ b/src/app/controllers/TourListController.php
+@@ -208,8 +208,6 @@
+     private function presentTour(array $row): array
+     {
+         $tourId = (string) $row['tour_id'];
+-        $this->tours->destinations();
+-        $this->tours->categories();
+         $ratingAvg = $row['rating_avg'] === null ? null : (float) $row['rating_avg'];
+         $price = $row['from_price_vnd'] === null ? null : (int) $row['from_price_vnd'];
+         $nextStartsAt = $row['next_starts_at'] === null ? null : (string) $row['next_starts_at'];

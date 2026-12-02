@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/booking.js
++++ b/src/public/assets/js/booking.js
+@@ -147,7 +147,7 @@
+             var guests = totalGuests(null);
+             return $extras.filter(':checked:not(:disabled)').map(function () {
+                 var $box = $(this);
+-                var quantity = 1;
++                var quantity = $box.attr('data-per-person') === '1' ? guests : 1;
+                 return { name: String($box.attr('data-name')), quantity: quantity, amount: quantity * toInt($box.attr('data-price')) };
+             }).get();
+         }

@@ -1,0 +1,6 @@
+
+STDERR:
+Error: collection could not be loaded
+  unable to read data from file "d:\dan\qaqc\rp\LocalTour_Project\tests\postman\LocalTour_API_Postman_Collection.json"
+  ENOENT: no such file or directory, open 'd:\dan\qaqc\rp\LocalTour_Project\tests\postman\LocalTour_API_Postman_Collection.json'
+

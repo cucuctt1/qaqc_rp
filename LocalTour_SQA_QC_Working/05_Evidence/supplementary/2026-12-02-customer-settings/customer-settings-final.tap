@@ -1,0 +1,29 @@
+TAP version 13
+# Subtest: TC-15: public review list and score use approved reviews only
+ok 1 - TC-15: public review list and score use approved reviews only
+  ---
+  duration_ms: 209.0508
+  type: 'test'
+  ...
+# Subtest: TC-16: customer registration, password boundaries, login and logout session checks
+ok 2 - TC-16: customer registration, password boundaries, login and logout session checks
+  ---
+  duration_ms: 466.4078
+  type: 'test'
+  ...
+# Subtest: TC-29: admin settings validate boundaries, update booking rules and preserve audit history
+ok 3 - TC-29: admin settings validate boundaries, update booking rules and preserve audit history
+  ---
+  duration_ms: 819.1149
+  type: 'test'
+  ...
+# {"settingsUpdated":4,"holdMinutes":5,"commissionPercent":12.5,"vietqrCutoffHours":168}
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1570.7771

@@ -35,16 +35,21 @@ function session(response) {
 }
 
 async function submitAccount(route, fields) {
+    const { response, cookie } = await formRequest(route, fields);
+    assert.equal(response.status, 303, `${route} should redirect after successful submission`);
+    const authenticated = session(response);
+    await response.body?.cancel();
+    return authenticated ?? cookie;
+}
+
+async function formRequest(route, fields) {
     const initial = await request(route);
     assert.equal(initial.status, 200);
     const csrf = input(await initial.text(), '_csrf');
     const cookie = session(initial);
     assert.ok(cookie);
     const response = await request(route, { cookie, form: { ...fields, _csrf: csrf } });
-    assert.equal(response.status, 303, `${route} should redirect after successful submission`);
-    const authenticated = session(response);
-    await response.body?.cancel();
-    return authenticated ?? cookie;
+    return { response, cookie };
 }
 
 async function customer() {
@@ -54,20 +59,23 @@ async function customer() {
         name: 'QA Capacity Customer', email, phone: '0900000000', password,
         password_confirm: password, next: '/tours',
     });
-    return { cookie, email };
+    return { cookie, email, password };
+}
+
+function readQaFixture(sql) {
+    return execFileSync('C:\\xampp\\mysql\\bin\\mysql.exe', [
+        '--no-defaults', '--default-character-set=utf8mb4', '--protocol=TCP', '-h', '127.0.0.1', '-P', '3308', '-u', 'root',
+        '-D', 'db_localtour_qa', '-N', '-e', sql,
+    ], { encoding: 'utf8', windowsHide: true }).trim();
 }
 
 function databaseSnapshot(id) {
     assert.match(id, /^[a-f0-9-]{36}$/);
-    const sql = `SELECT remaining, (SELECT COUNT(*) FROM bookings WHERE schedule_id = schedules.id),
+    const output = readQaFixture(`SELECT remaining, (SELECT COUNT(*) FROM bookings WHERE schedule_id = schedules.id),
       (SELECT COALESCE(SUM(ticket_line.quantity), 0) FROM bookings AS booking
        JOIN booking_lines AS ticket_line ON ticket_line.booking_id = booking.id
        WHERE booking.schedule_id = schedules.id AND booking.status = 'awaiting_payment')
-      FROM schedules WHERE id = '${id}' AND DATABASE() = 'db_localtour_qa' AND @@port = 3308`;
-    const output = execFileSync('C:\\xampp\\mysql\\bin\\mysql.exe', [
-        '--no-defaults', '--protocol=TCP', '-h', '127.0.0.1', '-P', '3308', '-u', 'root',
-        '-D', 'db_localtour_qa', '-N', '-e', sql,
-    ], { encoding: 'utf8', windowsHide: true }).trim();
+      FROM schedules WHERE id = '${id}' AND DATABASE() = 'db_localtour_qa' AND @@port = 3308`);
     assert.match(output, /^\d+\t\d+\t\d+$/);
     const [remaining, orders, held] = output.split('\t').map(Number);
     return { remaining, orders, held };
@@ -144,6 +152,133 @@ test('TC-08: real bookings at capacity, above capacity, and two requests for the
     });
 });
 
+async function pageText(route, cookie) {
+    const response = await request(route, { cookie });
+    assert.equal(response.status, 200, route);
+    return response.text();
+}
+
+async function redirectFrom(route, tokenPage, cookie, fields, message) {
+    const csrf = input(await pageText(tokenPage, cookie), '_csrf');
+    const response = await request(route, { cookie, form: { ...fields, _csrf: csrf } });
+    assert.equal(response.status, 303, route);
+    const destination = new URL(response.headers.get('location'), primary);
+    assert.equal(destination.origin, primary);
+    assert.equal(destination.searchParams.get('msg'), message);
+    await response.body?.cancel();
+    return destination.pathname;
+}
+
+test('TC-25–TC-26 follow-up: provider account states and tour approval lifecycle', async (context) => {
+    const adminPassword = process.env.LOCALTOUR_QA_ADMIN_PASSWORD;
+    assert.ok(adminPassword);
+    const admin = await submitAccount('/admin/login', { email: 'admin@localtour.test', password: adminPassword, next: '/admin' });
+    const customerAccount = await customer();
+    const unique = randomBytes(6).toString('hex');
+    const provider = { business_name: `QA Host ${unique}`, email: `qa-host-${unique}@localtour.test`, contact_phone: '0900000000' };
+    const providerList = '/admin/providers';
+    const providerNew = `${providerList}/new`;
+    await redirectFrom(providerNew, providerNew, admin, { ...provider, approval_status: 'pending' }, 'created');
+    const providerRow = (await pageText(providerList, admin)).match(/<tr>[^]*?<\/tr>/g)?.find((row) => row.includes(provider.email));
+    assert.ok(providerRow, 'New provider is shown in the admin list');
+    const providerEdit = providerRow.match(/\/admin\/providers\/[a-f0-9-]{36}\/edit/)?.[0];
+    assert.ok(providerEdit, 'Administrator can open the new provider');
+    const providerPassword = providerEdit.replace(/\/edit$/, '/password');
+    const hostPassword = randomBytes(16).toString('hex');
+    const hostFields = { email: provider.email, password: hostPassword, next: '/host/tours' };
+    const hostLogin = '/host/login';
+    let hostCookie;
+
+    await context.test('TC-25: pending provider is blocked, approved provider can sign in, and customer role is separate', async () => {
+        const loginPage = await pageText(hostLogin);
+        assert.ok(!loginPage.includes('href="/host/register"'));
+        const tooShort = await request(providerPassword, { cookie: admin, form: {
+            password: 'QA12345', _csrf: input(await pageText(providerEdit, admin), '_csrf'),
+        } });
+        assert.equal(tooShort.status, 422);
+        assert.match(await tooShort.text(), /Mật khẩu tối thiểu 8 ký tự/);
+        await redirectFrom(providerPassword, providerEdit, admin, { password: hostPassword }, 'password_set');
+        const denied = await formRequest(hostLogin, hostFields);
+        assert.equal(denied.response.status, 403);
+        assert.match(await denied.response.text(), /đang chờ.*duyệt/);
+        const customerLogin = await formRequest(hostLogin, { ...hostFields, email: customerAccount.email, password: customerAccount.password });
+        assert.equal(customerLogin.response.status, 401);
+        await customerLogin.response.body?.cancel();
+        assert.equal((await request('/host', { cookie: customerAccount.cookie })).status, 403);
+
+        await redirectFrom(providerEdit, providerEdit, admin, { ...provider, approval_status: 'approved' }, 'updated');
+        hostCookie = await submitAccount(hostLogin, hostFields);
+        assert.match(await pageText('/host/tours', hostCookie), /Tour của tôi/);
+        assert.equal((await request('/admin', { cookie: hostCookie })).status, 403);
+        assert.equal((await request(`/tours/${tourId}/book`, { cookie: hostCookie })).status, 403);
+        const wrong = await formRequest(hostLogin, { ...hostFields, password: 'QA-invalid-password' });
+        assert.equal(wrong.response.status, 401);
+        await wrong.response.body?.cancel();
+        const duplicate = await request(providerNew, { cookie: admin, form: {
+            ...provider, email: customerAccount.email, approval_status: 'pending', _csrf: input(await pageText(providerNew, admin), '_csrf'),
+        } });
+        assert.equal(duplicate.status, 409);
+        await duplicate.body?.cancel();
+    });
+
+    if (hostCookie) {
+        await context.test('TC-26: draft, save, submit, lock, approve, revise and archive a dedicated QA tour', async () => {
+            const newTour = '/host/tours/new';
+            const draft = { destination_id: 'c2000000-0000-4000-8000-000000000001', title: `QA Tour ${unique}`,
+                description: `QA original ${unique}`, duration_minutes: '120', max_group_size: '8',
+                language_codes: 'vi', pickup_mode: 'meeting_point', meeting_point: 'QA test meeting point' };
+            const hostTour = await redirectFrom(newTour, newTour, hostCookie, draft, 'created');
+            assert.match(hostTour, /^\/host\/tours\/[a-f0-9-]{36}$/);
+            const appTour = hostTour.replace('/host', '');
+            const adminTour = hostTour.replace('/host', '/admin');
+            assert.equal((await request(appTour)).status, 404);
+
+            const edited = { ...draft, description: `QA updated draft ${unique}` };
+            await redirectFrom(`${hostTour}/edit`, `${hostTour}/edit`, hostCookie, edited, 'updated');
+            await redirectFrom(`${hostTour}/submit`, hostTour, hostCookie, {}, 'submitted');
+            const locked = await request(`${hostTour}/edit`, { cookie: hostCookie });
+            assert.equal(locked.status, 303);
+            assert.equal(new URL(locked.headers.get('location'), primary).searchParams.get('msg'), 'locked');
+            await locked.body?.cancel();
+            const rejectNote = `QA review ${unique}`;
+            await redirectFrom(`${adminTour}/reject`, adminTour, admin, { note: rejectNote }, 'rejected');
+            assert.ok((await pageText(hostTour, hostCookie)).includes(rejectNote));
+            const resubmitted = { ...edited, description: `QA resubmitted ${unique}` };
+            await redirectFrom(`${hostTour}/edit`, `${hostTour}/edit`, hostCookie, resubmitted, 'updated');
+            await redirectFrom(`${hostTour}/submit`, hostTour, hostCookie, {}, 'submitted');
+            await redirectFrom(`${adminTour}/approve`, adminTour, admin, {}, 'approved');
+            assert.ok((await pageText(appTour)).includes(resubmitted.description));
+
+            const revision = await redirectFrom(`${hostTour}/revision`, hostTour, hostCookie, {}, 'revision_started');
+            assert.notEqual(revision, hostTour);
+            const revised = { ...resubmitted, description: `QA published revision ${unique}` };
+            await redirectFrom(`${revision}/edit`, `${revision}/edit`, hostCookie, revised, 'updated');
+            await redirectFrom(`${revision}/submit`, revision, hostCookie, {}, 'submitted');
+            const unchanged = await pageText(appTour);
+            assert.ok(unchanged.includes(resubmitted.description) && !unchanged.includes(revised.description));
+            const adminRevision = revision.replace('/host', '/admin');
+            assert.ok((await pageText(adminRevision, admin)).includes(revised.description));
+            assert.equal(await redirectFrom(`${adminRevision}/approve`, adminRevision, admin, {}, 'revision_applied'), adminTour);
+            assert.ok((await pageText(appTour)).includes(revised.description));
+
+            await redirectFrom(`${hostTour}/archive`, hostTour, hostCookie, {}, 'archived');
+            assert.equal((await request(appTour)).status, 404);
+        });
+
+        await context.test('TC-25: ending cooperation closes the existing session and blocks another login', async () => {
+            await redirectFrom(providerEdit, providerEdit, admin, { ...provider, approval_status: 'rejected' }, 'updated');
+            const existingSession = await request('/host/tours', { cookie: hostCookie });
+            assert.equal(existingSession.status, 303);
+            const destination = new URL(existingSession.headers.get('location'), primary);
+            assert.equal(destination.pathname, hostLogin);
+            assert.equal(destination.searchParams.get('stopped'), '1');
+            const retry = await formRequest(hostLogin, hostFields);
+            assert.equal(retry.response.status, 403);
+            await retry.response.body?.cancel();
+        });
+    }
+});
+
 test('TC-25–TC-27: seeded providers sign in and see only their own tours and orders', async (context) => {
     const adminPassword = process.env.LOCALTOUR_QA_ADMIN_PASSWORD;
     assert.ok(adminPassword, 'Expected a disposable QA administrator password');
@@ -193,6 +328,30 @@ test('TC-25–TC-27: seeded providers sign in and see only their own tours and o
             const adminPortal = await request('/admin', { cookie });
             assert.equal(adminPortal.status, 403);
             await adminPortal.body?.cancel();
+        });
+        await context.test(`TC-27: provider ${index + 1} sees only the permitted booking fields and read-only controls`, async () => {
+            assert.match(host.booking, /^[a-f0-9-]{36}$/);
+            const [name, phone, email, voucher, paymentReference, transaction] = readQaFixture(`
+                SELECT b.contact_name, b.contact_phone, b.contact_email, b.voucher_code, p.reference, p.provider_txn_id
+                FROM bookings b JOIN payments p ON p.booking_id = b.id
+                WHERE b.id = '${host.booking}' AND p.status = 'paid' AND DATABASE() = 'db_localtour_qa' AND @@port = 3308
+            `).split('\t');
+            const html = await pageText(`/host/bookings/${host.booking}`, cookie);
+            const main = html.match(/<main\b[^]*?<\/main>/)?.[0];
+            assert.ok(main, 'Booking detail renders a main region');
+            for (const [field, value] of Object.entries({ name, phone, email, voucher })) {
+                assert.ok(value && value !== 'NULL' && main.includes(value), `Permitted booking field missing: ${field}`);
+            }
+            assert.ok(transaction && transaction !== 'NULL', 'Fixture needs a populated payment transaction ID');
+            assert.ok(!main.includes(transaction), 'Payment transaction ID appears in the provider detail');
+            if (paymentReference && paymentReference !== 'NULL') {
+                assert.ok(!main.includes(paymentReference), 'Payment reference appears in the provider detail');
+            }
+            assert.match(main, /Trang này chỉ để xem/);
+            assert.ok(!/<form\b/i.test(main), 'The booking detail has no edit or payment form');
+            const filtered = await pageText(`/host/bookings?tour=${host.tour}&status=completed`, cookie);
+            assert.ok(filtered.includes(`/host/bookings/${host.booking}`));
+            assert.ok(!filtered.includes(`/host/bookings/${other.booking}`));
         });
     }
 

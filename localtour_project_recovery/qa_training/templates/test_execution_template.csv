@@ -1,0 +1,2 @@
+﻿Test_Run_ID,Activity,Round,TC_ID,Requirement_ID,US_ID,Build_SHA,Application_version,DB_schema_seed_version,Environment_ID,Test_data_ID,Tester,Execution_timestamp,Tool,Expected,Actual,Status,Evidence_path,Defect_ID,Retest_run_reference,Notes
+TRAINING-RUN-001,System Testing,Round 1,TC-01,FR-01,US-01,<legacy_sha>,Legacy V1.0,v1.0-synthetic,ENV-TRAIN-LOCAL,TD-TRAIN-05,<tester_name>,YYYY-MM-DDTHH:MM:SS+07:00,Postman,Expected behavior per SRS v1.2,Observed behavior,Not Run,qa_training/results/...,,,TRAINING namespace

@@ -1,0 +1,2 @@
+﻿Defect_ID,Round_Found,Build_SHA,TC_ID,Requirement_ID,Title,Steps_To_Reproduce,Expected,Actual,Severity,Priority,Tool,Evidence_path,Status,Fix_Commit_SHA,Retest_Run_ID,Notes
+TRAIN-DEF-001,Round 1,<legacy_sha>,TC-XX,FR-XX,Short factual title,1. ... 2. ... 3. ...,Expected per SRS,Observed actual,High,P1,Postman,qa_training/results/...,Open,,,Independent QA discovery

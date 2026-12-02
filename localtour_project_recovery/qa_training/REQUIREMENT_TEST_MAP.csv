@@ -1,0 +1,16 @@
+﻿Area,US_ID,FR_NFR_ID,TC_IDs,UAT_IDs,Must_Classification,Primary_Verification_Methods
+Tour Catalog & Search,"US-01, US-02","FR-01, FR-05","TC-01, TC-02, TC-03","UAT-01, UAT-02",Must,"Postman, Selenium"
+Advanced Filters (CR2),US-03,FR-06,TC-30,"UAT-03, UAT-04",Must,"Postman, Selenium"
+Tour Detail & Packages,"US-01, US-06","FR-02, FR-03, FR-04","TC-04, TC-05","UAT-06, UAT-07, UAT-08",Must,"Postman, Selenium"
+Tour Comparison,US-04,FR-15,TC-06,"UAT-10, UAT-11",Must,"Postman, Selenium"
+Booking & Availability,"US-05, US-06","FR-07, FR-08, FR-09","TC-07, TC-08",UAT-12..18,Must,"Postman, Selenium, JMeter"
+Payment & Voucher,"US-07, US-08","FR-10, FR-17, FR-18",TC-09..12,UAT-19..24,Must,"Postman, Selenium (sandbox/mock)"
+Customer Bookings & Change/Cancel,US-09..14,"FR-11, FR-12","TC-13..18, TC-24",UAT-25..36,Must,"Postman, Selenium"
+Admin Stats & Bookings,US-19..25,"FR-19..23, FR-25","TC-19..20, TC-22",UAT-40..43,Must,"Postman, Selenium"
+Tour Approval & Host Workflow,US-24..27,"FR-13, FR-24, FR-26..28","TC-21, TC-25..27",UAT-44..49,Must,"Postman, Selenium"
+Payouts & Operating Settings,US-28..31,FR-29..32,"TC-28, TC-46","UAT-50..51, UAT-62",Must,"Postman, Selenium"
+"Social, Comments & Reviews","US-16, US-33..35","FR-16, FR-33, FR-34","TC-32, TC-33, TC-35, TC-36",UAT-52..59,Must/Should,"Postman, Selenium"
+Account Profile & Help/Terms,US-36..39,"FR-35, FR-36","TC-38, TC-39","UAT-60..61, UAT-63..64",Must,"Postman, Selenium"
+Performance & Response Time,,NFR-03,TC-42,,Must,JMeter
+"Security, RBAC & Audit",,"NFR-04, NFR-06, NFR-09",TC-43..45,,Must,"Postman, PHP Automated"
+Maintainability & Code Quality,,NFR-08,Static Analysis,,Should,SonarQube

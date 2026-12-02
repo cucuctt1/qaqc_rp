@@ -1,0 +1,47 @@
+# Machine-specific configuration and secrets; keep shareable examples.
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+
+# Local editor and operating-system files.
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Installed dependencies and Python automation caches.
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+
+# Local analysis state.
+.scannerwork/
+.phpunit.cache/
+.phpunit.result.cache
+
+# Application runtime files in each LocalTour copy.
+# Keep directory placeholders and upload protection rules.
+**/src/storage/logs/*
+!**/src/storage/logs/.gitkeep
+**/src/public/assets/uploads/*
+!**/src/public/assets/uploads/.gitkeep
+!**/src/public/assets/uploads/.htaccess
+
+# QA evidence (including .log files), SQL fixtures, generated reports,
+# documents, and instructor patches are intentional repository content.

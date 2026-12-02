@@ -1,0 +1,47 @@
+TAP version 13
+# Subtest: TC-25–TC-27: seeded providers sign in and see only their own tours and orders
+    # Subtest: Provider 1 sees its own records in both lists
+    ok 1 - Provider 1 sees its own records in both lists
+      ---
+      duration_ms: 93.637
+      type: 'test'
+      ...
+    # Subtest: Provider 1 has no access to the other fixture or admin portal
+    ok 2 - Provider 1 has no access to the other fixture or admin portal
+      ---
+      duration_ms: 68.5949
+      type: 'test'
+      ...
+    # Subtest: Provider 2 sees its own records in both lists
+    ok 3 - Provider 2 sees its own records in both lists
+      ---
+      duration_ms: 121.2575
+      type: 'test'
+      ...
+    # Subtest: Provider 2 has no access to the other fixture or admin portal
+    ok 4 - Provider 2 has no access to the other fixture or admin portal
+      ---
+      duration_ms: 80.1693
+      type: 'test'
+      ...
+    # Subtest: TC-26: owner can create and discard a revision of an approved tour
+    ok 5 - TC-26: owner can create and discard a revision of an approved tour
+      ---
+      duration_ms: 209.4413
+      type: 'test'
+      ...
+    1..5
+ok 1 - TC-25–TC-27: seeded providers sign in and see only their own tours and orders
+  ---
+  duration_ms: 1101.7894
+  type: 'test'
+  ...
+1..1
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1186.0442

@@ -1,0 +1,62 @@
+TAP version 13
+# Subtest: TC-08: real bookings at capacity, above capacity, and two requests for the last seat
+    # Subtest: one above capacity is refused; booking exactly the remaining seats succeeds
+    ok 1 - one above capacity is refused; booking exactly the remaining seats succeeds
+      ---
+      duration_ms: 260.0121
+      type: 'test'
+      ...
+    # Subtest: two separate PHP workers compete for the last seat
+    ok 2 - two separate PHP workers compete for the last seat
+      ---
+      duration_ms: 167.7964
+      type: 'test'
+      ...
+    1..2
+ok 1 - TC-08: real bookings at capacity, above capacity, and two requests for the last seat
+  ---
+  duration_ms: 691.2418
+  type: 'test'
+  ...
+# {"case":"exact-capacity","before":{"remaining":2,"orders":5,"held":4},"after":{"remaining":0,"orders":6,"held":6},"overStatus":409,"exactStatus":201}
+# {"case":"last-seat","workers":[8088,8089],"before":{"remaining":1,"orders":2,"held":2},"after":{"remaining":0,"orders":3,"held":3},"statuses":[201,409]}
+# Subtest: TC-25–TC-27: seeded providers sign in and see only their own tours and orders
+    # Subtest: Provider 1 sees its own records in both lists
+    ok 1 - Provider 1 sees its own records in both lists
+      ---
+      duration_ms: 64.2075
+      type: 'test'
+      ...
+    # Subtest: Provider 1 has no access to the other fixture or admin portal
+    ok 2 - Provider 1 has no access to the other fixture or admin portal
+      ---
+      duration_ms: 80.0608
+      type: 'test'
+      ...
+    # Subtest: Provider 2 sees its own records in both lists
+    ok 3 - Provider 2 sees its own records in both lists
+      ---
+      duration_ms: 61.4567
+      type: 'test'
+      ...
+    # Subtest: Provider 2 has no access to the other fixture or admin portal
+    ok 4 - Provider 2 has no access to the other fixture or admin portal
+      ---
+      duration_ms: 73.7057
+      type: 'test'
+      ...
+    1..4
+ok 2 - TC-25–TC-27: seeded providers sign in and see only their own tours and orders
+  ---
+  duration_ms: 710.2133
+  type: 'test'
+  ...
+1..2
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1473.4112

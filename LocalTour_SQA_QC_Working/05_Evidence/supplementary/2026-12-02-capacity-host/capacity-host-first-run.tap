@@ -1,0 +1,94 @@
+TAP version 13
+# ERROR 1054 (42S22) at line 1: Unknown column 'people' in 'field list'
+# ERROR 1054 (42S22) at line 1: Unknown column 'people' in 'field list'
+# Subtest: TC-08: real bookings at capacity, above capacity, and two requests for the last seat
+    # Subtest: one above capacity is refused; booking exactly the remaining seats succeeds
+    not ok 1 - one above capacity is refused; booking exactly the remaining seats succeeds
+      ---
+      duration_ms: 37.7751
+      type: 'test'
+      location: 'C:\\Users\\phong\\OneDrive\\lập trình\\Project\\qaqc_rp\\LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\local_booking_host_qa.mjs:115:19'
+      failureType: 'testCodeFailure'
+      error: |-
+        Command failed: C:\xampp\mysql\bin\mysql.exe --no-defaults --protocol=TCP -h 127.0.0.1 -P 3308 -u root -D db_localtour_qa -N -e SELECT remaining, (SELECT COUNT(*) FROM bookings WHERE schedule_id = schedules.id),
+              (SELECT COALESCE(SUM(people), 0) FROM bookings WHERE schedule_id = schedules.id AND status = 'awaiting_payment')
+              FROM schedules WHERE id = 'd0000000-0000-4000-8000-000000000003' AND DATABASE() = 'db_localtour_qa' AND @@port = 3308
+        ERROR 1054 (42S22) at line 1: Unknown column 'people' in 'field list'
+        
+      code: 'ERR_TEST_FAILURE'
+      stack: |-
+        genericNodeError (node:internal/errors:986:15)
+        wrappedFn (node:internal/errors:540:14)
+        checkExecSyncError (node:child_process:942:11)
+        execFileSync (node:child_process:978:15)
+        databaseSnapshot (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_booking_host_qa.mjs:65:20)
+        TestContext.<anonymous> (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_booking_host_qa.mjs:116:24)
+        Test.runInAsyncScope (node:async_hooks:227:14)
+        Test.run (node:internal/test_runner/test:1402:25)
+        Test.start (node:internal/test_runner/test:1262:17)
+        TestContext.test (node:internal/test_runner/test:400:20)
+      ...
+    # Subtest: two separate PHP workers compete for the last seat
+    not ok 2 - two separate PHP workers compete for the last seat
+      ---
+      duration_ms: 33.8588
+      type: 'test'
+      location: 'C:\\Users\\phong\\OneDrive\\lập trình\\Project\\qaqc_rp\\LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\local_booking_host_qa.mjs:129:19'
+      failureType: 'testCodeFailure'
+      error: |-
+        Command failed: C:\xampp\mysql\bin\mysql.exe --no-defaults --protocol=TCP -h 127.0.0.1 -P 3308 -u root -D db_localtour_qa -N -e SELECT remaining, (SELECT COUNT(*) FROM bookings WHERE schedule_id = schedules.id),
+              (SELECT COALESCE(SUM(people), 0) FROM bookings WHERE schedule_id = schedules.id AND status = 'awaiting_payment')
+              FROM schedules WHERE id = 'd0000000-0000-4000-8000-000000000005' AND DATABASE() = 'db_localtour_qa' AND @@port = 3308
+        ERROR 1054 (42S22) at line 1: Unknown column 'people' in 'field list'
+        
+      code: 'ERR_TEST_FAILURE'
+      stack: |-
+        genericNodeError (node:internal/errors:986:15)
+        wrappedFn (node:internal/errors:540:14)
+        checkExecSyncError (node:child_process:942:11)
+        execFileSync (node:child_process:978:15)
+        databaseSnapshot (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_booking_host_qa.mjs:65:20)
+        TestContext.<anonymous> (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_booking_host_qa.mjs:130:24)
+        Test.runInAsyncScope (node:async_hooks:227:14)
+        Test.run (node:internal/test_runner/test:1402:25)
+        Test.start (node:internal/test_runner/test:1262:17)
+        TestContext.test (node:internal/test_runner/test:400:20)
+      ...
+    1..2
+not ok 1 - TC-08: real bookings at capacity, above capacity, and two requests for the last seat
+  ---
+  duration_ms: 333.144
+  type: 'test'
+  location: 'C:\\Users\\phong\\OneDrive\\lập trình\\Project\\qaqc_rp\\LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\local_booking_host_qa.mjs:111:1'
+  failureType: 'subtestsFailed'
+  error: '2 subtests failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: TC-25–TC-27: seeded providers sign in and see only their own tours and orders
+    # Subtest: Provider 1 sees its own records in both lists
+    ok 1 - Provider 1 sees its own records in both lists
+      ---
+      duration_ms: 46.378
+      type: 'test'
+      ...
+    # Subtest: Provider 2 sees its own records in both lists
+    ok 2 - Provider 2 sees its own records in both lists
+      ---
+      duration_ms: 78.8676
+      type: 'test'
+      ...
+    1..2
+ok 2 - TC-25–TC-27: seeded providers sign in and see only their own tours and orders
+  ---
+  duration_ms: 554.0462
+  type: 'test'
+  ...
+1..2
+# tests 6
+# suites 0
+# pass 3
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 965.5684

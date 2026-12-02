@@ -1,4 +1,65 @@
-# HANDOFF — LocalTour SQA/QC Completion & Tooling Package (v1.0)
+# HANDOFF — LocalTour SQA/QC Completion & Tooling Package
+
+## Bàn giao hiện tại (v1.1, 02/12/2026)
+
+**Trạng thái: đã có kết quả kiểm thử nội bộ, còn việc trước nghiệm thu.** Phần v1.0 bên dưới mô tả máy và mốc của lần bàn giao trước. Dùng phần v1.1 này để tiếp tục công việc trong `qaqc_rp`.
+
+### Nhánh và môi trường hiện tại
+
+- Làm việc trên `qaqc_rp:test_1`. Checkpoint gần nhất `6f70af4` (`Record customer and operating settings QA`). Đợt gộp và cập nhật handoff đang ở working tree, chưa commit/push. `main` vẫn ở `26f0d69`.
+- `LocalTour_Project/` là snapshot 399 file từ `c3859d5`, được `qaqc_rp` theo dõi trực tiếp từ `f323b62`. Source QA có thể sửa trên `test_1`. Git trong thư mục này sử dụng repo cha `qaqc_rp`.
+- Windows 11, PHP 8.2.12 tại `C:\xampp\php\php.exe`, MariaDB 10.4.32. Web QA `127.0.0.1:8088`, DB QA `127.0.0.1:3308/db_localtour_qa`, datadir riêng ngoài repo. Khi đổi máy, tạo instance QA riêng và cấu hình `LocalTour_Project/src/.env` từ mẫu. `.env` đang được Git ignore.
+- Từ `LocalTour_Project/src`, dùng `scripts/install_database.php` và `scripts/check_install.php`. Chạy web bằng `C:\xampp\php\php.exe -S 127.0.0.1:8088 -t public public/router.php`. `TC-08` cần thêm tiến trình PHP bind `127.0.0.1:8089` cùng DB QA để gửi hai yêu cầu song song. Cổng `8089` hiện đã dừng.
+- Các runner có luồng quản trị đọc `LOCALTOUR_QA_ADMIN_PASSWORD`. Tạo lại mật khẩu admin mẫu bằng `scripts/create_admin.php --email=admin@localtour.test --generate` trỏ đúng DB QA. Đưa mật khẩu vào biến môi trường phiên kiểm thử rồi xóa sau khi chạy. Runner tạo dữ liệu mẫu và thay đổi nghiệp vụ trên DB QA.
+
+### Bằng chứng đợt kiểm thử gộp
+
+Source ứng dụng của ba lượt dưới đây dùng checkpoint `6f70af4`. Các script kiểm thử đợt này đang nằm trong working tree. Số bài và bước con trong TAP khác với số ca `TC-*` theo catalog.
+
+| Lượt | Kết quả | Bằng chứng |
+| --- | --- | --- |
+| Kiểm thử HTTP và đối chiếu DB | 23/23. Danh mục/chi tiết tour, thống kê admin, quản lý nội dung và nguồn, tương tác tour, bình luận, kiểm duyệt đánh giá, hồ sơ khách hàng. | [http-combined-final.tap](LocalTour_SQA_QC_Working/05_Evidence/supplementary/2026-12-02-consolidated/http-combined-final.tap) |
+| Đặt tour và xử lý đơn | 5/5. Vé người lớn/trẻ em, phụ thu nhóm và tùy chọn theo khách, đặt gói, giữ chỗ 30 phút, từ chối xác nhận đơn chưa trả, đối chiếu khoản mẫu, đổi ngày và hủy. | [booking-supported.tap](LocalTour_SQA_QC_Working/05_Evidence/supplementary/2026-12-02-consolidated/booking-supported.tap) |
+| Trình duyệt headless | 16/16. Chrome desktop, Chrome giả lập 360 px và Edge desktop. Trung vị thời gian hiện nội dung chính 494 ms cho danh sách, 581 ms cho trang chi tiết, mỗi trang đo 3 lần. | [browser-accepted.tap](LocalTour_SQA_QC_Working/05_Evidence/supplementary/2026-12-02-consolidated/browser-accepted.tap) |
+
+Các lượt trước đạt được giữ làm đối chiếu. Các lỗi đã sửa trong quá trình chạy lại gồm selector so sánh, chờ phần tử sau khi tải lại và ảnh test nhỏ hơn kích thước hợp lệ. Bộ chia sẻ TC-33 dùng stub Web Share/clipboard để kiểm tra URL trong trình duyệt. Đối chiếu thanh toán dùng bản ghi VietQR mẫu và thao tác quản trị nội bộ.
+
+### Đối chiếu hiện tại 49 System Test Case
+
+Đây là kết quả đối chiếu từ bằng chứng nội bộ qua các checkpoint `f323b62` đến `6f70af4`. Các checkpoint này dùng cùng source ứng dụng baseline. Checklist chính thức `UAT-01`–`UAT-64` thuộc PCG.
+
+| Trạng thái | Số ca | Mã ca |
+| --- | ---: | --- |
+| Pass | 29 | TC-01–08, TC-13–18, TC-21, TC-23–27, TC-29, TC-31–32, TC-34–37, TC-42, TC-46 |
+| Partial | 18 | TC-09–12, TC-19–20, TC-22, TC-30, TC-33, TC-38–39, TC-41, TC-43–45, TC-47–49 |
+| Blocked | 1 | TC-40 |
+| Not Run | 1 | TC-28 |
+
+### Việc còn lại, theo thứ tự bàn giao
+
+1. **Lưu checkpoint và đồng bộ hồ sơ.** Kiểm tra `git status`, `git diff --check` rồi commit đợt gộp trên `test_1`. Tab `QA_test_1_2026-12-02` của [Test Execution Register](LocalTour_SQA_QC_Working/03_QC_Test_Management/Test_Execution_Register.xlsx) mới cập nhật đến dòng `QA-28`. Thêm lượt gộp và đối chiếu mã ca bằng các log ở trên. Cập nhật báo cáo hiệu năng, môi trường, checklist và phần giới hạn. Khi cập nhật audit, thống nhất quy tắc tính `CHK-15` và đối chiếu chênh lệch cũ 23/32 so với số dòng trạng thái trong workbook.
+2. **Chạy các phần nghiệp vụ còn thiếu.**
+
+   | Mã ca | Phần cần chạy hoặc đối chiếu |
+   | --- | --- |
+   | TC-09–12 | Đã kiểm tra giữ chỗ, cửa sổ VietQR, từ chối xác nhận khi chưa trả, đối chiếu khoản mẫu và chống xác nhận lặp. Cần VNPay sandbox và tài khoản VietQR thử để chạy giao dịch, các kết quả sai số tiền/trạng thái và đối chiếu theo checklist. |
+   | TC-19–20 | Đã so sáu trạng thái và tổng theo bộ lọc ngày/tháng/năm, tổng thu trừ hoàn. Đối chiếu từng kỳ hiển thị và từng khoản hoàn đã hoàn tất với dữ liệu nguồn. |
+   | TC-22 | Đã tìm đúng mã đơn và mở chi tiết. Chạy thêm lọc theo trạng thái, tìm theo khách và rà trường hiển thị theo vai trò. |
+   | TC-28 | Tạo dữ liệu riêng cho lịch đã kết thúc, gồm thu/hoàn và phí đã chụp lúc đặt. Đối chiếu công thức, xác minh tài khoản nhận tiền thử, kiểm tra trùng khoản và ghi nhận chi trả bằng mã mẫu. |
+   | TC-30 | Đã chạy API lọc và UI lưu/xóa giá. Bổ sung điểm đón, nút quay lại và tổ hợp đủ điều kiện. |
+   | TC-33 | Đã kiểm tra URL qua stub ở trang chi tiết. Kiểm tra clipboard/bảng chia sẻ thật và nút trên thẻ tour. |
+   | TC-38–39 | Hồ sơ đã chạy nhập sai, chiều riêng tư giữa hai khách, đổi mật khẩu và tải/xóa ảnh. Bổ sung vai trò admin/đơn vị và các biên hồ sơ còn thiếu. Với Menu, kiểm tra điều hướng xuyên các trang đã đăng nhập và đối chiếu nội dung Trợ giúp với thông số vận hành. |
+   | TC-40–41, TC-49 | TC-40 cần người dùng mục tiêu để quan sát hoàn thành luồng. Đã chạy smoke người dùng chưa đăng nhập trên Chrome/Edge và viewport Chrome 360 px. Bổ sung đặt tour và các khu khách/admin/đơn vị trên từng trình duyệt, viewport. |
+   | TC-43–45, TC-47–48 | Mở rộng ma trận phân quyền/riêng tư ngoài các fixture đã chạy. Đã có bằng chứng idempotency, sức chứa, trả chỗ và audit. Cần kiểm tra rollback/phục hồi ở instance riêng và cập nhật các loại nội dung tour ngoài mô tả. |
+
+3. **Hoàn thiện bằng chứng công cụ và cài đặt.** Đã có PHP, Newman, Selenium và JMeter cục bộ. SonarQube chưa chạy trên máy hiện tại. Cần server/scanner và quyền tạo token QA. `S6-05` có một biên bản bổ sung, cần thử cài đặt trên các máy độc lập còn lại. Quy trình Task Scheduler chưa chạy. Giữ các lượt mới ở chế độ headless, không chụp ảnh nếu chưa được xác nhận riêng.
+4. **Chốt nghiệm thu bằng PCG.** Xác định commit ứng viên, chạy smoke và hồi quy trên đúng bản bàn giao. PCG chạy lại UAT sau sửa, đối chiếu đủ 64 ca, đạt 61/61 Must, xác nhận các mục 8–9 và quyết định nghiệm thu. Hiện chưa có xác nhận này.
+
+Runner chính: [HTTP và DB QA](LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_booking_host_qa.mjs) với `node --test --test-name-pattern='^Batch' <file>`. [Selenium QA](LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/consolidated_browser_qa.mjs) dùng `selenium-webdriver`, Chrome và Edge trên cổng QA, chạy bằng `node --test <file>`. Giữ phiên bản browser/driver và đường dẫn log kèm từng lượt.
+
+---
+
+## Hồ sơ bàn giao lịch sử (v1.0)
 
 | Field | Value |
 |---|---|

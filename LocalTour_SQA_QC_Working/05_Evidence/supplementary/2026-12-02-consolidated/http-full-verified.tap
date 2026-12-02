@@ -1,0 +1,172 @@
+TAP version 13
+# Subtest: Batch TC-31/32/34/35: likes, personal saves and comment moderation
+    # Subtest: TC-31: setting the same like twice is idempotent and count resets after removal
+    ok 1 - TC-31: setting the same like twice is idempotent and count resets after removal
+      ---
+      duration_ms: 61.9906
+      type: 'test'
+      ...
+    # Subtest: TC-32: saved tours are visible only in the owner list and can be removed
+    ok 2 - TC-32: saved tours are visible only in the owner list and can be removed
+      ---
+      duration_ms: 73.06
+      type: 'test'
+      ...
+    # Subtest: TC-34: comment length, rate limit, ownership and totals
+    ok 3 - TC-34: comment length, rate limit, ownership and totals
+      ---
+      duration_ms: 286.961
+      type: 'test'
+      ...
+    # Subtest: TC-35: admin hide/show requires a reason and updates public count and audit
+    ok 4 - TC-35: admin hide/show requires a reason and updates public count and audit
+      ---
+      duration_ms: 195.4157
+      type: 'test'
+      ...
+    1..4
+ok 1 - Batch TC-31/32/34/35: likes, personal saves and comment moderation
+  ---
+  duration_ms: 1006.5514
+  type: 'test'
+  ...
+# Subtest: Batch TC-36/37: customer rating and administrator moderation lifecycle
+    # Subtest: TC-36: validates boundaries and eligibility, and edits one pending review
+    ok 1 - TC-36: validates boundaries and eligibility, and edits one pending review
+      ---
+      duration_ms: 455.05
+      type: 'test'
+      ...
+    # Subtest: TC-37: rejects with a reason, requires resubmission, approves and removes
+    ok 2 - TC-37: rejects with a reason, requires resubmission, approves and removes
+      ---
+      duration_ms: 324.9254
+      type: 'test'
+      ...
+    1..2
+ok 2 - Batch TC-36/37: customer rating and administrator moderation lifecycle
+  ---
+  duration_ms: 1192.4749
+  type: 'test'
+  ...
+# Subtest: Batch TC-01/02/30/39: public catalog, tour detail, advanced filters and help pages
+    # Subtest: TC-01: public catalog matches eligible tour records and their summaries
+    ok 1 - TC-01: public catalog matches eligible tour records and their summaries
+      ---
+      duration_ms: 69.4653
+      type: 'test'
+      ...
+    # Subtest: TC-02: detail matches the selected tour and omits unavailable optional data
+    ok 2 - TC-02: detail matches the selected tour and omits unavailable optional data
+      ---
+      duration_ms: 88.6328
+      type: 'test'
+      ...
+    # Subtest: TC-30: date, price, duration and language filters apply and invalid ranges are rejected
+    ok 3 - TC-30: date, price, duration and language filters apply and invalid ranges are rejected
+      ---
+      duration_ms: 97.3404
+      type: 'test'
+      ...
+    # Subtest: TC-39: help and terms are public and render the operating information
+    ok 4 - TC-39: help and terms are public and render the operating information
+      ---
+      duration_ms: 71.6158
+      type: 'test'
+      ...
+    1..4
+ok 3 - Batch TC-01/02/30/39: public catalog, tour detail, advanced filters and help pages
+  ---
+  duration_ms: 367.6183
+  type: 'test'
+  ...
+# Subtest: Batch TC-17/18/19/20: admin dashboard totals and date filters reconcile to MariaDB
+    # Subtest: TC-17: customer total and active/locked counts exclude non-customers
+    ok 1 - TC-17: customer total and active/locked counts exclude non-customers
+      ---
+      duration_ms: 41.9666
+      type: 'test'
+      ...
+    # Subtest: TC-18: tour counts by state match eligible main/revision counts
+    ok 2 - TC-18: tour counts by state match eligible main/revision counts
+      ---
+      duration_ms: 28.3687
+      type: 'test'
+      ...
+    # Subtest: TC-19: all six order statuses and date-filtered day/month/year totals match
+    ok 3 - TC-19: all six order statuses and date-filtered day/month/year totals match
+      ---
+      duration_ms: 130.2036
+      type: 'test'
+      ...
+    # Subtest: TC-20: revenue is paid gross less completed refunds grouped by payment day
+    ok 4 - TC-20: revenue is paid gross less completed refunds grouped by payment day
+      ---
+      duration_ms: 28.8925
+      type: 'test'
+      ...
+    1..4
+ok 4 - Batch TC-17/18/19/20: admin dashboard totals and date filters reconcile to MariaDB
+  ---
+  duration_ms: 359.3352
+  type: 'test'
+  ...
+# Subtest: Batch TC-07/21/31/32/46/47: admin content and source metadata, owner rules and saved archived tours
+    # Subtest: TC-07/46: admin edit validates the source and only a verified tour receives a verification date
+    ok 1 - TC-07/46: admin edit validates the source and only a verified tour receives a verification date
+      ---
+      duration_ms: 109.5608
+      type: 'test'
+      ...
+    # Subtest: TC-21/47: only admin may approve, then a content edit affects only the target public tour
+    ok 2 - TC-21/47: only admin may approve, then a content edit affects only the target public tour
+      ---
+      duration_ms: 282.0427
+      type: 'test'
+      ...
+    # Subtest: TC-31/32: provider cannot like and a saved tour remains removable after it is archived
+    ok 3 - TC-31/32: provider cannot like and a saved tour remains removable after it is archived
+      ---
+      duration_ms: 344.6058
+      type: 'test'
+      ...
+    1..3
+ok 5 - Batch TC-07/21/31/32/46/47: admin content and source metadata, owner rules and saved archived tours
+  ---
+  duration_ms: 1105.8792
+  type: 'test'
+  ...
+# Subtest: Batch TC-38: profile atomicity, avatar upload and password change
+not ok 6 - Batch TC-38: profile atomicity, avatar upload and password change
+  ---
+  duration_ms: 414.4295
+  type: 'test'
+  location: 'C:\\Users\\phong\\OneDrive\\lập trình\\Project\\qaqc_rp\\LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\local_booking_host_qa.mjs:1035:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    422 !== 303
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 303
+  actual: 422
+  operator: 'strictEqual'
+  stack: |-
+    expectRedirect (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_booking_host_qa.mjs:695:12)
+    TestContext.<anonymous> (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/local_booking_host_qa.mjs:1064:11)
+    process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    async Test.run (node:internal/test_runner/test:1409:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Error: Test "Batch TC-38: profile atomicity, avatar upload and password change" at LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\local_booking_host_qa.mjs:1035:1 generated asynchronous activity after the test ended. This activity created the error "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\\n\\n  assert(!this.paused)\\n" and would have caused the test to fail, but instead triggered an uncaughtException event.
+1..6
+# tests 23
+# suites 0
+# pass 22
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4524.5023

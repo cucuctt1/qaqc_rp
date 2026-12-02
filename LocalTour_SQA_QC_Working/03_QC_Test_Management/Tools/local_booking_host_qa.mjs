@@ -515,3 +515,172 @@ test('TC-13/TC-23/TC-24: order expiry and administrative cancellation', async (c
         context.diagnostic(JSON.stringify({ case: 'paid-cancellation', refundRequests: 1, fullAmount: true, returnedSeats: 1 }));
     });
 });
+
+test('TC-15: public review list and score use approved reviews only', async () => {
+    const existingMarker = qaDatabase(`SELECT content FROM reviews WHERE tour_id = '${tourId}'
+        AND moderation_status = 'rejected' AND content LIKE 'Hidden QA review %' LIMIT 1`);
+    const rejected = randomUUID();
+    const marker = existingMarker || `Hidden QA review ${rejected}`;
+    if (!existingMarker) {
+        const inserted = qaDatabase(`INSERT INTO reviews (id, booking_id, tour_id, rating, content, moderation_status, created_at)
+            SELECT '${rejected}', b.id, s.tour_id, 1, '${marker}', 'rejected', NOW()
+            FROM bookings b JOIN schedules s ON s.id = b.schedule_id LEFT JOIN reviews r ON r.booking_id = b.id
+            WHERE s.tour_id = '${tourId}' AND b.status = 'completed' AND r.id IS NULL
+              AND DATABASE() = 'db_localtour_qa' AND @@port = 3308 LIMIT 1; SELECT ROW_COUNT()`);
+        assert.equal(inserted, '1');
+    }
+    const fixture = qaDatabase(`SELECT id, moderation_status FROM reviews WHERE tour_id = '${tourId}'`).split('\n').map((row) => row.trim().split('\t'));
+    const approved = fixture.filter(([, state]) => state === 'approved').map(([id]) => id);
+    assert.ok(approved.length > 0 && approved.length <= 5);
+    assert.ok(fixture.some(([, state]) => state === 'pending') && fixture.some(([, state]) => state === 'rejected'));
+    const [count, average] = qaDatabase(`SELECT COUNT(*), ROUND(AVG(rating), 1) FROM reviews
+        WHERE tour_id = '${tourId}' AND moderation_status = 'approved'`).split('\t').map(Number);
+    const response = await request(`/api/tours/${tourId}`);
+    assert.equal(response.status, 200);
+    const { data } = await response.json();
+    assert.equal(data.tour.review_count, count);
+    assert.equal(Number(data.tour.rating_avg), average);
+    assert.deepEqual(data.reviews.map((review) => review.review_id).sort(), approved.sort());
+    const page = await pageText(`/tours/${tourId}`);
+    assert.ok(!page.includes(marker), 'Rejected review stays hidden in HTML');
+
+    const emptyTour = 'c0000000-0000-4000-8000-000000000009';
+    const empty = await request(`/api/tours/${emptyTour}`);
+    assert.equal(empty.status, 200);
+    const noReviews = (await empty.json()).data;
+    assert.equal(noReviews.tour.review_count, 0);
+    assert.deepEqual(noReviews.reviews, []);
+    assert.ok((await pageText(`/tours/${emptyTour}`)).includes('Chưa có đánh giá'));
+});
+
+test('TC-16: customer registration, password boundaries, login and logout session checks', async () => {
+    const email = `qa-auth-${randomBytes(8).toString('hex')}@localtour.test`;
+    const fields = { name: 'QA Auth Customer', email, phone: '0900000000', next: '/bookings' };
+    const password = `Q${randomBytes(4).toString('hex').slice(1)}`;
+    const short = password.slice(0, -1);
+    const shortRegistration = await formRequest('/register', { ...fields, password: short, password_confirm: short });
+    assert.equal(shortRegistration.response.status, 422);
+    assert.ok((await shortRegistration.response.text()).includes('Mật khẩu tối thiểu 8 ký tự'), '7-character password is rejected');
+    const signedUp = await submitAccount('/register', { ...fields, password, password_confirm: password });
+    const hashCheck = qaDatabase(`SELECT (password_hash LIKE '$2y$%' AND CHAR_LENGTH(password_hash) = 60)
+        FROM users WHERE email = '${email}' AND role = 'customer'`);
+    assert.equal(hashCheck, '1', 'QA customer password is stored as a bcrypt hash');
+    const accountPage = await pageText('/bookings', signedUp);
+    assert.ok(accountPage.includes('Đơn của tôi'));
+    const duplicate = await formRequest('/register', { ...fields, email: email.toUpperCase(), password, password_confirm: password });
+    assert.equal(duplicate.response.status, 409);
+    await duplicate.response.body?.cancel();
+
+    const wrong = await formRequest('/login', { email, password: 'incorrect-qa-password', next: '/bookings' });
+    assert.equal(wrong.response.status, 401);
+    await wrong.response.body?.cancel();
+    const badCsrf = await request('/login', { form: { email, password, next: '/bookings', _csrf: 'invalid' } });
+    assert.equal(badCsrf.status, 403);
+    await badCsrf.body?.cancel();
+    const signedIn = await submitAccount('/login', { email: email.toUpperCase(), password, next: '/bookings' });
+    const rejectedLogout = await request('/logout', { cookie: signedIn, form: { _csrf: 'invalid' } });
+    assert.equal(rejectedLogout.status, 303);
+    await rejectedLogout.body?.cancel();
+    const beforeLogout = await pageText('/bookings', signedIn);
+    const logout = await request('/logout', { cookie: signedIn, form: { _csrf: input(beforeLogout, '_csrf') } });
+    assert.equal(logout.status, 303);
+    await logout.body?.cancel();
+    const afterLogout = await request('/bookings', { cookie: signedIn });
+    assert.equal(afterLogout.status, 303);
+    assert.equal(new URL(afterLogout.headers.get('location'), primary).pathname, '/login');
+    await afterLogout.body?.cancel();
+});
+
+test('TC-29: admin settings validate boundaries, update booking rules and preserve audit history', async (context) => {
+    const password = process.env.LOCALTOUR_QA_ADMIN_PASSWORD;
+    assert.ok(password);
+    const admin = await submitAccount('/admin/login', { email: 'admin@localtour.test', password, next: '/admin' });
+    const settingsPath = '/admin/settings';
+    const original = Object.fromEntries(qaDatabase(`SELECT name, value FROM settings
+        WHERE name IN ('commission_percent','hold_minutes','booking_cutoff_minutes','vietqr_cutoff_hours')`).split('\n').map((row) => row.trim().split('\t')));
+    assert.equal(Object.keys(original).length, 4);
+    assert.ok(Object.values(original).every((value) => /^\d+(\.\d+)?$/.test(value)));
+    const changed = { commission_percent: '12,5', hold_minutes: '5', booking_cutoff_minutes: '0', vietqr_cutoff_hours: '168' };
+    const adminId = qaDatabase("SELECT id FROM users WHERE email = 'admin@localtour.test' AND role = 'admin'");
+    assert.match(adminId, /^[a-f0-9-]{36}$/);
+    const auditCount = () => Number(qaDatabase("SELECT COUNT(*) FROM admin_logs WHERE target_type = 'setting' AND action = 'setting_update'"));
+    const before = auditCount();
+    const csrf = input(await pageText(settingsPath, admin), '_csrf');
+    const invalid = await request(settingsPath, { cookie: admin, form: {
+        commission_percent: '100,01', hold_minutes: '4', booking_cutoff_minutes: '1441', vietqr_cutoff_hours: '169', _csrf: csrf,
+    } });
+    assert.equal(invalid.status, 422);
+    await invalid.body?.cancel();
+    assert.equal(auditCount(), before);
+
+    const [startLocal, endLocal] = qaDatabase(`SELECT DATE_FORMAT(NOW() + INTERVAL 30 MINUTE, '%Y-%m-%dT%H:%i'),
+        DATE_FORMAT(NOW() + INTERVAL 90 MINUTE, '%Y-%m-%dT%H:%i')`).split('\t');
+    assert.ok([startLocal, endLocal].every((time) => /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(time)));
+    const schedulePath = `/admin/tours/${tourId}/schedules`;
+    const scheduleForm = { starts_at: startLocal, ends_at: endLocal, capacity: '7', adult_price: '671234', child_price: '' };
+    await redirectFrom(schedulePath, schedulePath, admin, scheduleForm, 'created');
+    const nearDeparture = qaDatabase(`SELECT id FROM schedules WHERE tour_id = '${tourId}'
+        AND starts_at = '${startLocal.replace('T', ' ')}:00' AND capacity = 7 AND status = 'open'`);
+    assert.match(nearDeparture, /^[a-f0-9-]{36}$/);
+    const availabilityPath = `/api/schedules/${nearDeparture}/availability?people=1`;
+    const bookable = async () => {
+        const response = await request(availabilityPath);
+        assert.equal(response.status, 200);
+        return (await response.json()).data.bookable;
+    };
+
+    try {
+        const availableBefore = qaDatabase(`SELECT starts_at > NOW() + INTERVAL ${Number(original.booking_cutoff_minutes)} MINUTE
+            FROM schedules WHERE id = '${nearDeparture}'`) === '1';
+        assert.equal(await bookable(), availableBefore, 'Near-term availability follows the original cutoff');
+        await redirectFrom(settingsPath, settingsPath, admin, changed, 'saved');
+        assert.equal(await bookable(), true, 'A zero-minute cutoff opens the near-term departure');
+        const updates = Object.entries(changed).filter(([key, value]) => Number(original[key]) !== Number(value.replace(',', '.'))).length;
+        assert.equal(auditCount(), before + updates);
+        const metadata = qaDatabase(`SELECT COUNT(*) FROM settings WHERE updated_by = '${adminId}' AND updated_at IS NOT NULL
+            AND name IN ('commission_percent','hold_minutes','booking_cutoff_minutes','vietqr_cutoff_hours')`);
+        assert.ok(Number(metadata) >= updates);
+
+        const [departure] = await eligibleDepartures({ capacityBoundary: false });
+        assert.ok(departure, 'Need a usable QA departure');
+        const account = await customer();
+        const booking = await (await prepareBooking(account, departure, 1))();
+        assert.equal(booking.status, 201, booking.message);
+        assert.match(booking.code, /^LT[A-Z0-9]+$/);
+        const [hold, commission] = qaDatabase(`SELECT TIMESTAMPDIFF(MINUTE, created_at, hold_expires_at), commission_rate
+            FROM bookings WHERE code = '${booking.code}'`).split('\t').map(Number);
+        assert.equal(hold, 5);
+        assert.equal(commission, 12.5);
+        const [start, deadline, cutoff, open] = qaDatabase(`SET @qa_user = (SELECT user_id FROM bookings WHERE code = '${booking.code}');
+            CALL NTK_sp_booking_payment_options(@qa_user, '${booking.code}')`).split('\t');
+        assert.ok(start && deadline);
+        assert.equal(cutoff, '168');
+        const expectedOpen = qaDatabase(`SELECT (s.starts_at >= NOW() + INTERVAL 168 HOUR)
+            FROM bookings b JOIN schedules s ON s.id = b.schedule_id WHERE b.code = '${booking.code}'`);
+        assert.equal(open, expectedOpen);
+        for (const settingChange of ["SET value = 'qa-invalid'", "SET name = 'qa_hidden_vietqr_cutoff_hours'"]) {
+            const [, , defaultCutoff] = qaDatabase(`START TRANSACTION;
+                UPDATE settings ${settingChange} WHERE name = 'vietqr_cutoff_hours' AND DATABASE() = 'db_localtour_qa' AND @@port = 3308;
+                SET @qa_user = (SELECT user_id FROM bookings WHERE code = '${booking.code}');
+                CALL NTK_sp_booking_payment_options(@qa_user, '${booking.code}'); ROLLBACK`).split('\t');
+            assert.equal(defaultCutoff, '24', 'VietQR cutoff defaults to 24 hours with an invalid or missing setting');
+        }
+        const bookingId = qaDatabase(`SELECT id FROM bookings WHERE code = '${booking.code}'`);
+        assert.match(bookingId, /^[a-f0-9-]{36}$/);
+        await redirectFrom(`/admin/bookings/${bookingId}/status`, `/admin/bookings/${bookingId}`, admin,
+            { status: 'cancelled', note: 'Restore QA seat after settings test' }, 'status');
+        context.diagnostic(JSON.stringify({ settingsUpdated: updates, holdMinutes: hold, commissionPercent: commission, vietqrCutoffHours: Number(cutoff) }));
+    } finally {
+        const page = await pageText(settingsPath, admin);
+        const restore = await request(settingsPath, { cookie: admin, form: { ...original, _csrf: input(page, '_csrf') } });
+        assert.equal(restore.status, 303, 'Restore QA settings after test');
+        await restore.body?.cancel();
+        const restored = Object.fromEntries(qaDatabase(`SELECT name, value FROM settings
+            WHERE name IN ('commission_percent','hold_minutes','booking_cutoff_minutes','vietqr_cutoff_hours')`).split('\n').map((row) => row.trim().split('\t')));
+        for (const [key, value] of Object.entries(original)) {
+            assert.equal(Number(restored[key]), Number(value), `${key} restored`);
+        }
+        const editSchedule = `/admin/schedules/${nearDeparture}/edit`;
+        await redirectFrom(editSchedule, editSchedule, admin, { ...scheduleForm, status: 'cancelled' }, 'updated');
+    }
+});

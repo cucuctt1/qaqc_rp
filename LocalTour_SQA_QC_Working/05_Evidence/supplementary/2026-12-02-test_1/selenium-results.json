@@ -1,0 +1,29 @@
+{
+  "base_url": "http://127.0.0.1:8088",
+  "results": [
+    {
+      "id": "SEL-01",
+      "name": "Home page loads without PHP fatal error",
+      "status": "PASS",
+      "duration_ms": 743
+    },
+    {
+      "id": "SEL-02",
+      "name": "Tours catalog page renders",
+      "status": "PASS",
+      "duration_ms": 67
+    },
+    {
+      "id": "SEL-03",
+      "name": "Login page renders email/password form",
+      "status": "PASS",
+      "duration_ms": 114
+    },
+    {
+      "id": "SEL-04",
+      "name": "Unauthenticated /admin redirects to login",
+      "status": "PASS",
+      "duration_ms": 53
+    }
+  ]
+}

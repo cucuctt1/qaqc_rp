@@ -1,0 +1,13 @@
+✔ Tour list renders the catalog (123.6626ms)
+✔ Seeded tour detail renders the tour heading (331.9861ms)
+✔ Unknown tour returns 404 (33.449ms)
+✔ Guest is redirected from the admin dashboard (11.8406ms)
+✔ QA admin can sign in and open the dashboard (176.228ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 760.309

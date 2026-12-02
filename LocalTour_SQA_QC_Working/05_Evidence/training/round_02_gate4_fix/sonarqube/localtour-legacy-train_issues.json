@@ -1,0 +1,559 @@
+﻿{
+    "total":  9,
+    "p":  1,
+    "ps":  500,
+    "paging":  {
+                   "pageIndex":  1,
+                   "pageSize":  500,
+                   "total":  9
+               },
+    "effortTotal":  42,
+    "issues":  [
+                   {
+                       "key":  "9fed6faf-0133-4ec0-a354-44f8e4fff681",
+                       "rule":  "php:S1764",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/controllers/AdminBookingController.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  80,
+                       "hash":  "2848454ad62591bff15b478fa79b7a12",
+                       "textRange":  {
+                                         "startLine":  80,
+                                         "endLine":  80,
+                                         "startOffset":  56,
+                                         "endOffset":  95
+                                     },
+                       "flows":  [
+                                     {
+                                         "locations":  [
+                                                           {
+                                                               "component":  "localtour-legacy-train:app/controllers/AdminBookingController.php",
+                                                               "textRange":  {
+                                                                                 "startLine":  80,
+                                                                                 "endLine":  80,
+                                                                                 "startOffset":  13,
+                                                                                 "endOffset":  52
+                                                                             },
+                                                               "msgFormattings":  [
+
+                                                                                  ]
+                                                           }
+                                                       ]
+                                     }
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Identical sub-expressions on both sides of operator \"||\"",
+                       "effort":  "2min",
+                       "debt":  "2min",
+                       "author":  "",
+                       "tags":  [
+                                    "suspicious"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "LOGICAL",
+                       "cleanCodeAttributeCategory":  "INTENTIONAL",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "044a6c11-049a-455f-bbc8-24e67dde7996",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/views/account/partials/email_verify.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  118,
+                       "hash":  "0b5d0c14254a6e0e0f51dbf83a12018a",
+                       "textRange":  {
+                                         "startLine":  118,
+                                         "endLine":  118,
+                                         "startOffset":  36,
+                                         "endOffset":  190
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "19031679-285c-4f1b-8811-7f092c5e5224",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/views/account/settings.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  169,
+                       "hash":  "3946de394a774c2a6a97fc7b0697b593",
+                       "textRange":  {
+                                         "startLine":  169,
+                                         "endLine":  169,
+                                         "startOffset":  28,
+                                         "endOffset":  123
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "ed66441c-edab-4716-a553-8ce0e6eeddaf",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/views/account/settings.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  175,
+                       "hash":  "7a313f7fc45b3b34d362fd2e4bb09a81",
+                       "textRange":  {
+                                         "startLine":  175,
+                                         "endLine":  176,
+                                         "startOffset":  28,
+                                         "endOffset":  120
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "0a8f5b7d-8fab-44ca-b1aa-0aa7519ca40a",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/views/account/settings.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  178,
+                       "hash":  "ad99ed2838007fb67fde7aa8bdc73239",
+                       "textRange":  {
+                                         "startLine":  178,
+                                         "endLine":  179,
+                                         "startOffset":  28,
+                                         "endOffset":  253
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "a2f15395-6cd2-48c3-bf44-08ddae320587",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/views/account/settings.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  218,
+                       "hash":  "0b5d0c14254a6e0e0f51dbf83a12018a",
+                       "textRange":  {
+                                         "startLine":  218,
+                                         "endLine":  218,
+                                         "startOffset":  24,
+                                         "endOffset":  178
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "5f4ec7af-8a92-47f6-b768-cadd9d3c6782",
+                       "rule":  "Web:S6845",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/views/tours/compare.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  72,
+                       "hash":  "eaaa54aca3df79487fc97d52c8edb91d",
+                       "textRange":  {
+                                         "startLine":  72,
+                                         "endLine":  72,
+                                         "startOffset":  8,
+                                         "endOffset":  123
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "\"tabindex\" should only be declared on interactive elements.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "CODE_SMELL",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       },
+                                       {
+                                           "softwareQuality":  "MAINTAINABILITY",
+                                           "severity":  "LOW"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "2483b2a9-e512-4b95-ad31-923329751a91",
+                       "rule":  "Web:S6825",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-legacy-train:app/views/tours/compare.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  127,
+                       "hash":  "ad1aab5eaebae12569d339eabe18cf56",
+                       "textRange":  {
+                                         "startLine":  127,
+                                         "endLine":  127,
+                                         "startOffset":  24,
+                                         "endOffset":  86
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "aria-hidden=\"true\" must not be set on focusable elements.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "CODE_SMELL",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "5918b5a2-335c-46b5-ac35-7d90945feacd",
+                       "rule":  "php:S2092",
+                       "severity":  "MINOR",
+                       "component":  "localtour-legacy-train:core/Auth.php",
+                       "project":  "localtour-legacy-train",
+                       "line":  29,
+                       "hash":  "11a78836becc431047bfe08ce8ab48dc",
+                       "textRange":  {
+                                         "startLine":  29,
+                                         "endLine":  29,
+                                         "startOffset":  8,
+                                         "endOffset":  33
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Make sure creating this cookie without the \"secure\" flag is safe here.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "cwe",
+                                    "privacy",
+                                    "former-hotspot"
+                                ],
+                       "creationDate":  "2026-12-03T00:46:20+0700",
+                       "updateDate":  "2026-12-03T00:46:20+0700",
+                       "type":  "VULNERABILITY",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "COMPLETE",
+                       "cleanCodeAttributeCategory":  "INTENTIONAL",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "SECURITY",
+                                           "severity":  "LOW"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   }
+               ],
+    "components":  [
+                       {
+                           "key":  "localtour-legacy-train:app/views/tours/compare.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "compare.php",
+                           "longName":  "app/views/tours/compare.php",
+                           "path":  "app/views/tours/compare.php"
+                       },
+                       {
+                           "key":  "localtour-legacy-train:app/views/account/settings.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "settings.php",
+                           "longName":  "app/views/account/settings.php",
+                           "path":  "app/views/account/settings.php"
+                       },
+                       {
+                           "key":  "localtour-legacy-train:app/controllers/AdminBookingController.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "AdminBookingController.php",
+                           "longName":  "app/controllers/AdminBookingController.php",
+                           "path":  "app/controllers/AdminBookingController.php"
+                       },
+                       {
+                           "key":  "localtour-legacy-train:app/views/account/partials/email_verify.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "email_verify.php",
+                           "longName":  "app/views/account/partials/email_verify.php",
+                           "path":  "app/views/account/partials/email_verify.php"
+                       },
+                       {
+                           "key":  "localtour-legacy-train:core/Auth.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "Auth.php",
+                           "longName":  "core/Auth.php",
+                           "path":  "core/Auth.php"
+                       },
+                       {
+                           "key":  "localtour-legacy-train",
+                           "enabled":  true,
+                           "qualifier":  "TRK",
+                           "name":  "LocalTour Legacy (Round 1 Seeded)",
+                           "longName":  "LocalTour Legacy (Round 1 Seeded)"
+                       }
+                   ],
+    "facets":  [
+
+               ]
+}

@@ -1,0 +1,11 @@
+--- a/src/app/controllers/BookingController.php
++++ b/src/app/controllers/BookingController.php
+@@ -247,7 +247,7 @@
+         $entries = array_values($this->inputArray('passengers'));
+         if ($entries === []) {
+             $errors['passengers'] = 'Vui lòng chọn ít nhất 1 khách.';
+-        } elseif (count($entries) >= BookingModel::PASSENGERS_MAX) {
++        } elseif (count($entries) > BookingModel::PASSENGERS_MAX) {
+             $errors['passengers'] = 'Mỗi đơn tối đa ' . BookingModel::PASSENGERS_MAX . ' khách.';
+         } else {
+             foreach ($entries as $index => $entry) {

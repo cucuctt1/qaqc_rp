@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/tour-detail.js
++++ b/src/public/assets/js/tour-detail.js
+@@ -171,7 +171,7 @@
+ 
+             $.each(rows, function (index, row) {
+                 row.$dec.prop('disabled', row.qty <= 0 || total <= 1);
+-                row.$inc.prop('disabled', max > 1 ? total >= max - 1 : total >= max);
++                row.$inc.prop('disabled', total >= max);
+                 row.$input.attr('max', row.qty + Math.max(0, max - total));
+                 if (row.qty > 0) {
+                     parts.push(row.qty + ' ' + row.label);

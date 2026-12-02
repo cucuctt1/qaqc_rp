@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "LocalTour Instructor Seed Verification (SEED-001..SEED-012)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Instructor-only comparative collection: clean build MUST PASS, legacy build MUST FAIL on boundary assertions."
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8088"
+    },
+    {
+      "key": "tour_id_1",
+      "value": "c0000000-0000-4000-8000-000000000001"
+    },
+    {
+      "key": "tour_id_2",
+      "value": "c0000000-0000-4000-8000-000000000002"
+    },
+    {
+      "key": "tour_id_3",
+      "value": "c0000000-0000-4000-8000-000000000003"
+    }
+  ],
+  "item": [
+    {
+      "name": "SEED-001: GET /api/tours?price_min=500000&price_max=500000 (Expect 200 on clean, 422 on legacy)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/tours?price_min=500000&price_max=500000"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Equal price bounds accepted (200)', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "SEED-002: GET /api/tours?q=<100 chars> (Expect 200 on clean, 400 on legacy)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/tours?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('100-char keyword accepted (200)', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "SEED-003: GET /api/compare?ids=3 tours (Expect 200 on clean, 422 on legacy)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/compare?ids={{tour_id_1}},{{tour_id_2}},{{tour_id_3}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('3-tour compare accepted (200)', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

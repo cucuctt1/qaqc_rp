@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/tour-list.js
++++ b/src/public/assets/js/tour-list.js
+@@ -138,7 +138,7 @@
+             if (maxPrice === null) {
+                 maxPrice = '';
+             }
+-            if (minPrice !== '' && maxPrice !== '' && +minPrice >= +maxPrice) {
++            if (minPrice !== '' && maxPrice !== '' && +minPrice > +maxPrice) {
+                 minPrice = '';
+                 maxPrice = '';
+             }

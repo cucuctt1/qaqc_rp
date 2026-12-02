@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "current_phase": "FINAL_VERIFICATION_COMPLETE",
+  "current_round": "FINAL_VERIFICATION",
+  "completed_developer_repair_runs": 1,
+  "maximum_developer_repair_runs": 3,
+  "legacy_baseline_commit": "b6e648c2364455c2515c4c5ee6498f82f8b35ea2",
+  "original_reference_commit": "c2156e97a8cf05b5286bc73315bb9069363edd0a",
+  "original_reference_snapshot": "c3859d5",
+  "current_target_repository": "localtour_project_recovery",
+  "current_target_commit": "5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c",
+  "current_target_tag": "recovery-run-01",
+  "latest_qa_feedback_path": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/FINAL_VERIFICATION/QA_Feedback/QA_FEEDBACK.md",
+  "latest_qa_feedback_json_path": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/FINAL_VERIFICATION/QA_Feedback/QA_FEEDBACK.json",
+  "latest_developer_fix_note_path": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_02/DEV_Fix_Notes/DEV_FIX_SUMMARY.md",
+  "latest_developer_fix_note_json_path": "LocalTour_SQA_QC_Working/07_Training_Repair_Cycle/ROUND_02/DEV_Fix_Notes/DEV_FIX_SUMMARY.json",
+  "open_defect_ids": [],
+  "fixed_retest_pending_defect_ids": [],
+  "verified_defect_ids": [
+    "TRN-DEF-001",
+    "TRN-DEF-002",
+    "TRN-DEF-003",
+    "TRN-DEF-004",
+    "TRN-DEF-005",
+    "TRN-DEF-006",
+    "TRN-DEF-007",
+    "TRN-DEF-008",
+    "TRN-DEF-009",
+    "TRN-DEF-010",
+    "TRN-DEF-011",
+    "TRN-DEF-012"
+  ],
+  "reopened_defect_ids": [],
+  "current_blockers": [
+    "SonarQube server (D:\\sonarqube-26.11.0.134175) is stopped on port 9000 and sonar-scanner is not in PATH; formal SonarQube Quality Gate for TRN-DEF-012 remains Blocked/Not Run pending user authorization to start server and generate token.",
+    "Microsoft Edge WebDriver session failed to initialize in headless mode (SessionNotCreatedError); Chrome desktop and Chrome 360px mobile executed cleanly.",
+    "VNPay sandbox credentials, real VietQR banking reconciliation, SMTP email, Google OAuth, and reCAPTCHA are intentionally disabled in isolated local training environment.",
+    "Official PCG UAT (UAT-01..UAT-64) has not been executed on the training build."
+  ],
+  "recommended_next_action": "Training repair cycle closed (1/3 developer repair runs used, early stop verified). Optional outside training scope: run formal SonarQube Quality Gate on CI/staging and execute official PCG UAT (UAT-01..UAT-64).",
+  "completion_recommendation": "Hoàn tất kiểm định cuối cùng (FINAL_VERIFICATION) — Đạt yêu cầu hoàn tất bài tập đào tạo QA/QC (12/12 Verified, 0 Reopened, 0 Regressions); chấp nhận có điều kiện về môi trường.",
+  "updated_at": "2026-12-03T00:18:00+07:00",
+  "history": [
+    {
+      "round": "ROUND_01",
+      "actor": "QA_QC",
+      "timestamp": "2026-12-02T23:05:00+07:00",
+      "target_commit": "b6e648c2364455c2515c4c5ee6498f82f8b35ea2",
+      "open_defects": 12,
+      "verified_defects": 0,
+      "recommendation": "Chưa đủ điều kiện nghiệm thu"
+    },
+    {
+      "round": "ROUND_01",
+      "actor": "DEV_RUN_1",
+      "timestamp": "2026-12-02T23:41:00+07:00",
+      "target_repository": "localtour_project_recovery",
+      "target_commit": "5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c",
+      "target_tag": "recovery-run-01",
+      "fixed_retest_pending": 12,
+      "open_defects": 12,
+      "verified_defects": 0,
+      "recommendation": "Chờ QA Round 2 kiểm thử lại độc lập"
+    },
+    {
+      "round": "ROUND_02",
+      "actor": "QA_QC",
+      "timestamp": "2026-12-03T00:05:00+07:00",
+      "target_repository": "localtour_project_recovery",
+      "target_commit": "5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c",
+      "target_tag": "recovery-run-01",
+      "open_defects": 0,
+      "verified_defects": 12,
+      "reopened_defects": 0,
+      "new_regressions": 0,
+      "recommendation": "Đủ điều kiện dừng sớm vòng sửa lỗi đào tạo (Chấp nhận có điều kiện về môi trường)"
+    },
+    {
+      "round": "FINAL_VERIFICATION",
+      "actor": "QA_QC",
+      "timestamp": "2026-12-03T00:18:00+07:00",
+      "target_repository": "localtour_project_recovery",
+      "target_commit": "5fb5ba63d472f606f1a9e6ffda61eb821dcf2b6c",
+      "target_tag": "recovery-run-01",
+      "open_defects": 0,
+      "verified_defects": 12,
+      "reopened_defects": 0,
+      "new_regressions": 0,
+      "evidence_audit_passed": "46/46",
+      "recommendation": "Hoàn tất kiểm định cuối cùng — Đạt yêu cầu bài tập đào tạo (Chấp nhận có điều kiện về môi trường)"
+    }
+  ]
+}

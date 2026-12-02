@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/tour-social.js
++++ b/src/public/assets/js/tour-social.js
+@@ -94,7 +94,7 @@
+     /** Nhãn + số (ẩn số khi bằng 0 hoặc chưa tải được). Thẻ: "Thích 12"; chi tiết: "Thích · 12". */
+     function labelled($el, label, count, srSuffix, variant) {
+         $el.append($('<span>').addClass('lt-social-btn__label').text(label));
+-        if (typeof count === 'number' && count >= 0) {
++        if (typeof count === 'number' && count > 0) {
+             if (variant === 'detail') {
+                 $el.append($('<span>').addClass('lt-social-btn__sep').attr('aria-hidden', 'true').text('·'));
+             }

@@ -1,0 +1,11 @@
+--- a/src/app/controllers/AdminChangeRequestController.php
++++ b/src/app/controllers/AdminChangeRequestController.php
+@@ -117,7 +117,7 @@
+         if ($refunds && $old['refund'] !== '') {
+             $digits = str_replace(['.', ',', ' '], '', $old['refund']);
+             $paid = (int) $request['paid_now_vnd'];
+-            if (!ctype_digit($digits) || strlen($digits) > 12 || (int) $digits >= $paid) {
++            if (!ctype_digit($digits) || strlen($digits) > 12 || (int) $digits > $paid) {
+                 $errors['refund'] = 'Số tiền hoàn từ 0đ đến số khách đã thanh toán (' . format_vnd($paid) . ').';
+             } else {
+                 $refund = (int) $digits;

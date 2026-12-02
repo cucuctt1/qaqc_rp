@@ -1,0 +1,11 @@
+--- a/src/app/controllers/TourListController.php
++++ b/src/app/controllers/TourListController.php
+@@ -61,7 +61,7 @@
+     public function apiIndex(): void
+     {
+         $keyword = $this->query('q');
+-        if (mb_strlen($keyword) >= TourListModel::KEYWORD_MAX_LENGTH) {
++        if (mb_strlen($keyword) > TourListModel::KEYWORD_MAX_LENGTH) {
+             $this->json(false, 'Từ khóa tìm kiếm tối đa 100 ký tự.', null, 400);
+         }
+ 

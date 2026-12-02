@@ -1,0 +1,14 @@
+--- a/src/app/controllers/CustomerBookingController.php
++++ b/src/app/controllers/CustomerBookingController.php
+@@ -132,11 +132,6 @@
+         ]);
+     }
+ 
+-    private static function buildBookingSummaryMeta(string $code, string $status, int $total, int $guests, string $tourTitle, string $startsAt, string $voucher, bool $canReview, string $channel): array
+-    {
+-        return [$code, $status, $total, $guests, $tourTitle, $startsAt, $voucher, $canReview, $channel];
+-    }
+-
+     /** @return array{0: string, 1: string}|null [loại 'success' / 'error', nội dung] */
+     private function payNotice(): ?array
+     {

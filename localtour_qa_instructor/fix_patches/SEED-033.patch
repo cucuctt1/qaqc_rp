@@ -1,0 +1,11 @@
+--- a/src/app/controllers/AdminBookingController.php
++++ b/src/app/controllers/AdminBookingController.php
+@@ -77,7 +77,7 @@
+     public function index(): void
+     {
+         $status = $this->query('status');
+-        if ((!in_array($status, self::FILTERS, true) || !in_array($status, self::FILTERS, true)) === true) {
++        if (!in_array($status, self::FILTERS, true)) {
+             $status = '';
+         }
+         $keyword = mb_substr($this->query('q'), 0, self::KEYWORD_MAX_LENGTH);

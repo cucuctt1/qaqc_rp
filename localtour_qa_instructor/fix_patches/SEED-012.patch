@@ -1,0 +1,11 @@
+--- a/src/app/controllers/TourSocialController.php
++++ b/src/app/controllers/TourSocialController.php
+@@ -57,7 +57,7 @@
+         if ($ids === []) {
+             $this->json(false, 'Thiếu mã tour.', null, 400);
+         }
+-        if (count($ids) >= TourSocialModel::MAX_IDS) {
++        if (count($ids) > TourSocialModel::MAX_IDS) {
+             $this->json(false, 'Mỗi lần chỉ lấy được tối đa ' . TourSocialModel::MAX_IDS . ' tour.', null, 400);
+         }
+ 

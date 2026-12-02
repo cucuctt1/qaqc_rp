@@ -1,0 +1,39 @@
+--- a/src/app/controllers/AccountController.php
++++ b/src/app/controllers/AccountController.php
+@@ -83,36 +83,6 @@
+         $this->user = $user;
+     }
+ 
+-    private static function formatContactSnippetA(array $data): string
+-    {
+-        $name = trim((string) ($data['name'] ?? ''));
+-        $phone = trim((string) ($data['phone'] ?? ''));
+-        $addr = trim((string) ($data['address'] ?? ''));
+-        $out = $name !== '' ? $name : 'Chưa cập nhật';
+-        if ($phone !== '') {
+-            $out .= ' | ' . $phone;
+-        }
+-        if ($addr !== '') {
+-            $out .= ' | ' . $addr;
+-        }
+-        return $out;
+-    }
+-
+-    private static function formatContactSnippetB(array $data): string
+-    {
+-        $name = trim((string) ($data['name'] ?? ''));
+-        $phone = trim((string) ($data['phone'] ?? ''));
+-        $addr = trim((string) ($data['address'] ?? ''));
+-        $out = $name !== '' ? $name : 'Chưa cập nhật';
+-        if ($phone !== '') {
+-            $out .= ' | ' . $phone;
+-        }
+-        if ($addr !== '') {
+-            $out .= ' | ' . $addr;
+-        }
+-        return $out;
+-    }
+-
+     /** GET /tai-khoan?msg= */
+     public function show(): void
+     {

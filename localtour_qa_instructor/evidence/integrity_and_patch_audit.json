@@ -1,0 +1,9 @@
+{
+  "baseline_files_checked": 400,
+  "baseline_hash_mismatches": 0,
+  "confidentiality_leaks": [],
+  "total_fix_patches": 40,
+  "valid_unified_diff_patches": 40,
+  "setup_dry_run_exit": 0,
+  "setup_safety_block_exit": 1
+}

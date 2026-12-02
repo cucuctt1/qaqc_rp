@@ -1,0 +1,11 @@
+--- a/src/app/controllers/TourCommentController.php
++++ b/src/app/controllers/TourCommentController.php
+@@ -53,7 +53,7 @@
+             'total' => $total,
+             'page' => $page,
+             'page_size' => TourCommentModel::PAGE_SIZE,
+-            'has_more' => $page * TourCommentModel::PAGE_SIZE <= $total,
++            'has_more' => $page * TourCommentModel::PAGE_SIZE < $total,
+         ]);
+     }
+ 

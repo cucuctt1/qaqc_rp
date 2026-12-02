@@ -1,0 +1,15 @@
+﻿[PASS] DEV-HTTP-006 (TRN-DEF-006) - commission_percent=100 accepted (303), 100.01 rejected (422), restored to 10
+[FAIL] DEV-HTTP-004 (TRN-DEF-004) - No confirmed paid booking found for TRN-DEF-004 test
+[PASS] DEV-HTTP-008 (TRN-DEF-008) - Review 9 chars rejected (0 rows in DB); 10 chars accepted (1 row saved in DB)
+[PASS] DEV-HTTP-009 (TRN-DEF-009) - 1000-char (CONTENT_MAX_LENGTH) comment -> 201, 1001-char -> 422, has_more=false (total=5)
+[FAIL] DEV-HTTP-002 (TRN-DEF-002) - Expected values to be strictly equal:
+
+409 !== 422
+
+[PASS] DEV-SEL-003 (TRN-DEF-003) - Compare list holds 3/3 tours and blocks 4th tour
+[PASS] DEV-SEL-007 (TRN-DEF-007) - Date displays 25/12/2026 and advanced filter badge displays '1'
+[PASS] DEV-SEL-010 (TRN-DEF-010) - No zero like count badges rendered on /tours
+[PASS] DEV-SEL-001 (TRN-DEF-001) - Per-person add-on multiplied by guests: 2 × Người lớn 1.300.000đ1 × Trẻ em 460.000đ3 × Thêm phần chè cuối tour 105.000đ
+[PASS] DEV-SEL-005 (TRN-DEF-005) - Admin monthly statistics display valid Tháng MM/YYYY labels (no Tháng -X)
+
+TOTAL: 10 cases, 8 PASS, 2 FAIL

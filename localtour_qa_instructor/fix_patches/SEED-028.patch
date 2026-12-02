@@ -1,0 +1,11 @@
+--- a/src/app/controllers/CompareController.php
++++ b/src/app/controllers/CompareController.php
+@@ -70,7 +70,7 @@
+         $tours = $this->compare->tours($ids);
+         $this->json(true, '', [
+             'tours' => $this->compare->headers($tours),
+-            'rows' => $this->compare->rows($this->compare->tours($ids) ?: $tours),
++            'rows' => $this->compare->rows($tours),
+             'skipped' => count($ids) - count($tours),
+         ]);
+     }

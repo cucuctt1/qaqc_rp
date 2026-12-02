@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/tour-comments.js
++++ b/src/public/assets/js/tour-comments.js
+@@ -60,7 +60,7 @@
+ 
+         function setCount(total) {
+             state.total = Math.max(0, Number(total) || 0);
+-            if (state.total > 1) {
++            if (state.total > 0) {
+                 $count.text(String(state.total)).prop('hidden', false);
+             } else {
+                 $count.text('').prop('hidden', true);

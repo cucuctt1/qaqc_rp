@@ -1,0 +1,35 @@
+Defect_ID,File_Path,Component,Change_Type,Description,Commit,Regression_Risk
+TRN-DEF-001,src/app/controllers/BookingController.php,Booking & Pricing,Bugfix,Normalize extra price_unit with mb_strtolower before PER_PERSON_UNITS check,e9be321,Low
+TRN-DEF-001,src/public/assets/js/booking.js,Booking & Pricing UI,Bugfix,Multiply per-person add-on quantity by total guests instead of hardcoded 1,e9be321,Low
+TRN-DEF-002,src/app/controllers/ScheduleController.php,Schedule Availability API,Bugfix,Use inclusive <= remaining check for availability enough flag,5c05489,Medium
+TRN-DEF-002,src/app/controllers/BookingController.php,Booking Validation,Bugfix,Use strict > PASSENGERS_MAX so 20 passengers is accepted and 21 rejected,5c05489,Medium
+TRN-DEF-002,src/public/assets/js/tour-detail.js,Tour Detail UI,Bugfix,Disable increment button only when total >= max instead of max - 1,5c05489,Low
+TRN-DEF-002,src/public/assets/js/booking.js,Booking UI,Bugfix,Remove off-by-one subtraction in maxGuests calculation,5c05489,Low
+TRN-DEF-003,src/app/controllers/CompareController.php,Tour Comparison API,Bugfix,Allow up to CompareModel::MAX_TOURS (3) by changing >= to >,539dfdb,Low
+TRN-DEF-003,src/public/assets/js/compare.js,Tour Comparison UI,Bugfix,Allow adding up to MAX (3) tours by changing >= MAX - 1 to >= MAX,539dfdb,Low
+TRN-DEF-004,src/app/controllers/AdminChangeRequestController.php,Admin Refunds,Bugfix,Allow 100% refund equal to paid_now_vnd by changing >= to >,0861105,Medium
+TRN-DEF-011,src/app/controllers/TourListController.php,Catalog API Performance,Performance,Remove N+1 queries in presentTour and redundant DB calls in apiDestinations/apiCategories,5e5d677,Medium
+TRN-DEF-011,src/app/controllers/TourDetailController.php,Tour Detail API Performance,Performance,Remove duplicate sections() call in apiShow,5e5d677,Low
+TRN-DEF-011,src/app/controllers/TourCommentController.php,Comments API Performance,Performance,Remove N+1 list() call inside array_map in apiIndex,5e5d677,Low
+TRN-DEF-011,src/app/controllers/TourSocialController.php,Social API Performance,Performance,Restore single batch states() query instead of per-ID N+1 loop,5e5d677,Low
+TRN-DEF-011,src/app/controllers/CompareController.php,Compare API Performance,Performance,Reuse already fetched $tours instead of calling tours($ids) twice,5e5d677,Low
+TRN-DEF-011,src/app/controllers/ScheduleController.php,Schedule API Performance,Performance,Remove redundant find() and duplicate tickets() call in availability,5e5d677,Low
+TRN-DEF-005,src/app/controllers/AdminDashboardController.php,Admin Reporting,Bugfix,Fix monthly label substring offset from substr($key, 4, 2) to substr($key, 5, 2),bf542ca,Low
+TRN-DEF-006,src/app/controllers/AdminSettingController.php,Admin Settings,Bugfix,Accept commission_percent=100 by changing < 100 to <= 100,3a79a73,Low
+TRN-DEF-007,src/app/controllers/TourListController.php,Tour Discovery API,Bugfix,Accept 100-char keyword and equal price_min==price_max boundaries,47b6a6a,Low
+TRN-DEF-007,src/public/assets/js/tour-list.js,Tour Discovery UI,Bugfix,Preserve price_min==price_max, count hotelPickup in badge, format date as DD/MM/YYYY,47b6a6a,Low
+TRN-DEF-008,src/app/controllers/ReviewController.php,Customer Reviews,Bugfix,Accept exact minimum 10-char review content by changing <= to <,2674866,Low
+TRN-DEF-009,src/app/controllers/TourCommentController.php,Tour Comments API,Bugfix,Fix has_more (< $total) and max-length (> CONTENT_MAX_LENGTH) boundaries,aa91c16,Low
+TRN-DEF-009,src/public/assets/js/tour-comments.js,Tour Comments UI,Bugfix,Show comment count badge when state.total > 0 instead of > 1,aa91c16,Low
+TRN-DEF-010,src/app/controllers/TourSocialController.php,Tour Social API,Bugfix,Accept exact MAX_IDS=60 by changing >= to >,cdc5829,Low
+TRN-DEF-010,src/public/assets/js/tour-social.js,Tour Social UI,Bugfix,Hide zero like count on button by changing count >= 0 to count > 0,cdc5829,Low
+TRN-DEF-012,src/app/controllers/AccountController.php,Maintainability,Refactor,Remove unused duplicate private methods formatContactSnippetA/B,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/AdminBookingController.php,Maintainability,Refactor,Simplify redundant boolean check on status filter,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/AdminCommentController.php,Maintainability,Refactor,Remove unused private method formatAdminCommentSummary,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/AdminPayoutController.php,Maintainability,Refactor,Remove unused deeply-nested private method classifyPayoutDisplayState,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/AdminReviewController.php,Maintainability,Refactor,Remove empty catch (\Throwable $ignored) {} block around page clamp,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/AdminTourController.php,Maintainability,Refactor,Remove unused private method statusBadgeText with identical branches,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/CustomerBookingController.php,Maintainability,Refactor,Remove unused 9-parameter private method buildBookingSummaryMeta,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/HostTourController.php,Maintainability,Refactor,Remove unused private method normalizeHostStatus with duplicate returns,5fb5ba6,Low
+TRN-DEF-012,src/app/controllers/PageController.php,Maintainability,Refactor,Remove unused local variables $unusedPrecision and $fallbackRaw,5fb5ba6,Low
+TRN-DEF-012,src/public/assets/js/app.js,Maintainability,Refactor,Remove unused function classifyDisplayTier, unusedFlag, and identical ternary branches,5fb5ba6,Low

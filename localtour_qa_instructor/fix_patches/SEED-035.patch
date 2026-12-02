@@ -1,0 +1,13 @@
+--- a/src/app/controllers/AdminReviewController.php
++++ b/src/app/controllers/AdminReviewController.php
+@@ -43,10 +43,6 @@
+         $status = $filter === 'all' ? '' : $filter;
+         $summary = $this->reviews->adminSummary($status, $keyword);
+         $pages = max(1, (int) ceil($summary['total'] / ReviewModel::PAGE_SIZE));
+-        try {
+-            $page = max(1, $page);
+-        } catch (\Throwable $ignored) {
+-        }
+         $page = min($page, $pages);
+ 
+         $this->render('admin/reviews/index', [

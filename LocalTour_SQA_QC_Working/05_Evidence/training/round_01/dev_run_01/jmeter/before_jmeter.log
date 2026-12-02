@@ -1,0 +1,13 @@
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using D:\dan\qaqc\rp\LocalTour_SQA_QC_Working\03_QC_Test_Management\Tools\LocalTour_LoadTest.jmx
+Starting standalone test @ 2026 Dec 2 23:17:59 ICT (1796228279740)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +      1 in 00:00:01 =    1.5/s Avg:   173 Min:   173 Max:   173 Err:     0 (0.00%) Active: 2 Started: 2 Finished: 0
+summary +    149 in 00:00:06 =   24.7/s Avg:   169 Min:     9 Max:   425 Err:     0 (0.00%) Active: 0 Started: 10 Finished: 10
+summary =    150 in 00:00:07 =   22.4/s Avg:   169 Min:     9 Max:   425 Err:     0 (0.00%)
+Tidying up ...    @ 2026 Dec 2 23:18:06 ICT (1796228286593)
+... end of run

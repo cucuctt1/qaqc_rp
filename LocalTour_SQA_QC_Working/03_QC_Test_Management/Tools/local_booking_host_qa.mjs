@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { randomBytes } from 'node:crypto';
+import { randomBytes, randomUUID } from 'node:crypto';
 import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
 
 const primary = 'http://127.0.0.1:8088';
 const secondary = 'http://127.0.0.1:8089';
@@ -62,7 +63,7 @@ async function customer() {
     return { cookie, email, password };
 }
 
-function readQaFixture(sql) {
+function qaDatabase(sql) {
     return execFileSync('C:\\xampp\\mysql\\bin\\mysql.exe', [
         '--no-defaults', '--default-character-set=utf8mb4', '--protocol=TCP', '-h', '127.0.0.1', '-P', '3308', '-u', 'root',
         '-D', 'db_localtour_qa', '-N', '-e', sql,
@@ -71,7 +72,7 @@ function readQaFixture(sql) {
 
 function databaseSnapshot(id) {
     assert.match(id, /^[a-f0-9-]{36}$/);
-    const output = readQaFixture(`SELECT remaining, (SELECT COUNT(*) FROM bookings WHERE schedule_id = schedules.id),
+    const output = qaDatabase(`SELECT remaining, (SELECT COUNT(*) FROM bookings WHERE schedule_id = schedules.id),
       (SELECT COALESCE(SUM(ticket_line.quantity), 0) FROM bookings AS booking
        JOIN booking_lines AS ticket_line ON ticket_line.booking_id = booking.id
        WHERE booking.schedule_id = schedules.id AND booking.status = 'awaiting_payment')
@@ -81,7 +82,7 @@ function databaseSnapshot(id) {
     return { remaining, orders, held };
 }
 
-async function eligibleDepartures() {
+async function eligibleDepartures({ capacityBoundary = true } = {}) {
     const response = await request(`/api/tours/${tourId}`);
     assert.equal(response.status, 200);
     const { data: detail } = await response.json();
@@ -90,11 +91,14 @@ async function eligibleDepartures() {
         const status = await request(`/api/schedules/${schedule.schedule_id}/availability`);
         const { data } = await status.json();
         const ticket = detail.tickets.find((item) => item.schedule_id === schedule.schedule_id && item.name === 'adult');
-        if (data?.bookable && ticket && data.remaining >= 2 && data.remaining <= 10 && data.remaining < data.max_group_size) {
+        if (data?.bookable && ticket && data.remaining >= 2
+            && (!capacityBoundary || (data.remaining <= 10 && data.remaining < data.max_group_size))) {
             candidates.push({ id: schedule.schedule_id, remaining: data.remaining, ticket });
         }
     }
-    assert.ok(candidates.length >= 2, 'Need two distinct seeded departures with capacity for fresh runs');
+    if (capacityBoundary) {
+        assert.ok(candidates.length >= 2, 'Need two distinct seeded departures with capacity for fresh runs');
+    }
     return candidates;
 }
 
@@ -114,7 +118,8 @@ async function prepareBooking(account, schedule, people, base = primary) {
     return async () => {
         const response = await request('/api/bookings', { base, cookie: account.cookie, form });
         const payload = await response.json();
-        return { status: response.status, reason: payload.data?.reason, message: payload.message };
+        return { status: response.status, reason: payload.data?.reason, message: payload.message,
+            code: payload.data?.code, requestToken: form.request_token };
     };
 }
 
@@ -144,7 +149,7 @@ test('TC-08: real bookings at capacity, above capacity, and two requests for the
         assert.equal(oneLeft.remaining, 1);
         const [a, b] = await Promise.all([prepareBooking(first, race, 1), prepareBooking(second, race, 1, secondary)]);
         const responses = await Promise.all([a(), b()]);
-        assert.deepEqual(responses.map(({ status }) => status).sort(), [201, 409], JSON.stringify(responses));
+        assert.deepEqual(responses.map(({ status }) => status).sort(), [201, 409]);
         assert.equal(responses.find(({ status }) => status === 409).reason, 'no_seats');
         const after = databaseSnapshot(race.id);
         assert.deepEqual(after, { remaining: 0, orders: oneLeft.orders + 1, held: oneLeft.held + 1 });
@@ -331,7 +336,7 @@ test('TC-25–TC-27: seeded providers sign in and see only their own tours and o
         });
         await context.test(`TC-27: provider ${index + 1} sees only the permitted booking fields and read-only controls`, async () => {
             assert.match(host.booking, /^[a-f0-9-]{36}$/);
-            const [name, phone, email, voucher, paymentReference, transaction] = readQaFixture(`
+            const [name, phone, email, voucher, paymentReference, transaction] = qaDatabase(`
                 SELECT b.contact_name, b.contact_phone, b.contact_email, b.voucher_code, p.reference, p.provider_txn_id
                 FROM bookings b JOIN payments p ON p.booking_id = b.id
                 WHERE b.id = '${host.booking}' AND p.status = 'paid' AND DATABASE() = 'db_localtour_qa' AND @@port = 3308
@@ -393,5 +398,120 @@ test('TC-25–TC-27: seeded providers sign in and see only their own tours and o
         const publicTour = await request(`/tours/${hosts[0].tour}`);
         assert.equal(publicTour.status, 200);
         await publicTour.body?.cancel();
+    });
+});
+
+test('TC-13/TC-23/TC-24: order expiry and administrative cancellation', async (context) => {
+    const password = process.env.LOCALTOUR_QA_ADMIN_PASSWORD;
+    assert.ok(password);
+    const admin = await submitAccount('/admin/login', { email: 'admin@localtour.test', password, next: '/admin' });
+    const candidates = await eligibleDepartures({ capacityBoundary: false });
+    const departure = candidates.find(({ remaining }) => remaining >= 4);
+    assert.ok(departure, 'Need a QA schedule with at least four available seats');
+    const account = await customer();
+
+    async function newOrder() {
+        const result = await (await prepareBooking(account, departure, 1))();
+        assert.equal(result.status, 201, result.message);
+        assert.match(result.code, /^LT[A-Z0-9]+$/);
+        assert.match(result.requestToken, /^[a-f0-9]{32}$/);
+        const id = qaDatabase(`SELECT b.id FROM bookings b JOIN users u ON b.user_id = u.id
+            WHERE b.code = '${result.code}' AND u.email LIKE 'qa-capacity-%@localtour.test'`);
+        assert.match(id, /^[a-f0-9-]{36}$/);
+        return { id, code: result.code, path: `/admin/bookings/${id}` };
+    }
+
+    function bookingStatus(order) {
+        return qaDatabase(`SELECT status FROM bookings WHERE id = '${order.id}'`);
+    }
+
+    function seedAwaitingReconciliation(order) {
+        const payment = randomUUID();
+        const count = qaDatabase(`INSERT INTO payments (id, booking_id, method, amount_vnd, status, created_at, submitted_at)
+            SELECT '${payment}', id, 'vietqr', total_vnd, 'awaiting_reconciliation', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP
+              FROM bookings WHERE id = '${order.id}' AND code = '${order.code}' AND status = 'awaiting_payment'
+              AND DATABASE() = 'db_localtour_qa' AND @@port = 3308; SELECT ROW_COUNT()`);
+        assert.equal(count, '1');
+        return payment;
+    }
+
+    await context.test('TC-13: sweep preserves live and reconciling orders, and releases an expired hold once', async () => {
+        const [unpaid, reconciling] = [await newOrder(), await newOrder()];
+        const payment = seedAwaitingReconciliation(reconciling);
+        const script = fileURLToPath(new URL('../../../LocalTour_Project/src/scripts/expire_holds.php', import.meta.url));
+        const sweep = () => execFileSync('C:\\xampp\\php\\php.exe', [script], { encoding: 'utf8', windowsHide: true }).trim();
+        const before = databaseSnapshot(departure.id);
+        sweep();
+        assert.equal(bookingStatus(unpaid), 'awaiting_payment');
+        assert.equal(bookingStatus(reconciling), 'awaiting_payment');
+        assert.deepEqual(databaseSnapshot(departure.id), before);
+
+        assert.equal(qaDatabase(`UPDATE bookings SET hold_expires_at = DATE_SUB(NOW(), INTERVAL 1 MINUTE)
+            WHERE id IN ('${unpaid.id}', '${reconciling.id}') AND status = 'awaiting_payment'
+              AND DATABASE() = 'db_localtour_qa' AND @@port = 3308; SELECT ROW_COUNT()`), '2');
+        const sweepReport = sweep();
+        assert.match(sweepReport, /đã hủy [1-9][0-9]* đơn/);
+        assert.equal(bookingStatus(unpaid), 'cancelled');
+        assert.equal(bookingStatus(reconciling), 'awaiting_payment');
+        assert.equal(qaDatabase(`SELECT status FROM payments WHERE id = '${payment}'`), 'awaiting_reconciliation');
+        const after = databaseSnapshot(departure.id);
+        assert.deepEqual(after, { remaining: before.remaining + 1, orders: before.orders, held: before.held - 1 });
+        sweep();
+        assert.deepEqual(databaseSnapshot(departure.id), after);
+        assert.equal(qaDatabase(`SELECT COUNT(*) FROM booking_events WHERE booking_id = '${unpaid.id}' AND action = 'hold_expired'`), '1');
+        context.diagnostic(JSON.stringify({ case: 'hold-expiry', before, after, unpaid: 'cancelled', reconciling: 'awaiting_payment' }));
+    });
+
+    const unconfirmed = await newOrder();
+    await context.test('TC-23: only a legacy pending booking offers confirmation of seat and price', async () => {
+        const legacy = qaDatabase("SELECT id FROM bookings WHERE status = 'pending' ORDER BY id LIMIT 1");
+        assert.match(legacy, /^[a-f0-9-]{36}$/);
+        const confirmation = /<input\b[^>]*\bname="status"[^>]*\bvalue="awaiting_payment"/;
+        assert.ok(confirmation.test(await pageText(`/admin/bookings/${legacy}`, admin)), 'Legacy booking offers seat and price confirmation');
+        const bookingPage = await pageText(unconfirmed.path, admin);
+        assert.ok(!confirmation.test(bookingPage), 'Immediate hold has no legacy seat and price option');
+        const before = databaseSnapshot(departure.id);
+        const duplicateConfirmation = await request(`${unconfirmed.path}/status`, { cookie: admin, form: {
+            status: 'awaiting_payment', note: '', _csrf: input(bookingPage, '_csrf'),
+        } });
+        assert.equal(duplicateConfirmation.status, 409);
+        await duplicateConfirmation.body?.cancel();
+        assert.equal(bookingStatus(unconfirmed), 'awaiting_payment');
+        assert.deepEqual(databaseSnapshot(departure.id), before);
+    });
+
+    await context.test('TC-24: cancellation requires a reason and records it before releasing an unpaid hold', async () => {
+        const before = databaseSnapshot(departure.id);
+        const csrf = input(await pageText(unconfirmed.path, admin), '_csrf');
+        const missing = await request(`${unconfirmed.path}/status`, { cookie: admin, form: { status: 'cancelled', note: '', _csrf: csrf } });
+        assert.equal(missing.status, 422);
+        assert.match(await missing.text(), /hủy đơn cần nhập lý do/);
+        assert.equal(bookingStatus(unconfirmed), 'awaiting_payment');
+        assert.deepEqual(databaseSnapshot(departure.id), before);
+
+        const note = 'QA cancellation of unpaid order';
+        await redirectFrom(`${unconfirmed.path}/status`, unconfirmed.path, admin, { status: 'cancelled', note }, 'status');
+        assert.equal(bookingStatus(unconfirmed), 'cancelled');
+        assert.deepEqual(databaseSnapshot(departure.id), { remaining: before.remaining + 1, orders: before.orders, held: before.held - 1 });
+        assert.equal(qaDatabase(`SELECT COUNT(*) FROM admin_logs WHERE target_type = 'booking' AND target_id = '${unconfirmed.id}'
+            AND to_status = 'cancelled' AND note = '${note}'`), '1');
+    });
+
+    await context.test('TC-24: cancelling a paid synthetic order creates exactly one refund request', async () => {
+        const paid = await newOrder();
+        const payment = seedAwaitingReconciliation(paid);
+        await redirectFrom(`/admin/payments/${payment}/decide`, paid.path, admin, { decision: 'confirm', note: 'QA fixture receipt' }, 'payment_confirm');
+        assert.equal(bookingStatus(paid), 'confirmed');
+        assert.equal(qaDatabase(`SELECT status FROM payments WHERE id = '${payment}'`), 'paid');
+        const before = databaseSnapshot(departure.id);
+        const note = 'QA cancellation of paid order';
+        await redirectFrom(`${paid.path}/status`, paid.path, admin, { status: 'cancelled', note }, 'status');
+        assert.equal(bookingStatus(paid), 'cancelled');
+        const summary = qaDatabase(`SELECT COUNT(*), SUM(r.status = 'requested' AND r.amount_vnd = p.amount_vnd)
+            FROM refunds r JOIN payments p ON p.id = r.payment_id WHERE p.id = '${payment}'`);
+        assert.equal(summary, '1\t1');
+        assert.deepEqual(databaseSnapshot(departure.id), { ...before, remaining: before.remaining + 1 });
+        assert.equal(qaDatabase(`SELECT COUNT(*) FROM admin_logs WHERE target_id = '${paid.id}' AND to_status = 'cancelled' AND note = '${note}'`), '1');
+        context.diagnostic(JSON.stringify({ case: 'paid-cancellation', refundRequests: 1, fullAmount: true, returnedSeats: 1 }));
     });
 });

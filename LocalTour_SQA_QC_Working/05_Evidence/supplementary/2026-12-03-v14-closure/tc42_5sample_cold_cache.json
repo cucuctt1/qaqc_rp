@@ -1,0 +1,250 @@
+{
+  "executedAt": "2026-12-03T07:45:50.427Z",
+  "target": "http://127.0.0.1:8088",
+  "browser": "MicrosoftEdge",
+  "browserVersion": "158.0.4370.45",
+  "cacheDisabled": true,
+  "samplesPerPage": 5,
+  "thresholdMs": 3000,
+  "screenshotsCaptured": 0,
+  "pages": [
+    {
+      "name": "Home",
+      "path": "/",
+      "wallStats": {
+        "min": 541,
+        "avg": 734.9,
+        "p95": 1107.5,
+        "max": 1107.5
+      },
+      "loadStats": {
+        "min": 453,
+        "avg": 660.5,
+        "p95": 1023.6,
+        "max": 1023.6
+      },
+      "allPass": true,
+      "runs": [
+        {
+          "sample": 1,
+          "wallMs": 1107.5,
+          "dcl": 604.7,
+          "load": 1023.6,
+          "ttfb": 25.4,
+          "pass": true
+        },
+        {
+          "sample": 2,
+          "wallMs": 782.7,
+          "dcl": 192.2,
+          "load": 709.1,
+          "ttfb": 30.1,
+          "pass": true
+        },
+        {
+          "sample": 3,
+          "wallMs": 646.5,
+          "dcl": 328.6,
+          "load": 580.3,
+          "ttfb": 14.9,
+          "pass": true
+        },
+        {
+          "sample": 4,
+          "wallMs": 541,
+          "dcl": 218.7,
+          "load": 453,
+          "ttfb": 29.4,
+          "pass": true
+        },
+        {
+          "sample": 5,
+          "wallMs": 597,
+          "dcl": 321,
+          "load": 536.3,
+          "ttfb": 83.8,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "Tour Catalog",
+      "path": "/tours",
+      "wallStats": {
+        "min": 397.2,
+        "avg": 462.9,
+        "p95": 501.3,
+        "max": 501.3
+      },
+      "loadStats": {
+        "min": 315.3,
+        "avg": 367.2,
+        "p95": 409.2,
+        "max": 409.2
+      },
+      "allPass": true,
+      "runs": [
+        {
+          "sample": 1,
+          "wallMs": 478.2,
+          "dcl": 147.2,
+          "load": 354.6,
+          "ttfb": 22,
+          "pass": true
+        },
+        {
+          "sample": 2,
+          "wallMs": 501.3,
+          "dcl": 258.9,
+          "load": 408.6,
+          "ttfb": 30.8,
+          "pass": true
+        },
+        {
+          "sample": 3,
+          "wallMs": 482.2,
+          "dcl": 155,
+          "load": 348.2,
+          "ttfb": 32.8,
+          "pass": true
+        },
+        {
+          "sample": 4,
+          "wallMs": 455.6,
+          "dcl": 179.4,
+          "load": 409.2,
+          "ttfb": 26.9,
+          "pass": true
+        },
+        {
+          "sample": 5,
+          "wallMs": 397.2,
+          "dcl": 151.3,
+          "load": 315.3,
+          "ttfb": 28.9,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "Tour Detail",
+      "path": "/tours/c0000000-0000-4000-8000-000000000001",
+      "wallStats": {
+        "min": 340.3,
+        "avg": 764.1,
+        "p95": 1790.3,
+        "max": 1790.3
+      },
+      "loadStats": {
+        "min": 301.3,
+        "avg": 730.4,
+        "p95": 1757.1,
+        "max": 1757.1
+      },
+      "allPass": true,
+      "runs": [
+        {
+          "sample": 1,
+          "wallMs": 925.6,
+          "dcl": 749.1,
+          "load": 905.3,
+          "ttfb": 523.4,
+          "pass": true
+        },
+        {
+          "sample": 2,
+          "wallMs": 1790.3,
+          "dcl": 1569.8,
+          "load": 1757.1,
+          "ttfb": 1446.8,
+          "pass": true
+        },
+        {
+          "sample": 3,
+          "wallMs": 340.3,
+          "dcl": 151.7,
+          "load": 301.3,
+          "ttfb": 22.2,
+          "pass": true
+        },
+        {
+          "sample": 4,
+          "wallMs": 395.5,
+          "dcl": 204.4,
+          "load": 334.4,
+          "ttfb": 40.5,
+          "pass": true
+        },
+        {
+          "sample": 5,
+          "wallMs": 368.9,
+          "dcl": 196.5,
+          "load": 354.1,
+          "ttfb": 36.1,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "Compare",
+      "path": "/compare",
+      "wallStats": {
+        "min": 232.3,
+        "avg": 297.3,
+        "p95": 473.3,
+        "max": 473.3
+      },
+      "loadStats": {
+        "min": 208,
+        "avg": 269.8,
+        "p95": 446.2,
+        "max": 446.2
+      },
+      "allPass": true,
+      "runs": [
+        {
+          "sample": 1,
+          "wallMs": 473.3,
+          "dcl": 339.9,
+          "load": 446.2,
+          "ttfb": 58,
+          "pass": true
+        },
+        {
+          "sample": 2,
+          "wallMs": 258,
+          "dcl": 114.1,
+          "load": 225.7,
+          "ttfb": 7,
+          "pass": true
+        },
+        {
+          "sample": 3,
+          "wallMs": 268.5,
+          "dcl": 137.3,
+          "load": 242.1,
+          "ttfb": 5,
+          "pass": true
+        },
+        {
+          "sample": 4,
+          "wallMs": 254.3,
+          "dcl": 116.7,
+          "load": 227.2,
+          "ttfb": 9.8,
+          "pass": true
+        },
+        {
+          "sample": 5,
+          "wallMs": 232.3,
+          "dcl": 99.9,
+          "load": 208,
+          "ttfb": 4.7,
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "overallPass": true,
+  "completedAt": "2026-12-03T07:46:07.799Z"
+}

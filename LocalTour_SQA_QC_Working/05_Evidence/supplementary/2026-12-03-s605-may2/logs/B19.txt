@@ -1,0 +1,39 @@
+﻿[22:20:47] B19 Troubleshooting (row 1: wrong working directory)
+--- From C:\xampp\htdocs\LocalTour_Project ---
+php.exe : Could not open input file: scripts\check_install.php
+At C:\Users\Minht\.gemini\antigravity\brain\be79fea1-e4e0-400e-88d4-a88b03b3ad52\scratch\run_s605_m2_cli.ps1:77 char:11
++ $b19Err = & $phpBin "scripts\check_install.php" 2>&1 | Out-String
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Could not open ...eck_install.php:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+--- After cd C:\xampp\htdocs\LocalTour_Project\src ---
+LocalTour – kiểm tra cài đặt (C:\xampp\htdocs\LocalTour_Project\src)
+OK        PHP 8.4.0 (C:\Users\Minht\.config\herd-lite\bin\php.exe)
+OK        Extension PHP: pdo_mysql, mbstring, curl, openssl, json, fileinfo
+OK        Có file src\.env
+OK        APP_DEBUG=false
+OK        APP_URL để trống: đường dẫn tự tính theo cách chạy (khuyến nghị)
+CẢNH BÁO  VNPay sandbox chưa có VNPAY_TMN_CODE / VNPAY_HASH_SECRET (tùy chọn): trang thanh toán hiện "VNPay đang tạm ngưng".
+CẢNH BÁO  VietQR chưa có PAYMENT_BANK_ID / PAYMENT_ACCOUNT_NO hợp lệ (tùy chọn): trang thanh toán hiện "VietQR đang tạm ngưng".
+OK        Kết nối database db_localtour_s605_m2 tại 127.0.0.1:3306 (tài khoản root), 10.4.32-MariaDB
+OK        Bảng mã database: utf8mb4_unicode_ci
+OK        Đủ 40 bảng của 42 file 01_schema.sql → 42_map_tours_NTK.sql
+OK        Đủ 184 procedure của 42 file 01_schema.sql → 42_map_tours_NTK.sql
+OK        1 tài khoản quản trị đăng nhập được
+OK        242 lịch khởi hành còn nhận khách
+OK        Ảnh tour: đủ file của 32 ảnh lưu trên máy
+OK        Ghi được thư mục log storage\logs
+OK        Ghi được thư mục ảnh tải lên public\assets\uploads\tours (hiện có 0 ảnh)
+OK        Ghi được thư mục phiên đăng nhập của PHP (C:\Users\Minht\AppData\Local\Temp)
+OK        Có public\index.php, public\router.php (php -S), .htaccess và public\.htaccess (Apache)
+          Chạy bằng PHP built-in server (đứng ở thư mục src):
+            C:\Users\Minht\.config\herd-lite\bin\php.exe -S 127.0.0.1:8080 -t public public/router.php
+            rồi mở http://127.0.0.1:8080
+          Chạy bằng Apache của XAMPP (Start Apache trong XAMPP Control Panel), mở:
+            http://localhost/LocalTour_Project/src/public/
+OK        Apache: đã bật mod_rewrite
+OK        Apache: htdocs cho phép .htaccess (AllowOverride All)
+Kết quả: 18 OK, 2 cảnh báo, 0 lỗi.
+

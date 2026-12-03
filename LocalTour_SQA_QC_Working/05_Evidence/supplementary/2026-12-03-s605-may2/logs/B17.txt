@@ -1,0 +1,17 @@
+﻿[22:20:47] B17 Task Scheduler test
+--- create ---
+2026-12-03 22:20:47 – đã hủy 0 đơn quá hạn thanh toán.
+2026-12-03 22:20:47 – đã tự hoàn thành 1 đơn, 0 lịch khởi hành; đã lập 0 khoản chi trả.
+SUCCESS: The scheduled task "LocalTour - Tu huy don qua han" has successfully been created.
+Đã đăng ký "LocalTour - Tu huy don qua han": chạy mỗi 15 phút. Gỡ bằng: register_expire_task.bat /delete
+
+--- query ---
+
+Folder: \
+TaskName                                 Next Run Time          Status         
+======================================== ====================== ===============
+LocalTour - Tu huy don qua han           12/3/2026 10:35:00 PM  Ready          
+
+--- delete ---
+SUCCESS: The scheduled task "LocalTour - Tu huy don qua han" was successfully deleted.
+

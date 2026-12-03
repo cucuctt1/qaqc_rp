@@ -99,7 +99,7 @@ Bằng chứng thô: [s605_machine1_check_install.log](../05_Evidence/supplement
 
 - **Máy #1:** Windows 11 Pro 24H2 x64, PHP `8.4.0`, MariaDB `10.4.32` (cô lập cổng `3309`), cài đặt sạch vào thư mục tạm hoàn toàn mới kèm `.env` sạch và nạp đủ 42 tệp SQL.
 - **Kết quả `scripts/check_install.php`:** **`14 OK, 4 cảnh báo, 0 lỗi` (`ExitCode = 0`)** — xác nhận đủ `40` bảng, `184` stored procedure, `242` lịch khởi hành, `32` ảnh tour, quyền ghi `storage/logs`, `uploads`, session và đầy đủ router/Apache config. (4 cảnh báo chỉ là tùy chọn khóa VNPAY/VietQR, lưu ý `APP_URL` và lệnh `create_admin.php --email=... --generate`).
-- **Đối chiếu tiêu chí:** **Đạt `QO-06`** (yêu cầu ≥ 1 máy độc lập có log cài đặt đầy đủ); **S6-05:** Máy #3 đã chạy đủ B01–B19 ngày 03/12 (mục 6); còn thiếu Máy #2 để đủ 3/3 biên bản.
+- **Đối chiếu tiêu chí:** **Đạt `QO-06`** (yêu cầu ≥ 1 máy độc lập có log cài đặt đầy đủ); **S6-05:** Máy #2 và Máy #3 đều đã chạy đủ B01–B19 ngày 03/12 (mỗi máy `18 Đạt, 0 Không đạt, 1 Bỏ qua`, `18 OK, 2 cảnh báo, 0 lỗi`); chỉ còn điền bảng B01–B19 của Máy #1.
 
 ---
 
@@ -108,5 +108,5 @@ Bằng chứng thô: [s605_machine1_check_install.log](../05_Evidence/supplement
 1. **`TC-40` (NFR-01):** Đã đóng ngày 03/12 theo phiên UAT độc lập của PCG 19/11 ([TC40_Observation_Sheet.md](TC40_Observation_Sheet.md), Handoff v1.9).
 2. **PCG UAT Rerun (36 ca chờ) & S6-04 §8–9:** Cần PCG độc lập chạy lại và ký quyết định nghiệm thu.
 3. **`BLK-06` (VNPAY IPN URL): đã đóng 03/12.** Khôi đã khai báo IPN URL trên merchant sandbox; VNPAY gửi IPN tới site lúc 18:19 ([PAY-L8](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md)).
-4. **S6-05 Máy #2:** Máy #3 đã chạy đủ B01–B19 ngày 03/12 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may3/RESULTS.md)); còn Máy #2 chạy cài đặt sạch và điền bảng B01–B19.
-5. **Hoàn thiện trang bìa & bảng phân công trong Word (`Bao_cao_QA_QC_LocalTour_UEH.docx`):** Cần họ tên, MSSV, tỷ lệ đóng góp thực tế và xác nhận của từng thành viên nhóm.
+4. **S6-05 Máy #2: đã đóng 03/12.** Máy #2 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may2/RESULTS.md)) và Máy #3 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may3/RESULTS.md)) đều đã chạy đủ B01–B19 (`18 Đạt, 0 Không đạt, 1 Bỏ qua`); chỉ còn điền bảng B01–B19 của Máy #1.
+5. **Hoàn thiện trang bìa & bảng phân công trong Word (`Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx`):** Đã có họ tên, MSSV của 5 thành viên và cập nhật đến S6-05 Máy #2 & Máy #3; còn xác nhận số nhóm, tỷ lệ đóng góp và người duyệt cuối.

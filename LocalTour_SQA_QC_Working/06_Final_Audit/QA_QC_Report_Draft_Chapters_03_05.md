@@ -12,16 +12,16 @@ Rà soát thiết kế qua sơ đồ, route và mã triển khai nhận diện c
 
 | Đặc tính và căn cứ | Kết quả quan sát | Giới hạn đánh giá |
 | --- | --- | --- |
-| Tính phù hợp chức năng, FR-01–FR-36 | Đối soát baseline đạt **48/49 Pass** (gồm `TC-09`, `TC-10`, `TC-12` trên VNPAY Sandbox & VietQR), **0 Một phần**, **1 Chưa xác lập** (`TC-40`). | Còn 36 ca PCG chờ chạy lại và `TC-40` (`BLK-06` IPN VNPAY đã đóng 03/12). |
+| Tính phù hợp chức năng, FR-01–FR-36 | Đối soát baseline đạt **49/49 Pass** (gồm `TC-09`, `TC-10`, `TC-12` trên VNPAY Sandbox & VietQR và `TC-40` theo phiên UAT của PCG 19/11), **0 Một phần**, **0 Chưa xác lập**. | Còn 36 ca PCG chờ chạy lại (`BLK-06` IPN VNPAY đã đóng 03/12). |
 | Hiệu năng, NFR-03 (`QO-04`) | Đo đủ 5 mẫu tắt cache/trang trên Edge `158.0.4370.45` (20/20 mẫu `< 3,000 ms`, max `1,757.1 ms`). JMeter tải hỗn hợp 20 VU (500 mẫu): `0%` lỗi, avg `280.15 ms`, p95 `486 ms`. | Phép đo thực hiện trên môi trường cục bộ cô lập; tải sản xuất phụ thuộc hạ tầng Alwaysdata. |
 | Bảo mật và riêng tư, NFR-04/05 | 78/78 route POST có CSRF; callback VNPAY đạt 55/55 cục bộ + sandbox; đã triage 8/8 finding SonarQube (`php:S2092` xác nhận `secure => self::isHttps()`). | Chưa pentest động toàn diện (`BLK-06` VNPAY IPN đã đóng 03/12). |
 | Toàn vẹn, phục hồi và nhật ký, NFR-06/09 | `TC-069` DB Pass (`40` bảng, `29` tour công khai); tranh chỗ cuối (`TC-08`) và hết hạn (`TC-13`) giữ bất biến sức chứa; `TC-45`/`TC-48` xác minh lỗi ghi và nhật ký. | Chưa kiểm thử ngắt kết nối đột ngột ở mọi giao dịch trên production. |
 | Khả năng bảo trì, NFR-08 | Kiểm chứng sửa nội dung qua quản trị (`TC-47`); SonarQube Recovery đạt `QG = OK` (`0` PHP Bugs/Code Smells, trùng lặp `0.7%`, đã triage 8/8 finding). | Điểm phân tích tĩnh và khả năng sửa nội dung qua dữ liệu là hai phép đánh giá riêng. |
-| Tương thích, khả dụng và cài đặt | Chrome và Edge hoàn thành smoke đa viewport; cài đặt sạch S6-05 Máy #1 đạt `14 OK, 0 lỗi` (đáp ứng `QO-06`). | Thiếu `TC-40` người dùng mục tiêu và 2 máy còn lại (Máy #2–#3) của `S6-05`. |
+| Tương thích, khả dụng và cài đặt | Chrome và Edge hoàn thành smoke đa viewport; cài đặt sạch S6-05 Máy #1 đạt `14 OK, 0 lỗi` (đáp ứng `QO-06`); Máy #3 chạy đủ B01–B19 ngày 03/12 (`18 OK, 2 cảnh báo, 0 lỗi`); `TC-40` đạt theo phiên UAT của PCG 19/11. | Còn Máy #2 của `S6-05`; `TC-40` chưa có phiên quan sát riêng có người điều phối. |
 
 Nguồn: [SRS v1.2](<../../LocalTour_Project/docs/docs/SRS v1.2>) · [Kết quả thanh toán 03/12](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md) · [Gói đóng kỹ thuật v1.4](V14_Closure_Triage_and_NFR_2026-12-03.md) · [Bảng theo ca và nguồn](Evidence_Reconciliation_2026-12-03.md#trạng-thái-theo-ca-baseline).
 
-RTM tính độ bao phủ thiết kế theo mã duy nhất, với **36/36 FR và 10/10 NFR** có ca liên kết. Register và catalog ngày 03/12 (Handoff v1.5) ghi **48 Pass, 0 Một phần, 0 Blocked và 1 Chưa xác lập (`TC-40`)** trên 49 ca baseline. Các trạng thái tổng hợp lấy từ nhiều lượt tham chiếu và kiểm chứng bổ sung; việc tính tỷ lệ đạt trên một build cụ thể luôn truy vết theo đúng bản chạy. [Đối soát coverage và trạng thái ca](Evidence_Reconciliation_2026-12-03.md)
+RTM tính độ bao phủ thiết kế theo mã duy nhất, với **36/36 FR và 10/10 NFR** có ca liên kết. Register và catalog ngày 03/12 (Handoff v1.5) ghi **49 Pass, 0 Một phần, 0 Blocked và 0 Chưa xác lập** trên 49 ca baseline (`TC-40` cập nhật ngày 03/12, Handoff v1.9). Các trạng thái tổng hợp lấy từ nhiều lượt tham chiếu và kiểm chứng bổ sung; việc tính tỷ lệ đạt trên một build cụ thể luôn truy vết theo đúng bản chạy. [Đối soát coverage và trạng thái ca](Evidence_Reconciliation_2026-12-03.md)
 
 ### 3.3. Hiệu năng và phân tích tĩnh
 

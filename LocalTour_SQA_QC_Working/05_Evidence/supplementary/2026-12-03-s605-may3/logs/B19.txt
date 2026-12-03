@@ -1,0 +1,9 @@
+Lỗi thử: dòng 1 bảng mục 12 (Command Prompt không đứng ở thư mục src)
+> cd /d C:\xampp\htdocs\LocalTour_Project  (19:56:08)
+> C:\xampp\php\php.exe scripts\check_install.php
+Could not open input file: scripts\check_install.php
+
+Cách xử lý theo bảng: cd /d C:\xampp\htdocs\LocalTour_Project\src rồi chạy lại
+> cd /d C:\xampp\htdocs\LocalTour_Project\src
+> C:\xampp\php\php.exe scripts\check_install.php
+Kết quả: 18 OK, 2 cảnh báo, 0 lỗi.

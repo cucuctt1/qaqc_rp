@@ -1,0 +1,19 @@
+> scripts\register_expire_task.bat  (19:55:57)
+2026-12-03 19:55:57 – đã hủy 0 đơn quá hạn thanh toán.
+2026-12-03 19:55:57 – đã tự hoàn thành 0 đơn, 0 lịch khởi hành; đã lập 0 khoản chi trả.
+SUCCESS: The scheduled task "LocalTour - Tu huy don qua han" has successfully been created.
+Đã đăng ký "LocalTour - Tu huy don qua han": chạy mỗi 15 phút. Gỡ bằng: register_expire_task.bat /delete
+
+> schtasks /Query /TN "LocalTour - Tu huy don qua han"
+
+Folder: \
+TaskName                                 Next Run Time          Status         
+======================================== ====================== ===============
+LocalTour - Tu huy don qua han           12/3/2026 8:10:00 PM   Ready          
+
+> scripts\register_expire_task.bat /delete  (19:55:57)
+SUCCESS: The scheduled task "LocalTour - Tu huy don qua han" was successfully deleted.
+
+> schtasks /Query /TN "LocalTour - Tu huy don qua han"  (sau khi gỡ)
+ERROR: The system cannot find the file specified.
+

@@ -1,0 +1,19 @@
+# now 2026-12-03 13:29:59
+
+=== LT812948
+## booking (1)
+  code=LT812948 | status=cancelled | total_vnd=320000 | hold_expires_at=NULL | voucher_code=LTV8129489280 | voucher_issued_at=2026-12-03 13:20:12 | created_at=2026-12-03 13:17:02
+## payments (1)
+  reference=LT812948P1 | method=vnpay | amount_vnd=320000 | status=paid | response_code=00 | provider_txn_id=15757688 | bank_code=NCB | created_at=2026-12-03 13:17:31 | paid_at=2026-12-03 13:20:12 | note=NULL
+## payment_events (1)
+  provider_event_id=VNPAY-LT812948P1 | result_code=00 | verified=1 | received_at=2026-12-03 13:20:12
+## booking_events (3)
+  created_at=2026-12-03 13:17:02 | actor=customer | action=created | from_status=NULL | to_status=awaiting_payment | note=1 khách, tổng 320.000 VND; giữ chỗ tới 13:47 03/12/2026
+  created_at=2026-12-03 13:20:12 | actor=vnpay | action=vnpay_paid | from_status=awaiting_payment | to_status=confirmed | note=Thanh toán VNPay thành công, mã giao dịch 15757688
+  created_at=2026-12-03 13:20:12 | actor=system | action=voucher_issued | from_status=NULL | to_status=NULL | note=Mã voucher LTV8129489280
+## admin_logs (3)
+  created_at=2026-12-03 13:29:28 | action=booking_status | from_status=confirmed | to_status=cancelled | note=QA dọn dữ liệu: hủy đơn thử thanh toán TC-09/TC-10, hoàn tiền thử
+  created_at=2026-12-03 13:29:28 | action=refund_requested | from_status=NULL | to_status=NULL | note=Hoàn 320.000 VND cho khách vì quản trị viên hủy đơn, LocalTour hoàn tiền thủ công.
+  created_at=2026-12-03 13:29:52 | action=refund_completed | from_status=NULL | to_status=NULL | note=Đã hoàn 320.000 VND cho khách, mã giao dịch QA-HOAN-LT812948
+## refunds (1)
+  amount_vnd=320000 | status=completed | requested_at=2026-12-03 13:29:28 | reason=Quản trị viên hủy đơn đã thanh toán: QA dọn dữ liệu: hủy đơn thử thanh toán TC-09/TC-10, h

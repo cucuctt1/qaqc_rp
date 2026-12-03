@@ -1,0 +1,17 @@
+# now 2026-12-03 13:20:29
+
+=== LT812948
+## booking (1)
+  code=LT812948 | status=confirmed | total_vnd=320000 | hold_expires_at=NULL | voucher_code=LTV8129489280 | voucher_issued_at=2026-12-03 13:20:12 | created_at=2026-12-03 13:17:02
+## payments (1)
+  reference=LT812948P1 | method=vnpay | amount_vnd=320000 | status=paid | response_code=00 | provider_txn_id=15757688 | bank_code=NCB | created_at=2026-12-03 13:17:31 | paid_at=2026-12-03 13:20:12 | note=NULL
+## payment_events (1)
+  provider_event_id=VNPAY-LT812948P1 | result_code=00 | verified=1 | received_at=2026-12-03 13:20:12
+## booking_events (3)
+  created_at=2026-12-03 13:17:02 | actor=customer | action=created | from_status=NULL | to_status=awaiting_payment | note=1 khách, tổng 320.000 VND; giữ chỗ tới 13:47 03/12/2026
+  created_at=2026-12-03 13:20:12 | actor=vnpay | action=vnpay_paid | from_status=awaiting_payment | to_status=confirmed | note=Thanh toán VNPay thành công, mã giao dịch 15757688
+  created_at=2026-12-03 13:20:12 | actor=system | action=voucher_issued | from_status=NULL | to_status=NULL | note=Mã voucher LTV8129489280
+## admin_logs (0)
+## refunds (0)
+
+## access log (vnpay lines today, signature and terminal redacted)

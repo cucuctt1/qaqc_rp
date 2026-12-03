@@ -29,7 +29,7 @@ Nguồn phiên bản và giới hạn tích hợp: [Handoff v1.3](../../HANDOFF_
 
 Bảng này đã được đồng bộ vào `Baseline_Reconciliation` của [Execution Register](../03_QC_Test_Management/Test_Execution_Register.xlsx) và cột M của [Test Case Catalog](../03_QC_Test_Management/Test_Case_Catalog.xlsx). Các dòng chạy lịch sử vẫn nằm trong các sheet gốc. Coverage Summary đã dùng công thức theo mã duy nhất, checklist có bảng đếm bốn trạng thái ở hàng 37–40. Hai RTM của Round 2 và Final Verification đã được rà lại đủ 12 dòng theo SRS. [Các đầu việc còn mở và kết quả rà mapping](P0_Followup_2026-12-03.md)
 
-Trên phạm vi tham chiếu, bảng ghi **45 Pass, 3 Một phần, 0 Blocked và 1 Chưa xác lập**. Tổng hợp sử dụng bằng chứng từ nhiều lượt chạy, gồm ma trận Chrome và Edge, kiểm tra phân quyền và dữ liệu cá nhân, cùng các phép thử lỗi ghi bằng dữ liệu tổng hợp.
+Trên phạm vi tham chiếu, bảng ghi **48 Pass, 0 Một phần, 0 Blocked và 1 Chưa xác lập**. TC-09, TC-10 và TC-12 chuyển từ Một phần sang Pass sau lượt thanh toán ngày 03/12 trên site và bản QA cục bộ. Tổng hợp sử dụng bằng chứng từ nhiều lượt chạy, gồm ma trận Chrome và Edge, kiểm tra phân quyền và dữ liệu cá nhân, cùng các phép thử lỗi ghi bằng dữ liệu tổng hợp.
 
 Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong register. **Một phần** nghĩa là có bước hoặc kịch bản đã quan sát, cần tiếp tục đối chiếu toàn bộ điều kiện của catalog. **Blocked** có điều kiện môi trường đã được ghi. **Chưa xác lập** nghĩa là tập nguồn đợt này chưa có kết quả trực tiếp đủ để gán trạng thái. Dấu — ở cột Recovery nghĩa là chưa gán kết quả Recovery từ các nguồn đã chọn. Các dòng ghi mã batch chỉ xác nhận phạm vi batch hoặc bước con có liên quan.
 
@@ -43,10 +43,10 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 | TC-06 | Pass | P0-BOOK06 | Đơn có/không gói giữ chỗ 30 phút. Gửi lại dùng đúng đơn cũ. | K1 |
 | TC-07 | Pass | P0-TOUR07 | Tạo và sửa qua Admin, kiểm tra dữ liệu đầu vào, mở lại đúng nội dung. | H5 |
 | TC-08 | Pass | QA-16 | Đặt bằng/vượt sức chứa và tranh chỗ cuối | R1 |
-| TC-09 | Một phần | K1 | Quyết định thanh toán nội bộ. Đối chiếu dịch vụ ngoài còn mở | K1 |
-| TC-10 | Một phần | QA-12 | Tra đơn chờ thanh toán. VNPay sandbox bị chặn | — |
+| TC-09 | Pass | PAY-L1/L4/L5/L6 + PAY-LOCAL | Chưa trả bị chặn. VNPAY sandbox và VietQR đã đối chiếu xác nhận đơn, một voucher. IPN do VNPAY gửi chưa xác minh (BLK-06). | K1 |
+| TC-10 | Pass | PAY-L1/L2/L3 + PAY-LOCAL | Checkout sandbox thành công và hủy tại cổng trên site. Sai chữ ký, số tiền và quyền sở hữu trên bản QA cục bộ. | — |
 | TC-11 | Pass | P0-DB + P0-HTTP | Đúng hạn VietQR. Báo chuyển khoản vào chờ đối chiếu. Dữ liệu giả lập. | — |
-| TC-12 | Một phần | K1 | Đối chiếu thanh toán nội bộ. Tích hợp ngoài còn mở | K1 |
+| TC-12 | Pass | PAY-L2/L5/L6/L7 + PAY-LOCAL | VietQR thiếu/đủ tiền, VNPAY chưa rõ kết quả, callback lặp, lịch sử xử lý. | K1 |
 | TC-13 | Pass | QA-23 | Hết hạn và trả chỗ một lần | R4 |
 | TC-14 | Pass | P0-CHANGE14 | Đổi lịch chuyển 2 chỗ. Hủy đơn đã trả 1 triệu đồng tạo yêu cầu hoàn 400.000 đồng theo chính sách. | K1 |
 | TC-15 | Pass | QA-26 | Hiển thị và tổng hợp đánh giá đã duyệt | R5 |
@@ -89,6 +89,7 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 
 - QA-07 đến QA-28 nằm ở sheet `QA_test_1_2026-12-02` của [Execution Register](../03_QC_Test_Management/Test_Execution_Register.xlsx). A là sheet `Supplementary_Auto_2026-12-02` trong cùng workbook.
 - H1–H6 là các nhóm cấp cao 1–6 trong [HTTP tham chiếu](../05_Evidence/supplementary/2026-12-02-consolidated/http-combined-final.tap). B1–B4 là các nhóm cấp cao 1–4 trong [Chrome/Edge tham chiếu](../05_Evidence/supplementary/2026-12-02-consolidated/browser-accepted.tap).
+- PAY-L1 đến PAY-L7 là [lượt thanh toán trên site](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md) `https://localtour.alwaysdata.net` (`bc503d7`, VNPAY Sandbox, VietQR giả lập). PAY-LOCAL là runner callback VNPAY và đối chiếu trên bản QA cục bộ với merchant giả lập. Sheet `Supplementary_Pay_2026-12-03` của Execution Register ghi từng lượt.
 - K1 là batch đặt tour và thanh toán cục bộ. [Log tham chiếu](../05_Evidence/supplementary/2026-12-02-consolidated/booking-supported.tap) · [Log Recovery, nhóm 14](../05_Evidence/training/round_02/logs/round2_http_db_qa.log).
 - R1–R13 là số nhóm cấp cao trong [HTTP/DB Round 2 Recovery](../05_Evidence/training/round_02/logs/round2_http_db_qa.log). Các nhãn H dùng trong cột Recovery chỉ batch tương ứng trong cùng log: H1→8, H2→9, H3→10, H4→11, H5→12.
 - S1–S5 theo thứ tự năm kịch bản trong [Selenium Round 2](../07_Training_Repair_Cycle/ROUND_02/QA_Feedback/SELENIUM_TEST_REPORT.md). S3 kiểm tra hiển thị nhãn tháng trong nhóm thống kê admin. G là [Gate 4](../05_Evidence/training/round_02_gate4_fix/gate4_tc38_and_edge_results.json).

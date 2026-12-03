@@ -1,0 +1,14 @@
+# now 2026-12-03 13:26:08
+
+=== LT130013
+## booking (1)
+  code=LT130013 | status=awaiting_payment | total_vnd=320000 | hold_expires_at=2026-12-03 13:54:58 | voucher_code=NULL | voucher_issued_at=NULL | created_at=2026-12-03 13:24:58
+## payments (1)
+  reference=LT130013P1 | method=vietqr | amount_vnd=320000 | status=failed | response_code=NULL | provider_txn_id=NULL | bank_code=NULL | created_at=2026-12-03 13:25:13 | paid_at=NULL | note=QA TC-12: sao kê chỉ có 300.000đ, thiếu 20.000đ so với 320.000đ
+## payment_events (0)
+## booking_events (2)
+  created_at=2026-12-03 13:24:58 | actor=customer | action=created | from_status=NULL | to_status=awaiting_payment | note=1 khách, tổng 320.000 VND; giữ chỗ tới 13:54 03/12/2026
+  created_at=2026-12-03 13:25:24 | actor=customer | action=transfer_submitted | from_status=NULL | to_status=NULL | note=Khách báo đã chuyển khoản VietQR, nội dung LT130013P1
+## admin_logs (1)
+  created_at=2026-12-03 13:25:56 | action=payment_reject | from_status=NULL | to_status=NULL | note=Không khớp chuyển khoản VietQR LT130013P1: QA TC-12: sao kê chỉ có 300.000đ, thiếu 20.000đ
+## refunds (0)

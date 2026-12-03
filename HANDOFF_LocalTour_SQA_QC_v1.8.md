@@ -17,7 +17,7 @@ Ngày 03/12/2026, giờ Việt Nam. Nhánh `test_1`, nối tiếp `489b345` ([Ha
 
 ## 2. Cần sửa trong báo cáo Word
 
-[Báo cáo Word v1.6](Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx) còn ghi BLK-06 mở ở năm chỗ. Bản này không sửa file Word. Người giữ file Word sửa như sau:
+[Báo cáo Word v1.6](Bao_cao_QAQC_LocalTour_UEH.docx) còn ghi BLK-06 mở ở năm chỗ. Bản này không sửa file Word. Người giữ file Word sửa như sau:
 
 | Mục | Câu hiện tại | Sửa thành |
 | --- | --- | --- |

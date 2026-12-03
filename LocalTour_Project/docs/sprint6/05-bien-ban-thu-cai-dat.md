@@ -7,7 +7,7 @@
 | Người phụ trách | Lê Trung Phong, Nguyễn Minh Thức, Nguyễn Tuấn Khôi |
 | Căn cứ | [02 – Hướng dẫn cài đặt](02-huong-dan-cai-dat.md); các script cài đặt trong `src/scripts` (6.3 Đóng gói demo) |
 | Phiên bản mã nguồn thử | Mã commit: ……………… (mã 7 ký tự của commit mới nhất, hiện ở dòng trên cùng danh sách file trên trang GitHub của nhánh demo) · Ngày tải: …/…/2026 |
-| Trạng thái | Mẫu trống, điền khi thử cài. |
+| Trạng thái | Đã ghi nhận thông tin ba máy cho lượt 02/12/2026. Kết quả B01–B19 và kết luận từng máy chờ xác nhận. |
 
 ## 1. Cách điền
 
@@ -22,20 +22,23 @@
 
 | Mục | Máy 1 | Máy 2 | Máy 3 |
 | --- | --- | --- | --- |
-| Người thử | | | |
-| Ngày thử | | | |
-| Máy (laptop / PC, tên máy) | | | |
-| Hệ điều hành (Windows 10 / 11, phiên bản) | | | |
-| Phiên bản XAMPP | | | |
-| Phiên bản PHP (`php -v`, dòng đầu) | | | |
-| MySQL / MariaDB (dòng `Kết nối MySQL …` ở bước B05) | | | |
-| Thư mục cài XAMPP | | | |
-| Thư mục mã nguồn | | | |
-| Cách lấy mã nguồn (ZIP / Git) | | | |
-| Cách chạy web (Apache / built-in server, cổng) | | | |
+| Người thử | Lê Trung Phong | Nguyễn Minh Thức | Nguyễn Tuấn Khôi |
+| Ngày thử | 02/12/2026 | 02/12/2026 | 02/12/2026 |
+| Máy (laptop / PC, tên máy) | PC | Laptop | Laptop |
+| Hệ điều hành (Windows 10 / 11, phiên bản) | Windows 11 | Windows 10 | Windows 11 |
+| Phiên bản XAMPP | 8.2.12 | 8.2.12 | 8.2.12 |
+| Phiên bản PHP (`php -v`, dòng đầu) | 8.2.12 | 8.2.12 | 8.2.12 |
+| MySQL / MariaDB (dòng `Kết nối MySQL …` ở bước B05) | MariaDB 10.4.32 | MariaDB 10.4.32 | MariaDB 10.4.32 |
+| Thư mục cài XAMPP | `C:\xampp` | `D:\xampp` | `C:\xampp` |
+| Thư mục mã nguồn | Downloads (ổ C) | Ổ D | Documents (ổ C) |
+| Cách lấy mã nguồn (ZIP / Git) | Git clone | Git clone | Git clone |
+| Cách chạy web (Apache / built-in server, cổng) | Truy cập site demo | Truy cập site demo | Truy cập site demo |
 | `DB_DATABASE` | | | |
-| Trình duyệt (tên, phiên bản) | | | |
-| Máy đã có LocalTour / `db_localtour` từ trước (Có / Không) | | | |
+| Trình duyệt (tên, phiên bản) | Brave | Chrome | Chrome |
+| Máy đã có LocalTour / `db_localtour` từ trước (Có / Không) | Có | Có | Có |
+
+- Kho dùng để clone: [LocalTour_Project](https://github.com/kannar04/LocalTour_Project). Điểm truy cập web đã báo: [site demo](https://localtour.alwaysdata.net/tours). Cách chạy web cục bộ và cổng từng máy chờ bổ sung khi đối chiếu B10–B16.
+- Phiên bản dùng chung lấy theo bộ cài hiện tại trên máy Phong. Phân bổ Downloads/Brave cho Phong và Documents/Chrome cho Khôi theo thứ tự thông tin được cung cấp, chờ người thử đối chiếu. Tên máy, phiên bản chi tiết của Windows và trình duyệt, SHA bản thử, ngày clone và tên DB dùng cho lượt thử vẫn chờ xác nhận.
 
 ## 3. Các bước thử
 

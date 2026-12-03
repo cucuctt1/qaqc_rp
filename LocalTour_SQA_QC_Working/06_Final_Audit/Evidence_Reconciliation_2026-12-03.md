@@ -43,7 +43,7 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 | TC-06 | Pass | P0-BOOK06 | Đơn có/không gói giữ chỗ 30 phút. Gửi lại dùng đúng đơn cũ. | K1 |
 | TC-07 | Pass | P0-TOUR07 | Tạo và sửa qua Admin, kiểm tra dữ liệu đầu vào, mở lại đúng nội dung. | H5 |
 | TC-08 | Pass | QA-16 | Đặt bằng/vượt sức chứa và tranh chỗ cuối | R1 |
-| TC-09 | Pass | PAY-L1/L4/L5/L6 + PAY-LOCAL | Chưa trả bị chặn. VNPAY sandbox và VietQR đã đối chiếu xác nhận đơn, một voucher. IPN do VNPAY gửi chưa xác minh (BLK-06). | K1 |
+| TC-09 | Pass | PAY-L1/L4/L5/L6/L8 + PAY-LOCAL | Chưa trả bị chặn. VNPAY sandbox và VietQR đã đối chiếu xác nhận đơn, một voucher. VNPAY gửi IPN tới site, HTTP 200 (PAY-L8, BLK-06 đã đóng). | K1 |
 | TC-10 | Pass | PAY-L1/L2/L3 + PAY-LOCAL | Checkout sandbox thành công và hủy tại cổng trên site. Sai chữ ký, số tiền và quyền sở hữu trên bản QA cục bộ. | — |
 | TC-11 | Pass | P0-DB + P0-HTTP | Đúng hạn VietQR. Báo chuyển khoản vào chờ đối chiếu. Dữ liệu giả lập. | — |
 | TC-12 | Pass | PAY-L2/L5/L6/L7 + PAY-LOCAL | VietQR thiếu/đủ tiền, VNPAY chưa rõ kết quả, callback lặp, lịch sử xử lý. | K1 |
@@ -89,7 +89,7 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 
 - QA-07 đến QA-28 nằm ở sheet `QA_test_1_2026-12-02` của [Execution Register](../03_QC_Test_Management/Test_Execution_Register.xlsx). A là sheet `Supplementary_Auto_2026-12-02` trong cùng workbook.
 - H1–H6 là các nhóm cấp cao 1–6 trong [HTTP tham chiếu](../05_Evidence/supplementary/2026-12-02-consolidated/http-combined-final.tap). B1–B4 là các nhóm cấp cao 1–4 trong [Chrome/Edge tham chiếu](../05_Evidence/supplementary/2026-12-02-consolidated/browser-accepted.tap).
-- PAY-L1 đến PAY-L7 là [lượt thanh toán trên site](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md) `https://localtour.alwaysdata.net` (`bc503d7`, VNPAY Sandbox, VietQR giả lập). PAY-LOCAL là runner callback VNPAY và đối chiếu trên bản QA cục bộ với merchant giả lập. Sheet `Supplementary_Pay_2026-12-03` của Execution Register ghi từng lượt.
+- PAY-L1 đến PAY-L8 là [lượt thanh toán trên site](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md) `https://localtour.alwaysdata.net` (`bc503d7`, VNPAY Sandbox, VietQR giả lập). PAY-LOCAL là runner callback VNPAY và đối chiếu trên bản QA cục bộ với merchant giả lập. Sheet `Supplementary_Pay_2026-12-03` của Execution Register ghi từng lượt.
 - K1 là batch đặt tour và thanh toán cục bộ. [Log tham chiếu](../05_Evidence/supplementary/2026-12-02-consolidated/booking-supported.tap) · [Log Recovery, nhóm 14](../05_Evidence/training/round_02/logs/round2_http_db_qa.log).
 - R1–R13 là số nhóm cấp cao trong [HTTP/DB Round 2 Recovery](../05_Evidence/training/round_02/logs/round2_http_db_qa.log). Các nhãn H dùng trong cột Recovery chỉ batch tương ứng trong cùng log: H1→8, H2→9, H3→10, H4→11, H5→12.
 - S1–S5 theo thứ tự năm kịch bản trong [Selenium Round 2](../07_Training_Repair_Cycle/ROUND_02/QA_Feedback/SELENIUM_TEST_REPORT.md). S3 kiểm tra hiển thị nhãn tháng trong nhóm thống kê admin. G là [Gate 4](../05_Evidence/training/round_02_gate4_fix/gate4_tc38_and_edge_results.json).

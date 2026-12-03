@@ -1,0 +1,15 @@
+# now 2026-12-03 18:21:21
+
+=== LT633444
+## booking (1)
+  code=LT633444 | status=confirmed | total_vnd=320000 | hold_expires_at=NULL | voucher_code=LTV6334444540 | voucher_issued_at=2026-12-03 18:19:25 | created_at=2026-12-03 18:14:46
+## payments (1)
+  reference=LT633444P1 | method=vnpay | amount_vnd=320000 | status=paid | response_code=00 | provider_txn_id=15758282 | bank_code=NCB | created_at=2026-12-03 18:16:44 | paid_at=2026-12-03 18:19:25 | note=NULL
+## payment_events (1)
+  provider_event_id=VNPAY-LT633444P1 | result_code=00 | verified=1 | received_at=2026-12-03 18:19:25
+## booking_events (3)
+  created_at=2026-12-03 18:14:46 | actor=customer | action=created | from_status=NULL | to_status=awaiting_payment | note=1 khách, tổng 320.000 VND; giữ chỗ tới 18:44 03/12/2026
+  created_at=2026-12-03 18:19:25 | actor=vnpay | action=vnpay_paid | from_status=awaiting_payment | to_status=confirmed | note=Thanh toán VNPay thành công, mã giao dịch 15758282
+  created_at=2026-12-03 18:19:25 | actor=system | action=voucher_issued | from_status=NULL | to_status=NULL | note=Mã voucher LTV6334444540
+## admin_logs (0)
+## refunds (0)

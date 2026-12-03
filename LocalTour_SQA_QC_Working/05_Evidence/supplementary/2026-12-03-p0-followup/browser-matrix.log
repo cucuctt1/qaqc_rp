@@ -1,0 +1,82 @@
+FLOW_PASS Chrome 1366 Khach
+FLOW_PASS Chrome 1366 Admin
+FLOW_PASS Chrome 1366 Don vi
+FLOW_PASS Chrome 360 Khach
+FLOW_PASS Chrome 360 Admin
+FLOW_PASS Chrome 360 Don vi
+BROWSER Edge 158.0.4370.45
+FLOW_PASS Edge 1366 Khach
+FLOW_PASS Edge 1366 Admin
+FLOW_PASS Edge 1366 Don vi
+FLOW_PASS Edge 360 Khach
+FLOW_PASS Edge 360 Admin
+FLOW_PASS Edge 360 Don vi
+LAYOUT {"case":"Chrome 1366 Khach Danh muc","url":"/tours","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Khach Chi tiet cong khai","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Khach Login","url":"/login","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Khach Chi tiet sau dang nhap","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Khach Form dat tour","url":"/tours/c0000000-0000-4000-8000-000000000001/book","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Khach Don cua khach","url":"/bookings","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Khach Chi tiet don cua khach","url":"/bookings/LT984111","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Admin Login","url":"/admin/login","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Admin Tong quan","url":"/admin","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Admin Danh sach don","url":"/admin/bookings","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Admin Ket qua tim don","url":"/admin/bookings","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Admin Chi tiet don","url":"/admin/bookings/07bfced1-eed2-11f1-9edd-e89c25a67251","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Don vi Login","url":"/host/login","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Don vi Tong quan","url":"/host","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Don vi Tour cua don vi","url":"/host/tours","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Don vi Chi tiet tour","url":"/host/tours/c0000000-0000-4000-8000-000000000001","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 1366 Don vi Form tao tour","url":"/host/tours/new","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Khach Danh muc","url":"/tours","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Khach Chi tiet cong khai","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Khach Login","url":"/login","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Khach Chi tiet sau dang nhap","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Khach Form dat tour","url":"/tours/c0000000-0000-4000-8000-000000000001/book","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Khach Don cua khach","url":"/bookings","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Khach Chi tiet don cua khach","url":"/bookings/LT984111","viewport":360,"initialWidth":594,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Admin Login","url":"/admin/login","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Admin Tong quan","url":"/admin","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Admin Danh sach don","url":"/admin/bookings","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Admin Ket qua tim don","url":"/admin/bookings","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Admin Chi tiet don","url":"/admin/bookings/07bfced1-eed2-11f1-9edd-e89c25a67251","viewport":360,"initialWidth":467,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Don vi Login","url":"/host/login","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Don vi Tong quan","url":"/host","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Don vi Tour cua don vi","url":"/host/tours","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Don vi Chi tiet tour","url":"/host/tours/c0000000-0000-4000-8000-000000000001","viewport":360,"initialWidth":453,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Chrome 360 Don vi Form tao tour","url":"/host/tours/new","viewport":360,"initialWidth":453,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Khach Danh muc","url":"/tours","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Khach Chi tiet cong khai","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Khach Login","url":"/login","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Khach Chi tiet sau dang nhap","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Khach Form dat tour","url":"/tours/c0000000-0000-4000-8000-000000000001/book","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Khach Don cua khach","url":"/bookings","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Khach Chi tiet don cua khach","url":"/bookings/LT984111","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Admin Login","url":"/admin/login","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Admin Tong quan","url":"/admin","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Admin Danh sach don","url":"/admin/bookings","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Admin Ket qua tim don","url":"/admin/bookings","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Admin Chi tiet don","url":"/admin/bookings/07bfced1-eed2-11f1-9edd-e89c25a67251","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Don vi Login","url":"/host/login","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Don vi Tong quan","url":"/host","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Don vi Tour cua don vi","url":"/host/tours","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Don vi Chi tiet tour","url":"/host/tours/c0000000-0000-4000-8000-000000000001","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 1366 Don vi Form tao tour","url":"/host/tours/new","viewport":1366,"initialWidth":1366,"root":1366,"body":1366,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Khach Danh muc","url":"/tours","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Khach Chi tiet cong khai","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":360,"initialWidth":412,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Khach Login","url":"/login","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Khach Chi tiet sau dang nhap","url":"/tours/c0000000-0000-4000-8000-000000000001","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Khach Form dat tour","url":"/tours/c0000000-0000-4000-8000-000000000001/book","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Khach Don cua khach","url":"/bookings","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Khach Chi tiet don cua khach","url":"/bookings/LT984111","viewport":360,"initialWidth":594,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Admin Login","url":"/admin/login","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Admin Tong quan","url":"/admin","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Admin Danh sach don","url":"/admin/bookings","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Admin Ket qua tim don","url":"/admin/bookings","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Admin Chi tiet don","url":"/admin/bookings/07bfced1-eed2-11f1-9edd-e89c25a67251","viewport":360,"initialWidth":467,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Don vi Login","url":"/host/login","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Don vi Tong quan","url":"/host","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Don vi Tour cua don vi","url":"/host/tours","viewport":360,"initialWidth":360,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Don vi Chi tiet tour","url":"/host/tours/c0000000-0000-4000-8000-000000000001","viewport":360,"initialWidth":453,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+LAYOUT {"case":"Edge 360 Don vi Form tao tour","url":"/host/tours/new","viewport":360,"initialWidth":453,"root":360,"body":360,"bootstrap":true,"offenders":[],"pass":true}
+SUMMARY {"flowsPassed":12,"flowFailures":[],"layoutChecks":68,"layoutFailures":0,"initialOverflow":9}

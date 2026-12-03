@@ -47,7 +47,7 @@ Chi tiết ở các dòng `CON-12` đến `CON-20` của [Sổ nhất quán](Loc
 
 ## 4. Cần sửa trong báo cáo Word
 
-**Đã sửa ngày 03/12.** Khôi sửa [báo cáo Word v1.6](Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx) theo bảng dưới (gộp cả mục 2 của v1.8). Ngoài bảng còn có các sửa sau. **4.3.** Thêm "đợt v1.9 bổ sung TC-40 và S6-05 Máy #3". **5.1.** Cột phụ trách của dòng UAT thành "QA và PCG". **5.3.** Cuối kết luận trích thêm [31] [32]. **Tài liệu tham khảo.** Thêm [32] (RESULTS Máy 3) và [33] (Sổ nhất quán). File vẫn 30 trang và các đề mục không đổi trang, nên mục lục còn đúng.
+**Đã sửa ngày 03/12.** Khôi sửa [báo cáo Word v1.6](Bao_cao_QAQC_LocalTour_UEH.docx) theo bảng dưới (gộp cả mục 2 của v1.8). Ngoài bảng còn có các sửa sau. **4.3.** Thêm "đợt v1.9 bổ sung TC-40 và S6-05 Máy #3". **5.1.** Cột phụ trách của dòng UAT thành "QA và PCG". **5.3.** Cuối kết luận trích thêm [31] [32]. **Tài liệu tham khảo.** Thêm [32] (RESULTS Máy 3) và [33] (Sổ nhất quán). File vẫn 30 trang và các đề mục không đổi trang, nên mục lục còn đúng.
 
 - Năm chỗ về `BLK-06` ở [mục 2 của v1.8](HANDOFF_LocalTour_SQA_QC_v1.8.md#2-cần-sửa-trong-báo-cáo-word) đã được sửa cùng lượt này.
 - Dòng 3.2 Tính phù hợp chức năng, dòng 5.1 và kết luận 5.3 dùng câu ở bảng dưới, vì câu ở đây đã gộp cả phần sửa của v1.8.

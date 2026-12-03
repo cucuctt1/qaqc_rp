@@ -109,4 +109,4 @@ Bằng chứng thô: [s605_machine1_check_install.log](../05_Evidence/supplement
 2. **PCG UAT Rerun (36 ca chờ) & S6-04 §8–9:** Cần PCG độc lập chạy lại và ký quyết định nghiệm thu.
 3. **`BLK-06` (VNPAY IPN URL): đã đóng 03/12.** Khôi đã khai báo IPN URL trên merchant sandbox; VNPAY gửi IPN tới site lúc 18:19 ([PAY-L8](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md)).
 4. **S6-05 Máy #2: đã đóng 03/12.** Máy #2 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may2/RESULTS.md)) và Máy #3 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may3/RESULTS.md)) đều đã chạy đủ B01–B19 (`18 Đạt, 0 Không đạt, 1 Bỏ qua`); chỉ còn điền bảng B01–B19 của Máy #1.
-5. **Hoàn thiện trang bìa & bảng phân công trong Word (`Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx`):** Đã có họ tên, MSSV của 5 thành viên và cập nhật đến S6-05 Máy #2 & Máy #3; còn xác nhận số nhóm, tỷ lệ đóng góp và người duyệt cuối.
+5. **Hoàn thiện trang bìa & bảng phân công trong Word ([báo cáo QA/QC](../../Bao_cao_QAQC_LocalTour_UEH.docx)):** Đã có họ tên, MSSV của 5 thành viên và cập nhật đến S6-05 Máy #2 & Máy #3; còn xác nhận số nhóm, tỷ lệ đóng góp và người duyệt cuối.

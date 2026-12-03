@@ -4,7 +4,7 @@ Ngày 03/12/2026. Nối tiếp [handoff v1.6](HANDOFF_LocalTour_SQA_QC_v1.6.md) 
 
 ## 1. Tài liệu đang bàn giao
 
-- [Báo cáo Word v1.6](Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx) đã có họ tên và MSSV của năm thành viên. Số nhóm, phân công và mức độ hoàn thành vẫn chờ xác nhận. File Word hiện ở workspace và cần được đưa vào gói bàn giao cùng handoff.
+- [Báo cáo Word v1.6](Bao_cao_QAQC_LocalTour_UEH.docx) đã có họ tên và MSSV của năm thành viên. Số nhóm, phân công và mức độ hoàn thành vẫn chờ xác nhận. File Word hiện ở workspace và cần được đưa vào gói bàn giao cùng handoff.
 - [S6-05 trong repo](LocalTour_Project/docs/sprint6/05-bien-ban-thu-cai-dat.md) và [biên bản Word S6-05](<Nhóm01_Quản Lí Dự Án CNTT/LocalTour - Tài liệu dự án và minh chứng kiểm thử/S6-05 Kết quả thử cài đặt trên máy khác.docx>) đã có thông tin môi trường do nhóm cung cấp.
 - [Master plan](LocalTour_QA_QC_Completion_Master_Plan.md) và [hồ sơ QA/QC](LocalTour_SQA_QC_Working/) là điểm đối chiếu cho 22 nhóm đầu ra.
 

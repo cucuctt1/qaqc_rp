@@ -127,6 +127,8 @@ Still to write:
 
 ## 4. Corrections required before final submission
 
+The table below records the original audit findings. See the [03 December P0 follow-up](LocalTour_SQA_QC_Working/06_Final_Audit/P0_Followup_2026-12-03.md) for completed corrections, current case counts and the dependencies that remain before revising the Word draft.
+
 Do not silently rewrite original Round 1/Round 2 evidence. Use dated supplements and updated working summaries.
 
 | Priority | Issue | Required correction or explanation |

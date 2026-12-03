@@ -4,6 +4,12 @@
 - **Trạng thái cổng sẵn sàng viết báo cáo:** **CONDITIONALLY READY (Sẵn sàng có điều kiện)**
 - **Trạng thái nghiệm thu sản phẩm (theo 32 mục `qa-qc-test-completion.md`):** **CHƯA ĐỦ ĐIỀU KIỆN NGHIỆM THU**
 
+## Cập nhật đối soát ngày 03/12/2026
+
+- Checklist hiện ghi 20 mục Đạt, 3 mục đạt trong phạm vi nội bộ hoặc gói bổ sung, 1 mục chờ PCG xác nhận (`CHK-15`) và 8 mục chưa đạt hoặc chưa đạt hoàn toàn. Tổng hợp là **23/32 đáp ứng trong phạm vi đã ghi, 9/32 còn mở hoặc chưa đạt**.
+- `BLK-03` bên dưới là trạng thái ngày 02/12. Hồ sơ bổ sung đã có Selenium, Postman CLI, kiểm tra HTTP/DB trên MariaDB cô lập, JMeter API cục bộ và SonarQube. Phạm vi chưa xác minh được ghi trong workbook khoảng trống và phụ lục. PCG UAT và thử cài đặt ba máy vẫn còn mở.
+- Coverage thiết kế đã được tính lại theo mã duy nhất trong RTM. Catalog và register đã cập nhật bảng đối soát 49 ca. [Kết quả và phạm vi đối soát](Evidence_Reconciliation_2026-12-03.md)
+
 ## Tóm tắt kết quả đối chiếu 32 tiêu chí hoàn thành (`Report_Readiness_Checklist.xlsx`)
 - **Đạt / Đạt (nội bộ / với gói bổ sung):** 23/32 mục.
 - **Chưa đạt / Chưa đạt hoàn toàn:** 9/32 mục, tập trung vào 3 nút chặn thực tế:

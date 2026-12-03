@@ -47,10 +47,10 @@ Chi tiết ở các dòng `CON-12` đến `CON-20` của [Sổ nhất quán](Loc
 
 ## 4. Cần sửa trong báo cáo Word
 
-Bản này không sửa [báo cáo Word v1.6](Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx). Người giữ file Word sửa theo bảng dưới.
+**Đã sửa ngày 03/12.** Khôi sửa [báo cáo Word v1.6](Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx) theo bảng dưới (gộp cả mục 2 của v1.8). Ngoài bảng còn có các sửa sau. **4.3.** Thêm "đợt v1.9 bổ sung TC-40 và S6-05 Máy #3". **5.1.** Cột phụ trách của dòng UAT thành "QA và PCG". **5.3.** Cuối kết luận trích thêm [31] [32]. **Tài liệu tham khảo.** Thêm [32] (RESULTS Máy 3) và [33] (Sổ nhất quán). File vẫn 30 trang và các đề mục không đổi trang, nên mục lục còn đúng.
 
-- Năm chỗ về `BLK-06` ở [mục 2 của v1.8](HANDOFF_LocalTour_SQA_QC_v1.8.md#2-cần-sửa-trong-báo-cáo-word) vẫn áp dụng.
-- Riêng dòng 3.2 Tính phù hợp chức năng, dòng 5.1 và kết luận 5.3: dùng câu ở bảng dưới, vì câu ở đây đã gộp cả phần sửa của v1.8.
+- Năm chỗ về `BLK-06` ở [mục 2 của v1.8](HANDOFF_LocalTour_SQA_QC_v1.8.md#2-cần-sửa-trong-báo-cáo-word) đã được sửa cùng lượt này.
+- Dòng 3.2 Tính phù hợp chức năng, dòng 5.1 và kết luận 5.3 dùng câu ở bảng dưới, vì câu ở đây đã gộp cả phần sửa của v1.8.
 
 | Mục | Câu hiện tại | Sửa thành |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ Bản này không sửa [báo cáo Word v1.6](Bao_cao_QA_QC_LocalTour_UEH_v1.6.d
 | 5.3, kết luận | "Đối soát hiện hành đạt 48/49 ca baseline (0 Một phần; TC-40 chưa xác lập); … cài đặt sạch S6-05 Máy #1 … Nhóm dự kiến hoãn thu minh chứng TC-40, lượt PCG chạy lại 36 ca và ký S6-04, cùng xác minh IPN VNPAY (BLK-06)." | "Đối soát hiện hành đạt 49/49 ca baseline (0 Một phần; TC-40 đạt theo phiên UAT của PCG 19/11); … cài đặt sạch S6-05 Máy #1 và Máy #3 … Nhóm dự kiến hoãn lượt PCG chạy lại 36 ca và ký S6-04." |
 | Tùy chọn, 2.4 hoặc 4.3 | — | Thêm một câu: "Hồ sơ QA/QC được đối chiếu với báo cáo cuối kỳ học phần Quản lý dự án (CON-12–CON-20): QA/QC ghi kết quả mới hơn nhưng không thấp hơn kết quả đã ghi ở học phần đó." |
 
-Bản Word [S6-05 trong thư mục Nhóm01](<Nhóm01_Quản Lí Dự Án CNTT/LocalTour - Tài liệu dự án và minh chứng kiểm thử/S6-05 Kết quả thử cài đặt trên máy khác.docx>) (sửa ở v1.7) có cột Máy 3 ghi theo thông tin 02/12, gồm Windows 11 và Documents. Nguồn đúng là biên bản md và RESULTS Máy 3. Người giữ file sửa theo đó.
+Bản Word [S6-05 trong thư mục Nhóm01](<Nhóm01_Quản Lí Dự Án CNTT/LocalTour - Tài liệu dự án và minh chứng kiểm thử/S6-05 Kết quả thử cài đặt trên máy khác.docx>) (sửa ở v1.7) có cột Máy 3 ghi theo thông tin 02/12, gồm Windows 11 và Documents. Ngày 03/12 Khôi đã điền cột Máy 3 cho khớp biên bản md và RESULTS Máy 3, gồm thông tin máy, B01–B19, kết luận và đề xuất.
 
 ## 5. Việc còn lại
 
@@ -77,4 +77,4 @@ Bản Word [S6-05 trong thư mục Nhóm01](<Nhóm01_Quản Lí Dự Án CNTT/Lo
 | Nhất quán tài liệu (`NC-02`, `CHK-09`) | Như v1.7. | [Sổ nhất quán](LocalTour_SQA_QC_Working/00_Project_Control/02_Cross_Document_Consistency_Register.xlsx) |
 | Báo cáo Quản lý dự án (`CON-12`, `CON-13`) | Khôi sửa 8 câu và thêm dòng Bảng 6.6 trong báo cáo cuối kỳ, sau đó soát lại số trang và mục lục. | — |
 | Bản sao mã nguồn trong repo này | Thư mục `LocalTour_Project` cũ hơn `c54de06`: `tests/test_cases.md` còn ghi Not Run. Thư mục này không được đồng bộ. Trạng thái ca lấy từ catalog và register QA/QC. | [Catalog](LocalTour_SQA_QC_Working/03_QC_Test_Management/Test_Case_Catalog.xlsx) |
-| Gói nộp | Sửa Word theo mục 4 và mục 2 của v1.8, rồi đối soát checklist và phụ lục và khóa gói. | [Master plan](LocalTour_QA_QC_Completion_Master_Plan.md) |
+| Gói nộp | Word đã sửa theo mục 4. Còn đối soát checklist và phụ lục, rồi khóa gói. | [Master plan](LocalTour_QA_QC_Completion_Master_Plan.md) |

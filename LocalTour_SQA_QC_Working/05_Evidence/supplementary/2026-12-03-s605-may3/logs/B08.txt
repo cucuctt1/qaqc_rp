@@ -1,0 +1,8 @@
+> C:\xampp\php\php.exe scripts\create_admin.php --email=admin@localtour.test --generate  (19:52:03)
+LocalTour – tài khoản quản trị
+OK        Database db_localtour_s605: admin@localtour.test là quản trị viên, sẽ đặt mật khẩu mới.
+OK        Đã đặt mật khẩu mới cho admin@localtour.test (Quản trị viên LocalTour).
+          Mật khẩu (chỉ hiện lần này, ghi lại ngay; không lưu vào file, không gửi vào nhóm chat):
+          <mật khẩu 16 ký tự, không ghi vào biên bản>
+          Đăng nhập ở trang /admin/login của ứng dụng, ví dụ http://127.0.0.1:8080/admin/login
+exit=0

@@ -1,0 +1,12 @@
+> git clone https://github.com/kannar04/LocalTour_Project.git  (19:51:25)
+Cloning into 'LocalTour_Project'...
+> git checkout main
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+c54de06 Kiểm thử: ghi kết quả từng ca và trạng thái Pass cho TC-01–TC-49
+README.md
+docs
+planning
+src
+tests
+src/.env.example

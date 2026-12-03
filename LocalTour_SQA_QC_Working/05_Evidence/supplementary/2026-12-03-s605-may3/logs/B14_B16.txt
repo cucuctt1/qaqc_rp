@@ -1,0 +1,9 @@
+Chrome 157.0.8103.81  (19:55:31)
+B14 sai mật khẩu → "Email hoặc mật khẩu không đúng.": true  (19:55:32)
+B14 đúng mật khẩu → URL /admin, có "Tổng quan": true
+B15 đăng ký s605.may3.32521@localtour.test → /tours  (19:55:33)
+B15 trang đặt: lịch "07/12/2026 · 17:00 · còn 6 chỗ"; vé: Người lớn Từ 12 tuổi · 650.000đ Trẻ em 4–11 tuổi · 460.000đ
+B15 sau khi đặt → /bookings/LT879325/pay; "Đã giữ chỗ cho đơn LT879325": true
+B16 trang thanh toán: "VNPay đang tạm ngưng": true; "VietQR đang tạm ngưng": true
+B15 "Đơn của tôi": có LT879325: true; "Chờ thanh toán": true
+B16 quản trị "Đơn đặt tour": có LT879325: true  (19:55:35)

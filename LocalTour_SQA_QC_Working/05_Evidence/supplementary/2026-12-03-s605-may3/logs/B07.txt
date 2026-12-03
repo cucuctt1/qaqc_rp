@@ -1,0 +1,55 @@
+> scripts\install_database.bat --fresh, gõ db_localtour_s605 rồi Enter  (19:52:00)
+LocalTour – cài database
+OK        mysql: C:\xampp\mysql\bin\mysql.exe
+OK        Kết nối MySQL 127.0.0.1:3306 (tài khoản root, 10.4.32-MariaDB)
+CẢNH BÁO  --fresh: xóa database db_localtour_s605 trên 127.0.0.1:3306 (40 bảng, 184 procedure) rồi cài lại.
+OK        Tạo database db_localtour_s605 (utf8mb4_unicode_ci)
+          Import 42 file từ C:\xampp\htdocs\LocalTour_Project\src\database:
+OK        01_schema.sql (0,4 giây)
+OK        02_seed.sql (0,1 giây)
+OK        03_procedures_LTP.sql (0,0 giây)
+OK        04_procedures_NMT.sql (0,0 giây)
+OK        05_procedures_NTK.sql (0,0 giây)
+OK        06_procedures_NTK_account.sql (0,0 giây)
+OK        07_procedures_NTK_admin.sql (0,0 giây)
+OK        08_migration_booking_NMT.sql (0,0 giây)
+OK        09_procedures_NMT_booking.sql (0,0 giây)
+OK        10_procedures_LTP_booking.sql (0,0 giây)
+OK        11_procedures_NTK_booking.sql (0,0 giây)
+OK        12_migration_sprint4_NMT.sql (0,1 giây)
+OK        13_procedures_NMT_catalog.sql (0,0 giây)
+OK        14_procedures_NMT_payment.sql (0,0 giây)
+OK        15_procedures_LTP_payment.sql (0,0 giây)
+OK        16_migration_sprint5_LTP.sql (0,1 giây)
+OK        17_procedures_NMT_compare.sql (0,0 giây)
+OK        18_procedures_LTP_package.sql (0,0 giây)
+OK        19_procedures_LTP_change.sql (0,0 giây)
+OK        20_procedures_LTP_change_admin.sql (0,0 giây)
+OK        21_procedures_NMT_tour_content.sql (0,0 giây)
+OK        22_payment_momo_NTK.sql (0,0 giây)
+OK        23_map_places_NTK.sql (0,1 giây)
+OK        24_social_login_NTK.sql (0,0 giây)
+OK        25_email_NTK.sql (0,0 giây)
+OK        26_procedures_NTK_setup.sql (0,0 giây)
+OK        27_procedures_NTK_host.sql (0,0 giây)
+OK        28_migration_economy_NTK.sql (0,0 giây)
+OK        29_procedures_NTK_instant_booking.sql (0,0 giây)
+OK        30_procedures_NTK_payout.sql (0,1 giây)
+OK        31_migration_host_rules_NTK.sql (0,1 giây)
+OK        32_procedures_NTK_tour_revision.sql (0,0 giây)
+OK        33_migration_cr2_NTK.sql (0,1 giây)
+OK        34_procedures_NMT_social.sql (0,0 giây)
+OK        35_procedures_NMT_comment.sql (0,0 giây)
+OK        36_procedures_NTK_review.sql (0,0 giây)
+OK        37_procedures_LTP_account.sql (0,0 giây)
+OK        38_seed_cr2_NTK.sql (0,0 giây)
+OK        39_migration_profile_LTP.sql (0,0 giây)
+OK        40_email_verify_NTK.sql (0,0 giây)
+OK        41_seed_tours_NMT.sql (0,1 giây)
+OK        42_map_tours_NTK.sql (0,0 giây)
+OK        Database db_localtour_s605: 40 bảng, 184 procedure (đủ như các file 01_schema.sql → 42_map_tours_NTK.sql).
+          Bước tiếp theo (đứng ở thư mục src):
+            C:\xampp\php\php.exe scripts\create_admin.php --email=admin@localtour.test --generate
+            C:\xampp\php\php.exe scripts\check_install.php
+Press any key to continue . . . 
+exit=0

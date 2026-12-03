@@ -29,7 +29,7 @@ Nguồn phiên bản và giới hạn tích hợp: [Handoff v1.3](../../HANDOFF_
 
 Bảng này đã được đồng bộ vào `Baseline_Reconciliation` của [Execution Register](../03_QC_Test_Management/Test_Execution_Register.xlsx) và cột M của [Test Case Catalog](../03_QC_Test_Management/Test_Case_Catalog.xlsx). Các dòng chạy lịch sử vẫn nằm trong các sheet gốc. Coverage Summary đã dùng công thức theo mã duy nhất, checklist có bảng đếm bốn trạng thái ở hàng 37–40. Hai RTM của Round 2 và Final Verification đã được rà lại đủ 12 dòng theo SRS. [Các đầu việc còn mở và kết quả rà mapping](P0_Followup_2026-12-03.md)
 
-Trên phạm vi tham chiếu, bảng ghi **48 Pass, 0 Một phần, 0 Blocked và 1 Chưa xác lập**. TC-09, TC-10 và TC-12 chuyển từ Một phần sang Pass sau lượt thanh toán ngày 03/12 trên site và bản QA cục bộ. Tổng hợp sử dụng bằng chứng từ nhiều lượt chạy, gồm ma trận Chrome và Edge, kiểm tra phân quyền và dữ liệu cá nhân, cùng các phép thử lỗi ghi bằng dữ liệu tổng hợp.
+Trên phạm vi tham chiếu, bảng ghi **49 Pass, 0 Một phần, 0 Blocked và 0 Chưa xác lập**. TC-09, TC-10 và TC-12 chuyển từ Một phần sang Pass sau lượt thanh toán ngày 03/12 trên site và bản QA cục bộ. TC-40 chuyển từ Chưa xác lập sang Pass ngày 03/12, dựa trên phiên UAT độc lập của PCG ngày 19/11 ([phiếu TC-40](TC40_Observation_Sheet.md)). Tổng hợp sử dụng bằng chứng từ nhiều lượt chạy, gồm ma trận Chrome và Edge, kiểm tra phân quyền và dữ liệu cá nhân, cùng các phép thử lỗi ghi bằng dữ liệu tổng hợp.
 
 Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong register. **Một phần** nghĩa là có bước hoặc kịch bản đã quan sát, cần tiếp tục đối chiếu toàn bộ điều kiện của catalog. **Blocked** có điều kiện môi trường đã được ghi. **Chưa xác lập** nghĩa là tập nguồn đợt này chưa có kết quả trực tiếp đủ để gán trạng thái. Dấu — ở cột Recovery nghĩa là chưa gán kết quả Recovery từ các nguồn đã chọn. Các dòng ghi mã batch chỉ xác nhận phạm vi batch hoặc bước con có liên quan.
 
@@ -74,7 +74,7 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 | TC-37 | Pass | P0-SOCIAL | Duyệt/từ chối đánh giá và cập nhật số đếm công khai. | H2 |
 | TC-38 | Pass | P0-ACCOUNT38 | Hồ sơ lưu toàn bộ hoặc giữ nguyên, CCCD chỉ chủ tài khoản thấy. Tải/xóa ảnh và đổi mật khẩu đạt. | R13 Fail → G Pass trong phạm vi retest |
 | TC-39 | Pass | P0-BROWSER39 | Hai trang công khai dùng cấu hình thử; Menu desktop/mobile đạt. | H3 |
-| TC-40 | Chưa xác lập | — | Chưa có đánh giá khả dụng trực tiếp theo ca | — |
+| TC-40 | Pass | PCG-UAT-19/11 | Phiên UAT độc lập của PCG 19/11: luồng xem, tìm, đặt hợp lý (báo cáo PCG mục 3); DEF-17/18/19 sửa và kiểm tra lại 21/11. Không phải phiên quan sát có người điều phối ([phiếu](TC40_Observation_Sheet.md)) | — |
 | TC-41 | Pass | P0-BROWSER-PAINT | 68/68 đạt tại mốc vẽ nội dung và sau ổn định. Các lần tràn xuất hiện trước First Contentful Paint. | — |
 | TC-42 | Pass | P0-TIME42 | Sáu mẫu Chrome có nội dung chính hiển thị trong 89–925 ms với 29 tour. | — |
 | TC-43 | Pass | P0-ROLE43 | Quyền theo vai trò và sở hữu đúng. CSRF sai, thiếu hoặc khác phiên bị từ chối. Mật khẩu dùng bcrypt. | — |

@@ -7,7 +7,7 @@ Ngày 03/12/2026, giờ Việt Nam. Nhánh `test_1`, nối tiếp `b41e86e` ([Ha
 - [Báo cáo đóng gói V1.4 (Triage, Hash Exception, CR2, NFR, S6-05)](LocalTour_SQA_QC_Working/06_Final_Audit/V14_Closure_Triage_and_NFR_2026-12-03.md)
 - [Bộ 14 ảnh minh chứng công cụ 2 vòng & SHA-256](LocalTour_SQA_QC_Working/05_Evidence/tool_screenshots/README.md)
 - [Báo cáo đánh giá chất lượng (đã đồng bộ)](LocalTour_SQA_QC_Working/04_Metrics_and_Quality_Evaluation/Quality_Evaluation_Report.md)
-- [Bản thảo Chương 3–5 (đã đồng bộ)](LocalTour_SQA_QC_Working/06_Final_Audit/QA_QC_Report_Draft_Chapters_03_05.md)
+- [Bản thảo Chương 3–5 (đã đồng bộ)](https://github.com/cucuctt1/qaqc_rp/blob/68bb9dff6464d655086c70d057d5f7361aa0e052/LocalTour_SQA_QC_Working/06_Final_Audit/QA_QC_Report_Draft_Chapters_03_05.md)
 
 ---
 

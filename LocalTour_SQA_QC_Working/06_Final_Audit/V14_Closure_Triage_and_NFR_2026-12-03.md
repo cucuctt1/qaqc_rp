@@ -53,7 +53,7 @@ Căn cứ: [localtour-recovery-r2_issues.json](../05_Evidence/training/round_02_
 | Tích hợp ngoài | Phạm vi đối với nghiệm thu | Mức kiểm chứng hiện có | Bằng chứng & Giới hạn |
 |---|---|---|---|
 | **VNPAY Sandbox — Return URL** | Trong phạm vi UAT Sprint 6 (`S6-04`) | **Chạy thật trên Sandbox** (`localtour.alwaysdata.net`) | `PAY-L1` (thẻ thử NCB thành công, cấp 1 voucher), `PAY-L3` (hủy mã `24`), `PAY-L2` (sai chữ ký), `PAY-LOCAL` (`55/55`). Đã **Pass** `TC-09/10/12`. |
-| **VNPAY Sandbox — IPN** | Ngoài phạm vi `S6-04`; thuộc tích hợp `TC-09/10/12` | **Đã đóng (`BLK-06`, 03/12)** trên live: VNPAY gửi IPN tới site lúc 18:19, HTTP 200 (PAY-L8) | IPN URL `https://localtour.alwaysdata.net/payments/vnpay/ipn` đã khai báo trên cổng merchant sandbox. |
+| **VNPAY Sandbox — IPN** | Ngoài phạm vi `S6-04`; thuộc tích hợp `TC-09/10/12` | **Đã đóng (`BLK-06`, 03/12)** trên live: VNPAY gửi IPN tới site lúc 18:19, HTTP 200 (PAY-L9) | IPN URL `https://localtour.alwaysdata.net/payments/vnpay/ipn` đã khai báo trên cổng merchant sandbox. |
 | **VietQR & Đối chiếu thủ công** | Trong phạm vi `TC-09/11/12` | **Chạy thật luồng đối chiếu** trên site + cục bộ | `PAY-L5` (thiếu tiền → Không khớp), `PAY-L6` (đủ tiền → Đã nhận tiền, chặn duyệt lần 2), `TC-11` Pass. |
 | **MoMo / SMTP ngoài / Google & Facebook OAuth** | Ngoài phạm vi nghiệm thu bắt buộc cục bộ | **Fixture / Cấu hình tắt an toàn** | Không có khóa/tài khoản staging ngoài trong repo; hệ thống hiển thị trạng thái tạm ngưng an toàn theo `check_install.php`. |
 
@@ -107,6 +107,6 @@ Bằng chứng thô: [s605_machine1_check_install.log](../05_Evidence/supplement
 
 1. **`TC-40` (NFR-01):** Đã đóng ngày 03/12 theo phiên UAT độc lập của PCG 19/11 ([TC40_Observation_Sheet.md](TC40_Observation_Sheet.md), Handoff v1.9).
 2. **PCG UAT Rerun (36 ca chờ) & S6-04 §8–9:** Cần PCG độc lập chạy lại và ký quyết định nghiệm thu.
-3. **`BLK-06` (VNPAY IPN URL): đã đóng 03/12.** Khôi đã khai báo IPN URL trên merchant sandbox; VNPAY gửi IPN tới site lúc 18:19 ([PAY-L8](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md)).
+3. **`BLK-06` (VNPAY IPN URL): đã đóng 03/12.** Khôi đã khai báo IPN URL trên merchant sandbox; VNPAY gửi IPN tới site lúc 18:19 ([PAY-L9](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md)).
 4. **S6-05 Máy #2: đã đóng 03/12.** Máy #2 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may2/RESULTS.md)) và Máy #3 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may3/RESULTS.md)) đều đã chạy đủ B01–B19 (`18 Đạt, 0 Không đạt, 1 Bỏ qua`); chỉ còn điền bảng B01–B19 của Máy #1.
-5. **Hoàn thiện trang bìa & bảng phân công trong Word (`Bao_cao_QA_QC_LocalTour_UEH_v1.6.docx`):** Đã có họ tên, MSSV của 5 thành viên và cập nhật đến S6-05 Máy #2 & Máy #3; còn xác nhận số nhóm, tỷ lệ đóng góp và người duyệt cuối.
+5. **Hoàn thiện trang bìa & bảng phân công trong Word ([báo cáo QA/QC](../../Bao_cao_QAQC_LocalTour_UEH.docx)):** Đã có họ tên, MSSV của 5 thành viên và cập nhật đến S6-05 Máy #2 & Máy #3; còn xác nhận số nhóm, tỷ lệ đóng góp và người duyệt cuối.

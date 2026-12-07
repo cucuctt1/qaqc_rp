@@ -37,19 +37,23 @@ Mỗi chương chỉ tạo section mới khi thật sự cần đổi hướng g
 
 | Vai trò | Word Style | Định dạng |
 | --- | --- | --- |
-| Tên chương | `Title` | Times New Roman 16 pt, đậm, in hoa, căn giữa; giãn dòng 1,0; thụt đầu dòng 0; cách sau 6 pt |
-| Mục cấp 1, ví dụ `1.1` | `Heading 1` | Times New Roman 15 pt, đậm, căn trái; cách trước 12 pt, sau 6 pt; giữ cùng đoạn kế tiếp |
-| Mục cấp 2, ví dụ `1.1.1` | `Heading 2` | Times New Roman 14 pt, đậm, căn trái; cách trước 10 pt, sau 6 pt; giữ cùng đoạn kế tiếp |
-| Mục cấp 3 khi cần | `Heading 3` | Times New Roman 13 pt, đậm, căn trái; cách trước 8 pt, sau 6 pt; giữ cùng đoạn kế tiếp |
-| Nội dung | `Normal` | Times New Roman 13 pt, căn đều hai lề; giãn dòng 1,35; thụt dòng đầu 1 cm; cách sau 6 pt |
-| Chú thích hình/bảng | `Caption` | Times New Roman 11 pt, nghiêng, căn giữa; giãn dòng 1,0; không thụt đầu dòng; cách trước 3 pt, sau 8 pt |
-| Tài liệu tham khảo | Style riêng hoặc `Normal` đã chỉnh | Times New Roman 13 pt; căn trái; giãn dòng 2,0; thụt treo 1,27 cm; trước/sau 0 pt |
+| Tên chương | `Title` | Times New Roman 16 pt, đậm, in hoa, căn giữa, giãn dòng 1,0, thụt đầu dòng 0, cách sau 6 pt |
+| Mục cấp 1, ví dụ `1.1` | `Heading 1` | Times New Roman 15 pt, đậm, căn giữa, bật `Page break before` để luôn nằm ở đầu trang mới, cách sau 6 pt, giữ cùng đoạn kế tiếp |
+| Mục cấp 2, ví dụ `1.1.1` | `Heading 2` | Times New Roman 14 pt, đậm, căn trái, cách trước 10 pt, sau 6 pt, giữ cùng đoạn kế tiếp |
+| Mục cấp 3 khi cần | `Heading 3` | Times New Roman 13 pt, đậm, căn trái, cách trước 8 pt, sau 6 pt, giữ cùng đoạn kế tiếp |
+| Mục cấp 4 khi cần | `Heading 4` | Times New Roman 13 pt, đậm, căn trái, cách trước 8 pt, sau 6 pt, giữ cùng đoạn kế tiếp |
+| Mục cấp 5 khi cần | `Heading 5` | Times New Roman 13 pt, đậm, căn trái, cách trước 8 pt, sau 6 pt, giữ cùng đoạn kế tiếp |
+| Nội dung | `Normal` | Times New Roman 13 pt, căn đều hai lề, giãn dòng 1,35, mỗi đoạn bắt đầu bằng đúng một lần nhấn `Tab`, cách sau 6 pt |
+| Chú thích hình | `Heading 4` | Times New Roman 13 pt, nghiêng, căn giữa, không đậm, giãn dòng 1,0, không thụt đầu dòng, cách trước 3 pt, sau 8 pt |
+| Chú thích bảng | `Heading 5` | Times New Roman 13 pt, đậm, căn giữa, giãn dòng 1,0, không thụt đầu dòng, cách trước 3 pt, sau 0 pt, bật `Keep with next` |
+| Tài liệu tham khảo | Style riêng hoặc `Normal` đã chỉnh | Times New Roman 13 pt, căn trái, giãn dòng 2,0, thụt treo 1,27 cm, trước và sau 0 pt |
 
 Yêu cầu kỹ thuật:
 
 - Font phải được đặt cho cả ký tự Latin và East Asian để chữ tiếng Việt không tự đổi font.
-- Tiêu đề phải dùng đúng cấp Heading; không giả tiêu đề bằng cách bôi đậm đoạn `Normal`.
-- Không dùng tab hoặc dấu cách để căn lề.
+- Tiêu đề phải dùng đúng cấp Heading, không giả tiêu đề bằng cách bôi đậm đoạn `Normal`.
+- Với đoạn `Normal`, dùng đúng một lần nhấn `Tab` ở đầu đoạn. Không chèn Tab vào các dòng tự xuống hàng và không dùng thêm Tab hoặc dấu cách để căn lề.
+- `Heading 1` phải căn giữa và bắt đầu ở đầu trang mới bằng thuộc tính `Page break before`. Không dùng nhiều dòng trống hoặc nhấn `Enter` liên tiếp để đẩy tiêu đề sang trang.
 - Không để tiêu đề đứng một mình ở cuối trang.
 - Không dùng dấu chấm ở cuối tiêu đề.
 
@@ -58,9 +62,13 @@ Yêu cầu kỹ thuật:
 - Tên chương: `CHƯƠNG N. TÊN CHƯƠNG`.
 - Cấp 1: `N.1. Tên mục`.
 - Cấp 2: `N.1.1. Tên tiểu mục`.
-- Chỉ mở cấp 3 khi một mục thật sự có từ hai nhánh nội dung trở lên.
-- Dùng danh sách đánh số cho quy trình tuần tự; dùng bullet cho các ý độc lập.
+- Chỉ mở thêm cấp Heading khi mục đó thật sự có từ hai nhánh nội dung trở lên.
+- Dùng danh sách đánh số cho quy trình tuần tự, dùng bullet cho các ý độc lập.
+- Bullet phải dùng danh sách `Bullets` mặc định, đơn giản của Microsoft Word. Không dùng biểu tượng trang trí, emoji, icon hoặc ký tự tự tạo làm bullet.
 - Mỗi đoạn văn trình bày một ý chính. Không dùng danh sách chỉ để thay cho các đoạn giải thích có quan hệ nhân quả.
+- Không dùng cú pháp hoặc ký hiệu LaTeX trong nội dung. Công thức đơn giản phải viết bằng ký tự thông thường hoặc công cụ Equation tích hợp của Word khi thật sự cần.
+- Không dùng dấu chấm phẩy. Dùng dấu phẩy nếu các ý ngắn và liên quan trực tiếp, nếu câu có nhiều vế thì tách thành câu riêng hoặc danh sách bullet.
+- Diễn đạt tự nhiên, cụ thể và phù hợp với ngữ cảnh của báo cáo. Hạn chế các câu chung chung như “đảm bảo chất lượng”, “nâng cao hiệu quả” hoặc “tối ưu hệ thống” khi chưa nêu rõ đối tượng, cách thực hiện và kết quả quan sát được.
 
 Nội dung chương nên đi theo trật tự: mục tiêu/phạm vi → dữ liệu hoặc bằng chứng → phân tích → kết luận hoặc liên hệ với phần tiếp theo.
 
@@ -69,20 +77,22 @@ Nội dung chương nên đi theo trật tự: mục tiêu/phạm vi → dữ li
 ### Hình và sơ đồ
 
 - Căn giữa, đặt `In line with text`.
-- Chiều rộng tối đa trong trang dọc là 15,8 cm; giữ nguyên tỷ lệ ảnh.
+- Chiều rộng tối đa trong trang dọc là 15,8 cm, giữ nguyên tỷ lệ ảnh.
 - Ảnh phải đủ rõ khi xem ở mức zoom 100%.
-- Caption đặt ngay dưới hình theo mẫu: `Hình N.x. Tên hình. Nguồn: ...`.
+- Đặt chú thích Heading 4 ngay dưới hình theo mẫu `Hình X.n. Tên hình`. X là số chương, n bắt đầu từ 1 trong mỗi chương. Thêm nguồn khi cần.
 - Giữ hình và caption trên cùng một trang khi có thể.
-- Sơ đồ cần chỉnh sửa lại phải lưu thêm file nguồn, ví dụ `.drawio`; ảnh chèn vào Word chỉ là bản xuất.
+- Sơ đồ cần chỉnh sửa lại phải lưu thêm file nguồn, ví dụ `.drawio`, ảnh chèn vào Word chỉ là bản xuất.
 
 ### Bảng
 
-- Caption đặt ngay trên bảng theo mẫu: `Bảng N.x. Tên bảng`.
-- Font nội dung bảng: Times New Roman 10,5 pt; có thể dùng 10 pt nếu bảng rất rộng nhưng phải áp dụng nhất quán cho toàn bảng.
-- Header đậm, căn giữa, nền xám nhạt `#E7E6E6`.
-- Nội dung dạng văn bản căn trái và trên; số liệu có cùng đơn vị căn phải.
-- Không thụt dòng đầu trong ô; giãn dòng khoảng 1,0–1,05; cách sau 0–2 pt.
-- Lặp lại hàng tiêu đề khi bảng chạy qua nhiều trang.
+- Đặt chú thích Heading 5 ngay trên bảng theo mẫu `Bảng X.n. Tên bảng`. X là số chương, n bắt đầu từ 1 trong mỗi chương và đếm riêng với hình.
+- Chèn bảng ngay sau dòng caption, không có đoạn trống và không có khoảng cách giữa caption với bảng.
+- Font của toàn bộ nội dung bảng là Times New Roman 13 pt, áp dụng thống nhất cho hàng tiêu đề và các hàng dữ liệu.
+- Trình bày bảng đơn giản, không tô màu nền, không dùng hiệu ứng hoặc kiểu bảng trang trí. Dùng viền đen mảnh, kiểm tra cả viền ngoài và đường phân cách ô hiển thị.
+- Hàng đầu tiên thường là hàng tiêu đề, chữ đậm và căn giữa.
+- Nội dung dạng văn bản căn trái và căn trên, số liệu có cùng đơn vị căn phải.
+- Không thụt dòng đầu trong ô, giãn dòng khoảng 1,0–1,05, cách trước và sau 0 pt.
+- Ghim hàng tiêu đề bằng tùy chọn `Repeat Header Rows` để tự động lặp lại khi bảng chạy qua nhiều trang.
 - Không để hàng tiêu đề ở cuối trang mà không có ít nhất một hàng dữ liệu đi kèm.
 - Không dùng ảnh chụp bảng khi dữ liệu có thể tạo thành bảng Word thật.
 
@@ -91,8 +101,8 @@ Nội dung chương nên đi theo trật tự: mục tiêu/phạm vi → dữ li
 - Dùng APA 7 và trích dẫn tác giả–năm trong thân bài, ví dụ `(Nguyễn, n.d.)` hoặc `(Nhóm LocalTour, 2026a)`.
 - Các tài liệu cùng tác giả và cùng năm dùng hậu tố `a`, `b`, `c` theo thứ tự xuất hiện trong danh mục tham khảo.
 - Trích dẫn phải nằm ngay sau mệnh đề hoặc đoạn mà nguồn hỗ trợ, trước dấu câu kết thúc khi quy tắc APA yêu cầu.
-- Tên tài liệu trong danh mục tham khảo in nghiêng; URL phải là hyperlink hoạt động.
-- Danh mục tham khảo sắp theo tác giả, sau đó theo năm và tiêu đề; dùng thụt treo 1,27 cm.
+- Tên tài liệu trong danh mục tham khảo in nghiêng, URL phải là hyperlink hoạt động.
+- Danh mục tham khảo sắp theo tác giả, sau đó theo năm và tiêu đề, dùng thụt treo 1,27 cm.
 - Không để lại ký hiệu tạm kiểu `[1]`, đường dẫn nội bộ hoặc chú thích của công cụ trong bản giao cuối.
 - Caption phải ghi nguồn nếu hình/bảng không hoàn toàn do nhóm tự tạo.
 
@@ -118,7 +128,7 @@ Mọi file tạm phải nằm dưới `temp/` và được xóa sau khi bản gi
 ## 9. Kiểm tra bắt buộc trước khi giao
 
 1. Xác nhận đúng khổ A4 và lề 3–2–2–2 cm.
-2. Kiểm tra toàn bộ style, font và cỡ chữ; không còn định dạng thủ công bất thường.
+2. Kiểm tra toàn bộ style, font và cỡ chữ, không còn định dạng thủ công bất thường.
 3. Cập nhật mục lục, số hình, số bảng, liên kết chéo và số trang.
 4. Kiểm tra số thứ tự mục, hình và bảng không bị trùng hoặc nhảy số.
 5. Kiểm tra mọi hình, bảng và caption không bị cắt, tràn lề hoặc tách sai trang.
@@ -131,4 +141,4 @@ Không được xem tài liệu là hoàn tất nếu chỉ mở được trong 
 
 ## 10. Chỉ dẫn có thể copy cho người hoặc agent khác
 
-> Hãy tạo/chỉnh tài liệu Word theo `QUY_CHUAN_FORMAT_BAO_CAO_DOCX.md`. Giữ nguyên mẫu chính thức nếu mẫu có quy định khác. Dùng Word Styles cho toàn bộ tiêu đề, nội dung và caption; không định dạng thủ công từng đoạn. Sau khi hoàn tất, cập nhật tất cả field, render toàn bộ tài liệu, kiểm tra từng trang ở 100%, chỉ giữ một bản giao cuối cùng và xóa mọi bản nháp, render, cache và script dùng một lần. WBS là deliverable `.xlsx` độc lập, không ghép vào quy trình format báo cáo Word.
+> Hãy tạo hoặc chỉnh tài liệu Word theo `QUY_CHUAN_FORMAT_BAO_CAO_DOCX.md`. Giữ nguyên mẫu chính thức nếu mẫu có quy định khác. Dùng Word Styles cho tiêu đề, nội dung và chú thích. Căn giữa `Heading 1` và bật `Page break before`. Mỗi đoạn `Normal` bắt đầu bằng đúng một lần nhấn `Tab`. Dùng 13 pt cho `Heading 4`, `Heading 5` và toàn bộ nội dung bảng. Chú thích hình dùng `Heading 4`, căn giữa, in nghiêng, không đậm. Chú thích bảng dùng `Heading 5` và đặt sát ngay trên bảng. Đánh số hình và bảng riêng theo từng chương. Bảng dùng viền đen mảnh, không tô nền và bật `Repeat Header Rows`. Dùng bullet mặc định của Word, không dùng LaTeX, không dùng dấu chấm phẩy và diễn đạt tự nhiên, cụ thể. Sau khi hoàn tất, cập nhật các trường tự động, render và kiểm tra từng trang ở 100%. Giữ bản giao cuối cùng và dọn tệp tạm do quá trình biên tập tạo ra. WBS là tệp `.xlsx` độc lập.

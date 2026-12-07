@@ -6,7 +6,7 @@
 
 Đợt rà soát bổ sung ngày 02/12/2026 đối chiếu SRS v1.2 với checklist UAT và hồ sơ thay đổi. SRS và catalog có mã để nối yêu cầu với ca kiểm thử. Điểm không phù hợp NC-01 nằm ở hồ sơ CR2: báo cáo sprint ghi CR2 đã đóng, trong khi SRS ghi repository chưa lưu minh chứng phê duyệt chính thức. Khi dùng CR2 làm baseline đánh giá, báo cáo cần giữ trạng thái phê duyệt và kết quả vận hành dưới hai trường riêng. [Biên bản rà soát yêu cầu](../02_Requirements_and_Design_Quality/Requirements_Review_Record.md)
 
-Rà soát thiết kế qua sơ đồ, route và mã triển khai nhận diện cơ chế kiểm tra quyền sở hữu ở hai tầng và ràng buộc giới hạn bản sửa tour đang mở. Trình tự nạp 42 script cơ sở dữ liệu là một điều kiện cần kiểm soát khi thử cài đặt. Biên bản mã nguồn và cơ sở dữ liệu ghi người thực hiện là QA/QC Agent, có kết quả PHP lint, kiểm tra tĩnh và đối chiếu cấu trúc. Hoạt động này được ghi nhận là rà soát tài liệu và xác minh kỹ thuật bổ sung. Các biên bản hiện có chưa xác lập một phiên inspection hoặc walkthrough có danh sách tham dự và phê duyệt. [Rà soát thiết kế](../02_Requirements_and_Design_Quality/Design_Review_Record.md) · [Rà soát mã và CSDL](../01_SQA_Planning/Review_Records/SUPPLEMENT_Code_and_DB_Review_2026-12-02.md)
+Rà soát thiết kế qua sơ đồ, route và mã triển khai nhận diện cơ chế kiểm tra quyền sở hữu ở hai tầng và ràng buộc giới hạn bản sửa tour đang mở. Trình tự nạp 42 script cơ sở dữ liệu là một điều kiện cần kiểm soát khi thử cài đặt. Biên bản bổ sung ngày 02/12 lưu kết quả PHP lint, kiểm tra tĩnh và đối chiếu cấu trúc. Nguyễn Tuấn Khôi phụ trách xác nhận kết quả rà mã, Nguyễn Minh Thức phụ trách đối chiếu phần cơ sở dữ liệu. Hồ sơ chưa có xác nhận cá nhân cho lượt chạy và chưa có biên bản inspection hoặc walkthrough được phê duyệt. [Rà soát thiết kế](../02_Requirements_and_Design_Quality/Design_Review_Record.md) · [Rà soát mã và CSDL](../01_SQA_Planning/Review_Records/SUPPLEMENT_Code_and_DB_Review_2026-12-02.md)
 
 ### 3.2. Đánh giá theo đặc tính
 
@@ -91,7 +91,7 @@ Nhóm có thể áp dụng cấu trúc quản lý kiểm thử và hồ sơ theo
 
 ## KẾT LUẬN
 
-Hồ sơ LocalTour có baseline, kết quả kiểm thử và bằng chứng sửa lỗi để đánh giá trong phạm vi học phần. Bản Recovery hoàn tất chu kỳ huấn luyện sau một lượt sửa và xác minh 12 hồ sơ lỗi theo phạm vi đã ghi. Checklist có 23/32 mục đáp ứng trong phạm vi đã ghi và 9 mục còn mở hoặc chưa đạt. Sản phẩm **chưa đủ điều kiện nghiệm thu**. Các điều kiện tiếp theo gồm kiểm chứng tích hợp ngoài, thử cài đặt và UAT có xác nhận của PCG. [Đối soát bằng chứng](Evidence_Reconciliation_2026-12-03.md)
+Hồ sơ LocalTour có baseline, kết quả kiểm thử và bằng chứng sửa lỗi để đánh giá trong phạm vi học phần. Bản Recovery hoàn tất chu kỳ huấn luyện sau một lượt sửa và xác minh 12 hồ sơ lỗi theo phạm vi đã ghi. Checklist có 24/32 mục đáp ứng trong phạm vi đã ghi và 8 mục còn mở hoặc chưa đạt. Sản phẩm **chưa đủ điều kiện nghiệm thu**. Các điều kiện tiếp theo gồm kiểm chứng tích hợp ngoài, thử cài đặt và UAT có xác nhận của PCG. [Đối soát bằng chứng](Evidence_Reconciliation_2026-12-03.md)
 
 ## Nguồn và chỉ mục phụ lục
 

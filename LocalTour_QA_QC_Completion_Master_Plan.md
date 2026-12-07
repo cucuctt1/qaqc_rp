@@ -7,7 +7,7 @@ Ngày đối chiếu 03/12/2026, giờ Việt Nam. Mốc hồ sơ kiểm tra là
 | Thành quả cần chốt | Hiện trạng | Điều kiện hoàn thành |
 | --- | --- | --- |
 | **Hồ sơ QA/QC có thể kiểm chứng** | Đã có hệ thống hồ sơ từ lập kế hoạch, RTM, kiểm thử, lỗi, UAT đến chỉ số và audit. Đối soát tham chiếu có **49 Pass, 0 Một phần, 0 Chưa xác lập** (TC-09/10/12 đạt ngày 03/12, xem [Handoff v1.5](HANDOFF_LocalTour_SQA_QC_v1.5.md); TC-40 đạt theo phiên UAT của PCG 19/11, xem [Handoff v1.9](HANDOFF_LocalTour_SQA_QC_v1.9.md)) trên 49 ca. Cả 20 ca bổ sung có bằng chứng đạt từ các lượt ghi nhận, gồm TC-069 đã đạt ở lượt riêng. | Mỗi đầu ra có nguồn, phạm vi, phiên bản, bằng chứng, giới hạn và người rà soát. Kết quả cuối khớp giữa các hồ sơ. |
-| **Báo cáo học phần và gói nộp** | Báo cáo đã có năm chương, kết luận và phụ lục cập nhật theo handoff v1.10. Còn xác nhận số nhóm, phân công, mức độ hoàn thành và khóa gói. | Kiểm tra tài liệu và phụ lục ở mốc khóa số liệu. Nhóm xác nhận thông tin trang bìa, đóng góp thực tế và người duyệt. |
+| **Báo cáo học phần và gói nộp** | Bản cuối là tab [Đồ án cuối kì](https://docs.google.com/document/d/1FqjKzNH8tw9FZjLrsTrO5dWzOsI-GLZo4SYOsus_fWE/edit?tab=t.0). Repo giữ hồ sơ nguồn và bản Word tham chiếu. | Kiểm tra tài liệu và phụ lục ở mốc khóa số liệu. Nhóm xác nhận thông tin trang bìa, đóng góp thực tế và người duyệt. |
 | **Nghiệm thu sản phẩm demo** | PCG đã ghi **28/64 Đạt** ở lượt gốc. **36 ca** chờ chạy lại, gồm 33 Must và 3 Should. Còn thiếu xác nhận PCG, biên bản cài đặt và quyết định nghiệm thu. | Đối chiếu đủ 64 ca UAT, đạt tiêu chí 61/61 Must và 0 lỗi Critical/High mở theo checklist, có bằng chứng trên bản bàn giao và quyết định của người có thẩm quyền. |
 
 Mục tiêu hiện hành là bản demo LocalTour theo SRS v1.2 và CR1/CR2. Giao dịch tiền thật, hoàn tiền hoặc chi trả tự động và triển khai vận hành chỉ được đưa vào nếu phạm vi được phê duyệt. Khi đến hạn nộp mà nghiệm thu còn thiếu, báo cáo chốt kết quả thực tế với kết luận **Chưa đủ điều kiện nghiệm thu**. [Đối soát hiện hành](LocalTour_SQA_QC_Working/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md) · [Điều kiện chốt](qa-qc-test-completion.md)
@@ -37,7 +37,7 @@ Số thứ tự theo mục 18 của master plan gốc. Cột thứ ba ghi công 
 | 17 | [Quality Evaluation](LocalTour_SQA_QC_Working/04_Metrics_and_Quality_Evaluation/Quality_Evaluation_Report.md) · [Dashboard](LocalTour_SQA_QC_Working/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dashboard.xlsx) | Kiểm lại tử số, mẫu số, ngày, build và cách diễn giải. Báo cáo theo từng đặc tính với giới hạn bằng chứng. |
 | 18 | [Root Cause Analysis](LocalTour_SQA_QC_Working/04_Metrics_and_Quality_Evaluation/Root_Cause_Analysis.xlsx) · [CAPA](LocalTour_SQA_QC_Working/04_Metrics_and_Quality_Evaluation/Corrective_and_Preventive_Action_Register.xlsx) | Mỗi hành động có chủ trì, hạn, điều kiện xác minh và kết quả. Liên hệ trực tiếp với phát hiện đã quan sát. |
 | 19 | [Final Documentation Audit](LocalTour_SQA_QC_Working/06_Final_Audit/Final_Documentation_Audit.md) | Rà độc lập mâu thuẫn tài liệu, chỉ số, liên kết ca–bằng chứng, tám finding SonarQube và ngoại lệ hash developer. |
-| 20 | [Readiness Checklist](LocalTour_SQA_QC_Working/06_Final_Audit/Report_Readiness_Checklist.xlsx) | Cập nhật từng tiêu chí từ chứng cứ. Mốc hiện hành là 23/32 đáp ứng theo phạm vi đã ghi và chín mục còn mở hoặc chưa đạt. |
+| 20 | [Readiness Checklist](LocalTour_SQA_QC_Working/06_Final_Audit/Report_Readiness_Checklist.xlsx) | Đối chiếu theo 32 dòng tiêu chí. Có 24/32 đáp ứng theo phạm vi đã ghi và 8 còn mở hoặc chưa đạt. CHK-21 vẫn ở mức Một phần. |
 | 21 | [Change Log](LocalTour_SQA_QC_Working/00_Project_Control/03_Change_Log.xlsx) | Bổ sung mốc chốt, phạm vi thay đổi, người phê duyệt nếu có và liên kết bản cũ. |
 | 22 | [Tóm tắt nhánh và bản chạy](HANDOFF_LocalTour_SQA_QC_v1.10.md) | Chốt SHA/tag, trạng thái working tree và phạm vi code/tài liệu trong gói. Ghi PR nếu quy trình nhóm có dùng. |
 
@@ -48,7 +48,7 @@ Người rà soát đầu ra ghi **Đủ bằng chứng / Một phần / Bị ch
 | Luồng | Việc ưu tiên | Khi nào chuyển bước | Vai trò phối hợp |
 | --- | --- | --- | --- |
 | **A. Khóa hồ sơ và bằng chứng kỹ thuật** | Chốt bản ứng viên và kiểm kê 22 đầu ra. Hoàn tất liên kết RTM, bộ bằng chứng, Dashboard, RCA/CAPA, đánh giá SonarQube, ngoại lệ hash và kiểm toán. Chuẩn hóa cấu hình, dữ liệu thử và quy ước đo hiệu năng. | Có bảng đầu ra đã rà, số liệu truy được về nguồn và phần còn mở có trạng thái rõ. | QA, Dev, PM và người rà hồ sơ. |
-| **B. Kiểm thử bản bàn giao và nghiệm thu** | Site và sandbox đã được người quản lý hosting xác minh, TC-09/10/12 đã chạy ngày 03/12 (BLK-06 đã đóng: VNPAY gửi IPN tới site, PAY-L8). TC-40 đã đóng ngày 03/12 theo phiên UAT của PCG 19/11. QA hồi quy bản ứng viên và hoàn tất thử cài đặt. PCG chạy lại 36 ca chờ sau khi đủ điều kiện của từng ca. | Ghi kết quả TC, S6-05 và UAT đúng build. Lập riêng quyết định nghiệm thu. | Người quản lý hosting, QA, Dev, người dùng mục tiêu, PCG và PM. |
+| **B. Kiểm thử bản bàn giao và nghiệm thu** | Site và sandbox đã được người quản lý hosting xác minh, TC-09/10/12 đã chạy ngày 03/12 (BLK-06 đã đóng: VNPAY gửi IPN tới site, PAY-L9). TC-40 đã đóng ngày 03/12 theo phiên UAT của PCG 19/11. QA hồi quy bản ứng viên và hoàn tất thử cài đặt. PCG chạy lại 36 ca chờ sau khi đủ điều kiện của từng ca. | Ghi kết quả TC, S6-05 và UAT đúng build. Lập riêng quyết định nghiệm thu. | Người quản lý hosting, QA, Dev, người dùng mục tiêu, PCG và PM. |
 | **C. Báo cáo, phản biện và gói nộp** | Thu thập bìa, đóng góp thực tế, yêu cầu nộp và chuẩn bị phần trình bày song song. Khi QA khóa số liệu, đồng bộ Word, phụ lục, trang, mục lục và kết luận. Kiểm tra gói nộp ở thư mục sạch. | Một người rà lại số liệu, nguồn, liên kết và bố cục. Gói có danh mục tệp, bản chạy, ngày và người duyệt. | Người biên soạn, thành viên xác nhận đóng góp, người rà soát, người nộp. |
 
 **Phụ thuộc trước mắt.** Nhóm cần chốt build ứng viên, lịch PCG và hạn khóa số liệu. Site và sandbox đã có bằng chứng kiểm chứng. Phần báo cáo học phần tiếp tục theo kết quả thực tế tại mốc khóa hồ sơ. [Handoff v1.10](HANDOFF_LocalTour_SQA_QC_v1.10.md)
@@ -63,7 +63,7 @@ Người rà soát đầu ra ghi **Đủ bằng chứng / Một phần / Bị ch
 | **4. Kiểm soát chất lượng và quản lý lỗi** | Trình bày ca đại diện, dữ liệu và kết quả mong đợi. Ghi vòng thực thi, kết quả theo build, lỗi, sửa, retest và hồi quy. Nêu 12 lỗi huấn luyện theo phạm vi đã xác minh, kết quả PCG theo biên bản riêng và căn cứ quyết định dừng. |
 | **5. Giải pháp cải tiến và kế hoạch triển khai** | Ưu tiên cải tiến theo RCA/CAPA. Mỗi việc có phụ trách, phụ thuộc, ước lượng, tiêu chí đo và điều kiện xác nhận. Đặt công sức và chi phí chất lượng theo dữ liệu hoặc ước lượng có nhãn. |
 
-Bản Word đã cập nhật qua handoff v1.10. Nhóm còn xác nhận số nhóm, phân công, mức độ hoàn thành và người duyệt cuối. Sau khi khóa nội dung, cập nhật trường mục lục và số trang, kiểm tra bảng, hình, đường dẫn và từng trang bản render. Xác nhận với nhóm loại tệp cần nộp và phạm vi chuẩn bị thuyết trình, phản biện theo yêu cầu học phần. [Mẫu UEH](MAU_DO_AN_HOC_PHAN_SQA_QC_UEH.docx) · [Báo cáo QA/QC](Bao_cao_QAQC_LocalTour_UEH.docx)
+Chốt và xuất bản nộp từ tab [Đồ án cuối kì](https://docs.google.com/document/d/1FqjKzNH8tw9FZjLrsTrO5dWzOsI-GLZo4SYOsus_fWE/edit?tab=t.0). Bản Word trong repo dùng làm tài liệu tham chiếu. Dùng sổ phân vai để ghi trách nhiệm QA/QC của cả năm thành viên, mỗi người xác nhận đầu ra do mình phụ trách. Nhóm còn xác nhận thông tin bìa, đóng góp thực tế và người duyệt cuối. [Mẫu UEH](MAU_DO_AN_HOC_PHAN_SQA_QC_UEH.docx) · [Word tham chiếu](Bao_cao_QAQC_LocalTour_UEH.docx) · [Sổ phân vai SQA/QC](LocalTour_SQA_QC_Working/01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx)
 
 ## 5. Quyết định khóa và bàn giao
 
@@ -72,3 +72,11 @@ Bản Word đã cập nhật qua handoff v1.10. Nhóm còn xác nhận số nhó
 3. **Ghi quyết định nghiệm thu theo chứng cứ.** Nếu tiêu chí Must, xác nhận PCG, biên bản hoặc bước bắt buộc còn thiếu, ghi rõ trở ngại, tác động, người xử lý và mốc đánh giá lại. Báo cáo học phần vẫn có thể chốt theo hiện trạng với kết luận phù hợp checklist.
 
 **Thông tin nhóm còn phải xác nhận.** Build ứng viên, lịch PCG, bảng B01–B19 của Máy 1, số nhóm, phân công, hạn khóa số liệu, yêu cầu nộp và người duyệt cuối. [Handoff v1.10](HANDOFF_LocalTour_SQA_QC_v1.10.md)
+
+### Kiểm tra trước khi nộp học phần
+
+- [ ] Khóa nội dung tab Đồ án cuối kì, đối chiếu danh mục nguồn và đính kèm Phụ lục A–F khi đóng gói. Dùng một hệ mã nguồn nhất quán trong bản giao.
+- [ ] Xác nhận số nhóm, thông tin năm thành viên, trách nhiệm, đóng góp thực tế và người duyệt gói nộp.
+- [ ] Kiểm tra từng dẫn chiếu có đích ngay trong báo cáo hoặc có tệp đính kèm truy cập được. Làm mới mục lục, số trang và danh mục hình, bảng. Rà viền, hàng tiêu đề lặp và bảng bị cắt trên bản xuất.
+- [ ] Xác nhận với yêu cầu học phần về hạn nộp, nơi nộp, định dạng báo cáo, WBS, slide và minh chứng. Mở thử từng tệp và liên kết bằng quyền tương đương người chấm.
+- [ ] Chốt trạng thái sản phẩm theo bằng chứng. Nếu PCG chưa kiểm thử lại 36 ca và chưa ký mục 8–9 của S6-04, ghi rõ sản phẩm chưa đủ điều kiện nghiệm thu. Ghi riêng các mục còn mở như bảng B01–B19 của Máy 1 và xác nhận phê duyệt CR2.

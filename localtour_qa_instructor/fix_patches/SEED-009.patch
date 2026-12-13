@@ -1,0 +1,11 @@
+--- a/src/app/controllers/ReviewController.php
++++ b/src/app/controllers/ReviewController.php
+@@ -145,7 +145,7 @@
+             $errors['rating'] = self::fieldMessage('rating');
+         }
+         $length = mb_strlen($content);
+-        if ($length <= ReviewModel::CONTENT_MIN_LENGTH || $length > ReviewModel::CONTENT_MAX_LENGTH) {
++        if ($length < ReviewModel::CONTENT_MIN_LENGTH || $length > ReviewModel::CONTENT_MAX_LENGTH) {
+             $errors['content'] = self::fieldMessage('content');
+         }
+ 

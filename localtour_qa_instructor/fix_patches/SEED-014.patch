@@ -1,0 +1,12 @@
+--- a/src/public/assets/js/tour-list.js
++++ b/src/public/assets/js/tour-list.js
+@@ -155,7 +155,8 @@
+         function advancedCount() {
+             return (state.priceMin !== '' || state.priceMax !== '' ? 1 : 0)
+                 + (state.duration ? 1 : 0)
+-                + (state.language ? 1 : 0);
++                + (state.language ? 1 : 0)
++                + (state.hotelPickup ? 1 : 0);
+         }
+ 
+         function formatDay(value) {

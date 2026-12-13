@@ -1,0 +1,163 @@
+﻿Running your collection...
+postman
+
+LocalTour Round 1 QA API Regression & Boundary Suite
+
+Root API-01 [FR-01/TC-01] GET /api/tours catalog list
+
+  GET http://127.0.0.1:8091/api/tours [200 OK, 32.85 KB, 94 ms]
+  Pass  HTTP 200 OK
+  Pass  Returns 29 approved tours
+  Pass  NFR-03 response time < 3000ms
+
+Root API-02 [FR-06/TC-03] GET /api/tours?q=<100 chars> (exact max keyword boundary)
+
+  GET http://127.0.0.1:8091/api/tours?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa [400 Bad Request, 291 B, 5 ms]
+  1. Exact 100-char keyword must be accepted (HTTP 200)
+  2. JSON success=true
+
+Root API-03 [FR-06/TC-03] GET /api/tours?q=<101 chars> (over max keyword boundary -> 400)
+
+  GET http://127.0.0.1:8091/api/tours?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa [400 Bad Request, 291 B, 5 ms]
+  Pass  101-char keyword rejected with HTTP 400
+  Pass  JSON success=false
+
+Root API-04 [FR-06/TC-30] GET /api/tours?price_min=650000&price_max=650000 (equal price boundary)
+
+  GET http://127.0.0.1:8091/api/tours?price_min=650000&price_max=650000 [422 Unknown Status Code, 315 B, 4 ms]
+  3. price_min == price_max must be accepted (HTTP 200)
+  4. JSON success=true
+
+Root API-05 [FR-06/TC-30] GET /api/tours?price_min=900000&price_max=500000 (inverted range -> 422)
+
+  GET http://127.0.0.1:8091/api/tours?price_min=900000&price_max=500000 [422 Unknown Status Code, 315 B, 5 ms]
+  Pass  Inverted price range rejected with 422
+  Pass  JSON success=false
+
+Root API-06 [FR-15/TC-04] GET /api/compare with 3 valid tours (max boundary = 3)
+
+  GET http://127.0.0.1:8091/api/compare?ids=c0000000-0000-4000-8000-000000000001,c0000000-0000-4000-8000-000000000002,c0000000-0000-4000-8000-000000000003 [422 Unknown Status Code, 290 B, 32 ms]
+  5. Comparing 3 tours must succeed (HTTP 200)
+  6. Returns 3 tour headers
+
+Root API-07 [FR-15/TC-04] GET /api/compare with 4 tours (over max -> 422)
+
+  GET http://127.0.0.1:8091/api/compare?ids=c0000000-0000-4000-8000-000000000001,c0000000-0000-4000-8000-000000000002,c0000000-0000-4000-8000-000000000003,c0000000-0000-4000-8000-000000000004 [422 Unknown Status Code, 290 B, 5 ms]
+  Pass  Comparing 4 tours rejected with 422
+  Pass  JSON success=false
+
+Root API-08 [FR-15/TC-04] GET /api/compare with 1 tour (under min -> 422)
+
+  GET http://127.0.0.1:8091/api/compare?ids=c0000000-0000-4000-8000-000000000001 [422 Unknown Status Code, 298 B, 3 ms]
+  Pass  Comparing 1 tour rejected with 422
+
+Root API-09 [FR-02/TC-02] GET /api/tours/{{tour_1}} detail & capture schedule_id
+
+  GET http://127.0.0.1:8091/api/tours/c0000000-0000-4000-8000-000000000001 [200 OK, 7.37 KB, 119 ms]
+  Pass  HTTP 200 OK
+  Pass  Tour detail has schedules
+
+Root API-10 [FR-05/TC-08] GET /api/schedules/{{schedule_id}}/availability?people={{schedule_remaining}} (exact capacity boundary)
+
+  GET http://127.0.0.1:8091/api/schedules/d0000000-0000-4000-8000-000000000003/availability?people=6 [200 OK, 783 B, 38 ms]
+  Pass  HTTP 200 OK
+  7. Booking exact remaining seats must have enough=true
+
+Root API-11 [FR-34/TC-34] GET /api/tours/{{tour_1}}/comments?page=1 (pagination has_more check)
+
+  GET http://127.0.0.1:8091/api/tours/c0000000-0000-4000-8000-000000000001/comments?page=1 [200 OK, 1.36 KB, 136 ms]
+  Pass  HTTP 200 OK
+  Pass  has_more is strictly (page * page_size < total)
+
+Root API-12 [FR-31/TC-31] GET /api/social/tours with 60 IDs (exact MAX_IDS=60 boundary)
+
+  GET http://127.0.0.1:8091/api/social/tours?ids=c0000000-0000-4000-8000-000000000001,c0000000-0000-4000-8000-000000000002,c0000000-0000-4000-8000-000000000003,c0000000-0000-4000-8000-000000000004,c0000000-0000-4000-8000-000000000005,c0000000-0000-4000-8000-000000000006,c0000000-0000-4000-8000-000000000007,c0000000-0000-4000-8000-000000000008,c0000000-0000-4000-8000-000000000009,c0000000-0000-4000-8000-000000000010,c0000000-0000-4000-8000-000000000011,c0000000-0000-4000-8000-000000000012,c0000000-0000-4000-8000-000000000013,c0000000-0000-4000-8000-000000000014,c0000000-0000-4000-8000-000000000015,c0000000-0000-4000-8000-000000000016,c0000000-0000-4000-8000-000000000017,c0000000-0000-4000-8000-000000000018,c0000000-0000-4000-8000-000000000019,c0000000-0000-4000-8000-000000000020,c0000000-0000-4000-8000-000000000021,c0000000-0000-4000-8000-000000000022,c0000000-0000-4000-8000-000000000023,c0000000-0000-4000-8000-000000000024,c0000000-0000-4000-8000-000000000025,c0000000-0000-4000-8000-000000000026,c0000000-0000-4000-8000-000000000027,c0000000-0000-4000-8000-000000000028,c0000000-0000-4000-8000-000000000029,c0000000-0000-4000-8000-000000000030,c0000000-0000-4000-8000-000000000031,c0000000-0000-4000-8000-000000000032,c0000000-0000-4000-8000-000000000033,c0000000-0000-4000-8000-000000000034,c0000000-0000-4000-8000-000000000035,c0000000-0000-4000-8000-000000000036,c0000000-0000-4000-8000-000000000037,c0000000-0000-4000-8000-000000000038,c0000000-0000-4000-8000-000000000039,c0000000-0000-4000-8000-000000000040,c0000000-0000-4000-8000-000000000041,c0000000-0000-4000-8000-000000000042,c0000000-0000-4000-8000-000000000043,c0000000-0000-4000-8000-000000000044,c0000000-0000-4000-8000-000000000045,c0000000-0000-4000-8000-000000000046,c0000000-0000-4000-8000-000000000047,c0000000-0000-4000-8000-000000000048,c0000000-0000-4000-8000-000000000049,c0000000-0000-4000-8000-000000000050,c0000000-0000-4000-8000-000000000051,c0000000-0000-4000-8000-000000000052,c0000000-0000-4000-8000-000000000053,c0000000-0000-4000-8000-000000000054,c0000000-0000-4000-8000-000000000055,c0000000-0000-4000-8000-000000000056,c0000000-0000-4000-8000-000000000057,c0000000-0000-4000-8000-000000000058,c0000000-0000-4000-8000-000000000059,c0000000-0000-4000-8000-000000000060 [400 Bad Request, 296 B, 31 ms]
+  8. 60 unique tour IDs must be accepted (HTTP 200)
+  9. JSON success=true
+
+Root API-13 [NFR-04/TC-43] POST /api/tours/{{tour_1}}/like without auth -> 401/403
+
+  POST http://127.0.0.1:8091/api/tours/c0000000-0000-4000-8000-000000000001/like [401 Unauthorized, 378 B, 4 ms]
+  Pass  Unauthenticated like rejected (401/403)
+
+Root API-14 [FR-01/NFR-03] GET /api/destinations
+
+  GET http://127.0.0.1:8091/api/destinations [200 OK, 1.32 KB, 33 ms]
+  Pass  HTTP 200 OK
+  Pass  destinations array present
+
+Root API-15 [FR-01/NFR-03] GET /api/categories
+
+  GET http://127.0.0.1:8091/api/categories [200 OK, 848 B, 8 ms]
+  Pass  HTTP 200 OK
+  Pass  categories array present
+Generating run report [junit]...
+Saving run report [junit]...
+Report created successfully! Saved to: D:\dan\qaqc\rp\LocalTour_SQA_QC_Working\05_Evidence\training\round_01\dev_run_01\postman\before_round1_postman_junit.xml
+
+----------------------------------------------------------------------
+|                         |            executed |             failed |
+--------------------------+---------------------+---------------------
+|              iterations |                   1 |                  0 |
+--------------------------+---------------------+---------------------
+|                requests |                  15 |                  0 |
+--------------------------+---------------------+---------------------
+|            test-scripts |                  15 |                  0 |
+--------------------------+---------------------+---------------------
+|      prerequest-scripts |                   0 |                  0 |
+--------------------------+---------------------+---------------------
+|              assertions |                  29 |                  9 |
+----------------------------------------------------------------------
+| total run duration: 1774 ms                                        |
+----------------------------------------------------------------------
+| total data received: 44.02 KB (approx)                             |
+----------------------------------------------------------------------
+| average response time: 34 ms [min: 3 ms, max: 136 ms, s.d.: 43 ms] |
+----------------------------------------------------------------------
+
+  #  failure         detail                                                                                                                                
+                                                                                                                                                           
+ 1.  AssertionError  Exact 100-char keyword must be accepted (HTTP 200)                                                                                    
+                     expected response to have status code 200 but got 400                                                                                 
+                     at assertion:0 in test-script                                                                                                         
+                     inside "API-02 [FR-06/TC-03] GET /api/tours?q=<100 chars> (exact max keyword boundary)"                                               
+                                                                                                                                                           
+ 2.  AssertionError  JSON success=true                                                                                                                     
+                     expected false to deeply equal true                                                                                                   
+                     at assertion:1 in test-script                                                                                                         
+                     inside "API-02 [FR-06/TC-03] GET /api/tours?q=<100 chars> (exact max keyword boundary)"                                               
+                                                                                                                                                           
+ 3.  AssertionError  price_min == price_max must be accepted (HTTP 200)                                                                                    
+                     expected response to have status code 200 but got 422                                                                                 
+                     at assertion:0 in test-script                                                                                                         
+                     inside "API-04 [FR-06/TC-30] GET /api/tours?price_min=650000&price_max=650000 (equal price boundary)"                                 
+                                                                                                                                                           
+ 4.  AssertionError  JSON success=true                                                                                                                     
+                     expected false to deeply equal true                                                                                                   
+                     at assertion:1 in test-script                                                                                                         
+                     inside "API-04 [FR-06/TC-30] GET /api/tours?price_min=650000&price_max=650000 (equal price boundary)"                                 
+                                                                                                                                                           
+ 5.  AssertionError  Comparing 3 tours must succeed (HTTP 200)                                                                                             
+                     expected response to have status code 200 but got 422                                                                                 
+                     at assertion:0 in test-script                                                                                                         
+                     inside "API-06 [FR-15/TC-04] GET /api/compare with 3 valid tours (max boundary = 3)"                                                  
+                                                                                                                                                           
+ 6.  AssertionError  Returns 3 tour headers                                                                                                                
+                     expected false to deeply equal true                                                                                                   
+                     at assertion:1 in test-script                                                                                                         
+                     inside "API-06 [FR-15/TC-04] GET /api/compare with 3 valid tours (max boundary = 3)"                                                  
+                                                                                                                                                           
+ 7.  AssertionError  Booking exact remaining seats must have enough=true                                                                                   
+                     expected false to deeply equal true                                                                                                   
+                     at assertion:1 in test-script                                                                                                         
+                     inside "API-10 [FR-05/TC-08] GET /api/schedules/{{schedule_id}}/availability?people={{schedule_remaining}} (exact capacity boundary)" 
+                                                                                                                                                           
+ 8.  AssertionError  60 unique tour IDs must be accepted (HTTP 200)                                                                                        
+                     expected response to have status code 200 but got 400                                                                                 
+                     at assertion:0 in test-script                                                                                                         
+                     inside "API-12 [FR-31/TC-31] GET /api/social/tours with 60 IDs (exact MAX_IDS=60 boundary)"                                           
+                                                                                                                                                           
+ 9.  AssertionError  JSON success=true                                                                                                                     
+                     expected false to deeply equal true                                                                                                   
+                     at assertion:1 in test-script                                                                                                         
+                     inside "API-12 [FR-31/TC-31] GET /api/social/tours with 60 IDs (exact MAX_IDS=60 boundary)"                                           

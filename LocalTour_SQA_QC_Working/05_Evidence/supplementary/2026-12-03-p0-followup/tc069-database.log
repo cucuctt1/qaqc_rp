@@ -1,0 +1,30 @@
+MariaDB: 10.4.32-MariaDB loopback port 3309
+Schema input SHA-256: 25ba20c84caabb0002386b4a125fd7e5a53c2b0aec7ce09dcae4877059858e18
+TC069 catalog: 29 rows, 29 unique IDs, 29 expected public tours
+PHP 8.2.12 | 2026-12-03T12:03:17+07:00
+PASS VNPay enables complete configuration
+PASS VNPay disables missing configuration
+PASS VNPay produces a verifiable payment URL
+PASS VNPay uses minor units and respects the hold deadline
+PASS VietQR enables a valid account
+PASS VietQR disables an empty account
+PASS VietQR encodes amount and reference
+PASS Formatting preserves the configured amount
+PASS QA database connection and schema
+PASS QA catalog stored procedures return seeded rows
+10 pass, 0 fail
+TC069_PHP_EXIT=0
+PASS TC069_DISPOSABLE_CONNECTION_SCHEMA_AND_SEEDED_CATALOG
+PASS TC28_PENDING_REFUND: 0
+PASS TC28_ONE_PAYOUT: 1
+PASS TC28_AMOUNTS: 800000	80000	720000
+PASS TC28_BLANK_REFERENCE: reference_required
+PASS TC28_UNVERIFIED_BANK: bank_unverified
+PASS TC28_VERIFY: ok
+PASS TC28_RECORD: ok
+PASS TC28_RECORD_AUDIT: paid	QA-TRANSFER	1
+PASS TC11_EXACT: ok
+PASS TC11_SUBMIT: ok
+PASS TC11_RECONCILIATION: awaiting_reconciliation	awaiting_payment
+PASS TC11_LATE: vietqr_closed
+Disposable MariaDB stopped and temporary data removed.

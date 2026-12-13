@@ -9,6 +9,17 @@
 | Demo `/tours` | 24/11/2026 | `https://localtour.alwaysdata.net`, Chrome 157 headless | 31 tour công khai | 2.507, 1.110, 1.409, 1.353, 1.374 ms (`/api/tours` 428–497 ms) | **1.374 ms** | Đạt (≤ 3.000 ms) |
 | Demo chi tiết tour | 24/11/2026 | `https://localtour.alwaysdata.net`, Chrome 157 headless | Tour 3 (có gói) | 801, 316, 238, 239, 242 ms (tải xong 0,87–1,67 s) | **242 ms** | Đạt (≤ 3.000 ms) |
 
-## Giới hạn bắt buộc phải nêu trong báo cáo
-1. Toàn bộ số đo trên chỉ phản ánh **1 người dùng tại 1 thời điểm** (single-user latency).
-2. **Chưa thực hiện kiểm thử tải / nhiều người dùng đồng thời (JMeter load/stress test)**; không có căn cứ kết luận khả năng chịu tải đồng thời. Đặc tả kịch bản JMeter đã được chuẩn bị sẵn tại `03_QC_Test_Management/Tools/LocalTour_JMeter_Plan_Spec.md`.
+## Kiểm thử tải bổ sung trên máy QA, 02/12/2026
+
+JMeter 5.6.3 chạy `LocalTour_LoadTest.jmx` trên `test_1` (`f323b62`), localhost PHP built-in server và MariaDB dùng riêng. Cấu hình 10 luồng, ramp-up 10 giây, 5 vòng mỗi luồng, ba GET API mỗi vòng.
+
+| API | Số mẫu | p95 theo nearest-rank | Lỗi |
+| --- | ---: | ---: | ---: |
+| `/api/tours` | 50 | 51 ms | 0 |
+| `/api/destinations` | 50 | 34 ms | 0 |
+| `/api/categories` | 50 | 32 ms | 0 |
+| Tổng | 150 | 45 ms | 0 |
+
+JMeter báo trung bình 18 ms, tối đa 68 ms và 16,1 mẫu/giây. Xem [JTL gốc](../05_Evidence/supplementary/2026-12-02-test_1/qa-results.jtl) và [báo cáo HTML nén](../05_Evidence/supplementary/2026-12-02-test_1/jmeter-html-report.zip).
+
+Kết quả chỉ áp dụng cho GET API trên máy QA. Chỉ số tải này chưa đo thời gian hiển thị nội dung chính của trình duyệt theo `NFR-03`, các tuyến ngoài kịch bản hoặc năng lực của môi trường demo. Các số đo lịch sử ở trên dùng một người dùng.

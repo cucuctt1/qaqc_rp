@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/tour-list.js
++++ b/src/public/assets/js/tour-list.js
+@@ -161,7 +161,7 @@
+ 
+         function formatDay(value) {
+             var match = DATE_PATTERN.exec(value);
+-            return match ? match[2] + '/' + match[3] + '/' + match[1] : value;
++            return match ? match[3] + '/' + match[2] + '/' + match[1] : value;
+         }
+ 
+         function priceText(min, max) {

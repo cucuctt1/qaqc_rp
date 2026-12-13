@@ -1,0 +1,20 @@
+evidence_id,category,relative_path,size_bytes,sha256,description
+R2-EV-001,Lint,05_Evidence/training/round_02/logs/php_lint_recovery.log,118,72e7a361ed85d3409eb602d993ac40a9ff6402c7aeeee48e2b421fb0aef28139,PHP 8.4 syntax lint 182/182 files (0 errors)
+R2-EV-002,Unit,05_Evidence/training/round_02/logs/php_automated_recovery.log,484,98a624249c949530f52c1e0c3bce5f7f49c3b8f1ea1014416120895f84f6426e,"PHP automated suite (8 pass, 0 fail)"
+R2-EV-003,API_Postman,05_Evidence/training/round_02/postman/regression_recovery.log,8076,7f3c04e7652846dfc94ece2de3bcd7d1bab47f457171ec30c8d5d8e516153911,Postman CLI Round 1 regression on Recovery (29/29 PASS)
+R2-EV-004,API_Postman,05_Evidence/training/round_02/postman/regression_recovery.junit.xml,7597,3af66f2926a2fa12244d3d692cf29a6033611ac880ac899ffa476f3f151a5b78,Postman CLI JUnit XML on Recovery (29/29 PASS)
+R2-EV-005,API_Postman,05_Evidence/training/round_02/postman/regression_reference.log,8075,96dceff665e930b29285cb8795fbedb13d5ad19d6f90be44b23e662af48705de,Postman CLI Round 1 regression on Reference (29/29 PASS)
+R2-EV-006,API_Postman,05_Evidence/training/round_02/postman/regression_reference.junit.xml,7597,e355102edac6929d359059f5e78965d9f096cf06ce64e5070c086c3b81ac00d1,Postman CLI JUnit XML on Reference (29/29 PASS)
+R2-EV-007,E2E_HTTP_DB,05_Evidence/training/round_02/logs/round2_http_db_qa.log,26490,3eb0f02d9b29e2c760f180578612bb3e3391f2a9ceba023dce7731723d2b6d81,Full HTTP/DB E2E suite on Recovery (50/51 PASS)
+R2-EV-008,Boundary_HTTP_DB,05_Evidence/training/round_02/logs/round2_boundary_retests.log,4048,02f1ce51e0961b0d29b25e65b98ebaf4a9ec8520962745ff5dab714c37884d80,"Targeted boundary retests TRN-DEF-004, 006, 009, 010 PASS"
+R2-EV-009,UI_Selenium,05_Evidence/training/round_02/selenium/round2_selenium_retests.log,1290,38583ca64c33cb98327767716fb1e6f2fffa1da64582710fdbf18fb9aef1edee,Selenium Chrome Headless 5/5 PASS summary log
+R2-EV-010,UI_Selenium,05_Evidence/training/round_02/selenium/round2_selenium_retests.json,2101,9342410d8aecdc0bb1d133892997cbaabe4ffe58b2bb42ca09a367e630e40360,Selenium Chrome Headless 5/5 PASS structured JSON
+R2-EV-011,Screenshot,05_Evidence/training/round_02/screenshots/R2_TRN-DEF-001_booking_per_person_addon.png,144263,4df9e8838f779a493ae4f230514c85ecb276c7365e2115d77d673de78f16606c,TRN-DEF-001 Verified: 2x per-person add-on total 1.370.000đ
+R2-EV-012,Screenshot,05_Evidence/training/round_02/screenshots/R2_TRN-DEF-003_compare_3_of_3.png,307070,0821a4ec297006a8ce8493a5331a834a321cfe512b1ff68b61a2faa7bc020d9c,TRN-DEF-003 Verified: 3/3 tours in compare bar
+R2-EV-013,Screenshot,05_Evidence/training/round_02/screenshots/R2_TRN-DEF-005_admin_stats_month_label.png,94653,1c64bce9f50df43de9a16bafd5b640c218eaad02133712b93dc0a2bac4718f2e,TRN-DEF-005 Verified: Admin monthly stats labels clean
+R2-EV-014,Screenshot,05_Evidence/training/round_02/screenshots/R2_TRN-DEF-007_tour_list_date_and_badge.png,350744,3769ffd10087667dfb5c335cf64bef179f1b2efe81b9082eb1ac27d20c17fb07,TRN-DEF-007 Verified: 25/12/2026 date & filter badge = 1
+R2-EV-015,Screenshot,05_Evidence/training/round_02/screenshots/R2_TRN-DEF-010_social_zero_like_hidden.png,430812,20176d3009aaf7a2d8306121bef79a72c5d10fb5300ef5e638006bf6720d782d,TRN-DEF-010 Verified: zero like count hidden
+R2-EV-016,Performance_JMeter,05_Evidence/training/round_02/jmeter/recovery_10vu.jtl,20908,206774e774c6cd2db8f201111879c13199a72c9d0a4aa6daa20ee82af7378471,JMeter 10 VU x 5 loops raw JTL on Recovery (Avg 20.0 ms)
+R2-EV-017,Performance_JMeter,05_Evidence/training/round_02/jmeter/reference_10vu.jtl,20930,8114f648ab850f7c983a94d87ab7d86c07eec6aff46ffd450d156de900bf735a,JMeter 10 VU x 5 loops raw JTL on Reference (Avg 17.5 ms)
+R2-EV-018,Performance_JMeter,05_Evidence/training/round_02/jmeter/jmeter_r2_summary.json,485,cb50854b4d690298a7ba62ad9ad14130619eafa6ab3caae7ea25267883bc5ec2,JMeter Recovery vs Reference structured comparison JSON
+R2-EV-019,Static_Analysis,05_Evidence/training/round_02/logs/static_check_trn_def_012.log,1187,b3f8c34ebb88c524b73295e2c42f576d91ace290e96d0a554a8106e22425474a,Static parity verification for TRN-DEF-012 (10/10 files match Reference) & SonarQube port 9000 status

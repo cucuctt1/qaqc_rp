@@ -1,0 +1,5 @@
+> netstat -ano | findstr :3306  (19:51:40)
+  TCP    0.0.0.0:3306           0.0.0.0:0              LISTENING       4364
+  TCP    [::]:3306              [::]:0                 LISTENING       4364
+  TCP    [::1]:3306             [::1]:53694            TIME_WAIT       0
+  TCP    [::1]:53694            [::1]:3306             TIME_WAIT       0

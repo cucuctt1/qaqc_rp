@@ -1,0 +1,11 @@
+--- a/src/app/controllers/TourCommentController.php
++++ b/src/app/controllers/TourCommentController.php
+@@ -72,7 +72,7 @@
+         if ($length === 0) {
+             $this->json(false, 'Vui lòng nhập nội dung bình luận.', ['field' => 'content'], 422);
+         }
+-        if ($length >= TourCommentModel::CONTENT_MAX_LENGTH) {
++        if ($length > TourCommentModel::CONTENT_MAX_LENGTH) {
+             $this->json(false, 'Bình luận tối đa ' . TourCommentModel::CONTENT_MAX_LENGTH . ' ký tự.', ['field' => 'content'], 422);
+         }
+ 

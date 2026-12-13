@@ -1,0 +1,10 @@
+--- a/src/app/controllers/TourListController.php
++++ b/src/app/controllers/TourListController.php
+@@ -158,7 +158,6 @@
+     /** GET /api/destinations */
+     public function apiDestinations(): void
+     {
+-        $catalogSnapshot = json_decode((string) json_encode($this->tours->search('', null, null, TourListModel::DEFAULT_SORT)), true);
+         $destinations = array_map([$this, 'presentDestination'], $this->tours->destinations());
+ 
+         $this->json(true, '', ['destinations' => $destinations]);

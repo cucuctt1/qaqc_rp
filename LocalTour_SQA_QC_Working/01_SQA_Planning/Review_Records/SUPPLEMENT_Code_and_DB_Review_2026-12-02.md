@@ -1,7 +1,8 @@
 # BIÊN BẢN RÀ SOÁT MÃ NGUỒN & CƠ SỞ DỮ LIỆU BỔ SUNG (2026-12-02)
 
 - **Phạm vi kiểm tra:** `d:\dan\qaqc\rp\LocalTour_Project\src` (baseline `c3859d5`, nhánh QA `cd46c1f`)
-- **Người thực hiện:** QA/QC Agent (Supplementary verification — không phải biên bản lịch sử Sprint 6)
+- **Đợt kiểm chứng:** Rà soát kỹ thuật bổ sung ngày 02/12/2026. Hồ sơ lượt chạy chưa có xác nhận của người trực tiếp thực hiện.
+- **Phụ trách xác nhận:** Nguyễn Tuấn Khôi rà kết quả kiểm tra mã nguồn. Nguyễn Minh Thức đối chiếu phần lược đồ và ràng buộc cơ sở dữ liệu.
 - **Công cụ:** PHP 8.4.0 CLI (`php -l`), `tests/automated/run.php`
 
 ## Kết quả xác minh trực tiếp

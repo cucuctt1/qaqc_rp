@@ -1,0 +1,11 @@
+--- a/src/app/controllers/ScheduleController.php
++++ b/src/app/controllers/ScheduleController.php
+@@ -66,7 +66,7 @@
+             'max_group_size' => $maxGroup,
+             'bookable' => $bookable,
+             'people' => $people,
+-            'enough' => $bookable && $people <= $maxGroup && $people < $remaining,
++            'enough' => $bookable && $people <= $maxGroup && $people <= $remaining,
+             'tickets' => array_map('ticket_option', $this->availability->tickets($scheduleId)),
+         ]);
+     }

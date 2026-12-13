@@ -1,0 +1,7 @@
+evidence_id,category,relative_path,size_bytes,sha256,description
+FV-EV-001,Lint,05_Evidence/training/final_verification/logs/php_lint_final.log,86,2cfc36647c1f1eb39a25a3faee21e7736c61d1fa20a6ec9a8f75cad92686ad09,Final Verification PHP 8.4 syntax lint 182/182 (0 errors)
+FV-EV-002,Unit,05_Evidence/training/final_verification/logs/php_automated_final.log,484,6d72c49fe599f99e012bef8122d7764a7c2690a0f915116c842df88bc0b4272e,"Final Verification PHP automated suite (8 pass, 0 fail)"
+FV-EV-003,API_Postman,05_Evidence/training/final_verification/postman/final_regression_recovery.log,8091,865c010469a8573403aca3389bf3d2c0f8978af643ac7c09983001c617e08d53,Final Verification Postman CLI regression on Recovery (29/29 PASS)
+FV-EV-004,API_Postman,05_Evidence/training/final_verification/postman/final_regression_recovery.junit.xml,7597,17a7a682c490d32b7ec790916164f3238a096da2d461cdf8d169030e10fa2e1a,Final Verification Postman CLI JUnit XML (29/29 PASS)
+FV-EV-005,Audit_Parity,05_Evidence/training/final_verification/logs/final_parity_and_audit.log,242,acebb75f171ba52cec5b96c319c8dd1be7e49b9367a8fbf5e770efd37e753ab4,"Final Verification source parity (0 diffs vs Reference), SonarQube status, and R1+R2 SHA-256 audit (40/40 OK)"
+FV-EV-006,Dev_Acknowledgement,07_Training_Repair_Cycle/ROUND_02/DEV_Fix_Notes/DEV_FIX_SUMMARY.json,1561,5fcf11882f22c88fe3f5962e28c765c773c43678c4181bb0cb4b63ea3a6a5cd1,"Developer early-stop acknowledgement (code_changes_made=false, commit 5fb5ba6)"

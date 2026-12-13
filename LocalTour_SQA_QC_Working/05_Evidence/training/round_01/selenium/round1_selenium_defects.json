@@ -1,0 +1,46 @@
+{
+  "base_url": "http://127.0.0.1:8088",
+  "captured_at": "2026-12-02T16:02:49.073Z",
+  "results": [
+    {
+      "id": "SEL-DEF-003",
+      "defect": "TRN-DEF-003",
+      "expected": "3 tours in compare list",
+      "actual": "2 tours in compare list after clicking 3 compare buttons",
+      "status": "FAIL",
+      "screenshot": "d:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\screenshots\\TRN-DEF-003_compare_limit_2_of_3.png"
+    },
+    {
+      "id": "SEL-DEF-007",
+      "defect": "TRN-DEF-007",
+      "expected": "Date formatted 25/12/2026 and filter badge count = 1 for hotel_pickup=1",
+      "actual": "has 12/25/2026=true, has 25/12/2026=true, badgeText=''",
+      "status": "FAIL",
+      "screenshot": "d:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\screenshots\\TRN-DEF-007_tour_list_date_and_badge.png"
+    },
+    {
+      "id": "SEL-DEF-010",
+      "defect": "TRN-DEF-010",
+      "expected": "Zero-like tours hide numeric 0 count",
+      "actual": "0 like buttons display trailing 0 (sample: )",
+      "status": "PASS",
+      "screenshot": "d:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\screenshots\\TRN-DEF-010_social_zero_like_display.png"
+    },
+    {
+      "id": "SEL-DEF-001",
+      "defect": "TRN-DEF-001",
+      "expected": "Per-person extra 'Thêm phần chè cuối tour' (data-per-person=1) x 2 guests -> total 1.370.000đ",
+      "actual": "Summary shows TourHà Nội qua những món ăn phố cổ Ngày tham gia Giờ Số khách Người liên hệ Danh sách khách Yêu cầu đặc biệt Phụ thu / tùy chọn Tổng tiền",
+      "status": "FAIL",
+      "screenshot": "d:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\screenshots\\TRN-DEF-001_booking_per_person_addon.png"
+    },
+    {
+      "id": "SEL-DEF-005",
+      "defect": "TRN-DEF-005",
+      "expected": "Valid monthly labels like \"Tháng 11/2026\" or \"Tháng 12/2026\"",
+      "actual": "Malformed month labels found: Tháng -0/2026, Tháng -0/2026, Tháng -0/2026, Tháng -0/2026, Tháng -1/2026, Tháng -1/2026, Tháng -1/2026, Tháng -0/2026, Tháng -0/2026, Tháng -0/2026, Tháng -0/2026, Tháng -1/2026, Tháng -1/2026, Tháng -1/2026",
+      "status": "FAIL",
+      "screenshot": "d:\\dan\\qaqc\\rp\\LocalTour_SQA_QC_Working\\05_Evidence\\training\\round_01\\screenshots\\TRN-DEF-005_admin_stats_month_label.png"
+    }
+  ]
+}

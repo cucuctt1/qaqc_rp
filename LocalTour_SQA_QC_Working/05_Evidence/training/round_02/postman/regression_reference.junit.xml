@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="LocalTour Round 1 QA API Regression &amp; Boundary Suite" tests="15" time="0.304">
+  <testsuite name="API-01 [FR-01/TC-01] GET /api/tours catalog list" id="a7c4a544-d9ff-41fb-8610-7a029b85a383" timestamp="2026-12-02T16:51:44.631Z" tests="3" failures="0" errors="0" time="0.058">
+    <testcase name="HTTP 200 OK" time="0.058" classname="Api01Fr01Tc01GetApiToursCatalogList"/>
+    <testcase name="Returns 29 approved tours" time="0.058" classname="Api01Fr01Tc01GetApiToursCatalogList"/>
+    <testcase name="NFR-03 response time &lt; 3000ms" time="0.058" classname="Api01Fr01Tc01GetApiToursCatalogList"/>
+  </testsuite>
+  <testsuite name="API-02 [FR-06/TC-03] GET /api/tours?q=&lt;100 chars> (exact max keyword boundary)" id="8399593d-81bd-49ad-b147-a5513430b7aa" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.024">
+    <testcase name="Exact 100-char keyword must be accepted (HTTP 200)" time="0.024" classname="Api02Fr06Tc03GetApiToursQLt100CharsExactMaxKeywordBoundary"/>
+    <testcase name="JSON success=true" time="0.024" classname="Api02Fr06Tc03GetApiToursQLt100CharsExactMaxKeywordBoundary"/>
+  </testsuite>
+  <testsuite name="API-03 [FR-06/TC-03] GET /api/tours?q=&lt;101 chars> (over max keyword boundary -> 400)" id="a750ecc1-bc58-4d9d-bb8a-4cb51fc618fe" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="101-char keyword rejected with HTTP 400" time="0.005" classname="Api03Fr06Tc03GetApiToursQLt101CharsOverMaxKeywordBoundary400"/>
+    <testcase name="JSON success=false" time="0.005" classname="Api03Fr06Tc03GetApiToursQLt101CharsOverMaxKeywordBoundary400"/>
+  </testsuite>
+  <testsuite name="API-04 [FR-06/TC-30] GET /api/tours?price_min=650000&amp;price_max=650000 (equal price boundary)" id="f3f21a39-becf-452b-a4f2-b7e26c756bb3" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.026">
+    <testcase name="price_min == price_max must be accepted (HTTP 200)" time="0.026" classname="Api04Fr06Tc30GetApiToursPriceMin650000AmpPriceMax650000EqualPriceBoundary"/>
+    <testcase name="JSON success=true" time="0.026" classname="Api04Fr06Tc30GetApiToursPriceMin650000AmpPriceMax650000EqualPriceBoundary"/>
+  </testsuite>
+  <testsuite name="API-05 [FR-06/TC-30] GET /api/tours?price_min=900000&amp;price_max=500000 (inverted range -> 422)" id="db8a24e4-f28c-4360-a7d2-455f95f46930" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="Inverted price range rejected with 422" time="0.007" classname="Api05Fr06Tc30GetApiToursPriceMin900000AmpPriceMax500000InvertedRange422"/>
+    <testcase name="JSON success=false" time="0.007" classname="Api05Fr06Tc30GetApiToursPriceMin900000AmpPriceMax500000InvertedRange422"/>
+  </testsuite>
+  <testsuite name="API-06 [FR-15/TC-04] GET /api/compare with 3 valid tours (max boundary = 3)" id="11496457-faff-4a0c-872b-ba108ffe5aa3" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.055">
+    <testcase name="Comparing 3 tours must succeed (HTTP 200)" time="0.055" classname="Api06Fr15Tc04GetApiCompareWith3ValidToursMaxBoundary3"/>
+    <testcase name="Returns 3 tour headers" time="0.055" classname="Api06Fr15Tc04GetApiCompareWith3ValidToursMaxBoundary3"/>
+  </testsuite>
+  <testsuite name="API-07 [FR-15/TC-04] GET /api/compare with 4 tours (over max -> 422)" id="fb6fb803-0a53-4b14-bed8-51646ea453a5" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Comparing 4 tours rejected with 422" time="0.005" classname="Api07Fr15Tc04GetApiCompareWith4ToursOverMax422"/>
+    <testcase name="JSON success=false" time="0.005" classname="Api07Fr15Tc04GetApiCompareWith4ToursOverMax422"/>
+  </testsuite>
+  <testsuite name="API-08 [FR-15/TC-04] GET /api/compare with 1 tour (under min -> 422)" id="ca5e62d2-ffeb-4f9f-8b86-49f685dc9b96" timestamp="2026-12-02T16:51:44.631Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="Comparing 1 tour rejected with 422" time="0.005" classname="Api08Fr15Tc04GetApiCompareWith1TourUnderMin422"/>
+  </testsuite>
+  <testsuite name="API-09 [FR-02/TC-02] GET /api/tours/{{tour_1}} detail &amp; capture schedule_id" id="16d81d33-b499-45e5-ae2f-e5da7689fd91" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.042">
+    <testcase name="HTTP 200 OK" time="0.042" classname="Api09Fr02Tc02GetApiToursTour1DetailAmpCaptureScheduleId"/>
+    <testcase name="Tour detail has schedules" time="0.042" classname="Api09Fr02Tc02GetApiToursTour1DetailAmpCaptureScheduleId"/>
+  </testsuite>
+  <testsuite name="API-10 [FR-05/TC-08] GET /api/schedules/{{schedule_id}}/availability?people={{schedule_remaining}} (exact capacity boundary)" id="1a4cb24a-32e4-43db-9d33-a259c146242a" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.008">
+    <testcase name="HTTP 200 OK" time="0.008" classname="Api10Fr05Tc08GetApiSchedulesScheduleIdAvailabilityPeopleScheduleRemainingExactCapacityBoundary"/>
+    <testcase name="Booking exact remaining seats must have enough=true" time="0.008" classname="Api10Fr05Tc08GetApiSchedulesScheduleIdAvailabilityPeopleScheduleRemainingExactCapacityBoundary"/>
+  </testsuite>
+  <testsuite name="API-11 [FR-34/TC-34] GET /api/tours/{{tour_1}}/comments?page=1 (pagination has_more check)" id="44265231-e115-44ed-bb2d-926b5de83930" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.019">
+    <testcase name="HTTP 200 OK" time="0.019" classname="Api11Fr34Tc34GetApiToursTour1CommentsPage1PaginationHasMoreCheck"/>
+    <testcase name="has_more is strictly (page * page_size &lt; total)" time="0.019" classname="Api11Fr34Tc34GetApiToursTour1CommentsPage1PaginationHasMoreCheck"/>
+  </testsuite>
+  <testsuite name="API-12 [FR-31/TC-31] GET /api/social/tours with 60 IDs (exact MAX_IDS=60 boundary)" id="b99037cb-24b4-4180-aa31-438428d15027" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.019">
+    <testcase name="60 unique tour IDs must be accepted (HTTP 200)" time="0.019" classname="Api12Fr31Tc31GetApiSocialToursWith60IDsExactMaxIds60Boundary"/>
+    <testcase name="JSON success=true" time="0.019" classname="Api12Fr31Tc31GetApiSocialToursWith60IDsExactMaxIds60Boundary"/>
+  </testsuite>
+  <testsuite name="API-13 [NFR-04/TC-43] POST /api/tours/{{tour_1}}/like without auth -> 401/403" id="71fc20c2-9c79-4a48-aecf-47fb9642506c" timestamp="2026-12-02T16:51:44.631Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="Unauthenticated like rejected (401/403)" time="0.005" classname="Api13Nfr04Tc43PostApiToursTour1LikeWithoutAuth401403"/>
+  </testsuite>
+  <testsuite name="API-14 [FR-01/NFR-03] GET /api/destinations" id="8636db94-7ec7-4cf9-8e1d-28a998a29161" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.019">
+    <testcase name="HTTP 200 OK" time="0.019" classname="Api14Fr01Nfr03GetApiDestinations"/>
+    <testcase name="destinations array present" time="0.019" classname="Api14Fr01Nfr03GetApiDestinations"/>
+  </testsuite>
+  <testsuite name="API-15 [FR-01/NFR-03] GET /api/categories" id="083b53d8-8912-4499-aa1b-be61496682cc" timestamp="2026-12-02T16:51:44.631Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="HTTP 200 OK" time="0.007" classname="Api15Fr01Nfr03GetApiCategories"/>
+    <testcase name="categories array present" time="0.007" classname="Api15Fr01Nfr03GetApiCategories"/>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,14 @@
+--- a/src/app/controllers/AdminCommentController.php
++++ b/src/app/controllers/AdminCommentController.php
+@@ -134,11 +134,6 @@
+         return '/admin/comments' . ($kept !== [] ? '?' . http_build_query($kept) : '');
+     }
+ 
+-    private static function formatAdminCommentSummary(string $status, int $count): string
+-    {
+-        return $status . ':' . $count;
+-    }
+-
+     private static function withQuery(string $path, string $key, string $value): string
+     {
+         return $path . (str_contains($path, '?') ? '&' : '?') . $key . '=' . rawurlencode($value);

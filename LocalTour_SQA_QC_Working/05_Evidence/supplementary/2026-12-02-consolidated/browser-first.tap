@@ -1,0 +1,126 @@
+TAP version 13
+# Subtest: Chrome desktop: filter reset, comparison, sharing and menu persistence
+    # Subtest: TC-03: sorting and no-match reset update URL and restore the catalog
+    ok 1 - TC-03: sorting and no-match reset update URL and restore the catalog
+      ---
+      duration_ms: 1760.5646
+      type: 'test'
+      ...
+    # Subtest: TC-04: choose three cards, prevent a fourth and show one price unit
+    not ok 2 - TC-04: choose three cards, prevent a fourth and show one price unit
+      ---
+      duration_ms: 439.1609
+      type: 'test'
+      location: 'C:\\Users\\phong\\OneDrive\\lập trình\\Project\\qaqc_rp\\LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\consolidated_browser_qa.mjs:39:21'
+      failureType: 'testCodeFailure'
+      error: |-
+        no such element: Unable to locate element: {"method":"css selector","selector":"#compare-bar .js-compare-link"}
+          (Session info: chrome=158.0.8127.37)
+      code: 'ERR_TEST_FAILURE'
+      name: 'NoSuchElementError'
+      stack: |-
+        Object.throwDecodedError (C:\Users\phong\AppData\Local\Temp\localtour-qa-a154ef42014f4dc79f9d8661265dcf4b\selenium\node_modules\selenium-webdriver\lib\error.js:523:15)
+        parseHttpResponse (C:\Users\phong\AppData\Local\Temp\localtour-qa-a154ef42014f4dc79f9d8661265dcf4b\selenium\node_modules\selenium-webdriver\lib\http.js:527:13)
+        Executor.execute (C:\Users\phong\AppData\Local\Temp\localtour-qa-a154ef42014f4dc79f9d8661265dcf4b\selenium\node_modules\selenium-webdriver\lib\http.js:459:28)
+        process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        async Driver.execute (C:\Users\phong\AppData\Local\Temp\localtour-qa-a154ef42014f4dc79f9d8661265dcf4b\selenium\node_modules\selenium-webdriver\lib\webdriver.js:756:17)
+        async TestContext.<anonymous> (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/consolidated_browser_qa.mjs:49:26)
+        async Test.run (node:internal/test_runner/test:1409:7)
+        async TestContext.<anonymous> (file:///C:/Users/phong/OneDrive/l%E1%BA%ADp%20tr%C3%ACnh/Project/qaqc_rp/LocalTour_SQA_QC_Working/03_QC_Test_Management/Tools/consolidated_browser_qa.mjs:39:9)
+        async Test.run (node:internal/test_runner/test:1409:7)
+        async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+      ...
+    # Subtest: TC-33: Web Share and clipboard branches send the correct URL for a guest
+    ok 3 - TC-33: Web Share and clipboard branches send the correct URL for a guest
+      ---
+      duration_ms: 407.8248
+      type: 'test'
+      ...
+    # Subtest: TC-39: desktop sidebar choice persists after page reload
+    ok 4 - TC-39: desktop sidebar choice persists after page reload
+      ---
+      duration_ms: 4763.1485
+      type: 'test'
+      ...
+    1..4
+not ok 1 - Chrome desktop: filter reset, comparison, sharing and menu persistence
+  ---
+  duration_ms: 7702.8662
+  type: 'test'
+  location: 'C:\\Users\\phong\\OneDrive\\lập trình\\Project\\qaqc_rp\\LocalTour_SQA_QC_Working\\03_QC_Test_Management\\Tools\\consolidated_browser_qa.mjs:25:1'
+  failureType: 'subtestsFailed'
+  error: '1 subtest failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: TC-41/49: chrome 360px guest smoke
+    # Subtest: /tours
+    ok 1 - /tours
+      ---
+      duration_ms: 887.624
+      type: 'test'
+      ...
+    # Subtest: /tours/c0000000-0000-4000-8000-000000000001
+    ok 2 - /tours/c0000000-0000-4000-8000-000000000001
+      ---
+      duration_ms: 195.9592
+      type: 'test'
+      ...
+    # Subtest: /login
+    ok 3 - /login
+      ---
+      duration_ms: 45.3953
+      type: 'test'
+      ...
+    # Subtest: TC-39: mobile menu opens and closes
+    ok 4 - TC-39: mobile menu opens and closes
+      ---
+      duration_ms: 324.726
+      type: 'test'
+      ...
+    1..4
+ok 2 - TC-41/49: chrome 360px guest smoke
+  ---
+  duration_ms: 1770.2346
+  type: 'test'
+  ...
+# Subtest: TC-41/49: MicrosoftEdge desktop guest smoke
+    # Subtest: /tours
+    ok 1 - /tours
+      ---
+      duration_ms: 530.9335
+      type: 'test'
+      ...
+    # Subtest: /tours/c0000000-0000-4000-8000-000000000001
+    ok 2 - /tours/c0000000-0000-4000-8000-000000000001
+      ---
+      duration_ms: 161.7883
+      type: 'test'
+      ...
+    # Subtest: /login
+    ok 3 - /login
+      ---
+      duration_ms: 78.134
+      type: 'test'
+      ...
+    1..3
+ok 3 - TC-41/49: MicrosoftEdge desktop guest smoke
+  ---
+  duration_ms: 8093.6336
+  type: 'test'
+  ...
+# Subtest: TC-42: Chrome measures catalog and detail until their main content is visible
+ok 4 - TC-42: Chrome measures catalog and detail until their main content is visible
+  ---
+  duration_ms: 3091.8384
+  type: 'test'
+  ...
+# {"catalog":[527,542,519],"detail":[156,147,157]}
+1..4
+# tests 15
+# suites 0
+# pass 13
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20883.314

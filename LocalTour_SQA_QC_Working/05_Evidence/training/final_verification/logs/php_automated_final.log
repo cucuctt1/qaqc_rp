@@ -1,0 +1,11 @@
+PHP 8.4.0 | 2026-12-03T00:16:59+07:00
+PASS VNPay enables complete configuration
+PASS VNPay disables missing configuration
+PASS VNPay produces a verifiable payment URL
+PASS VNPay uses minor units and respects the hold deadline
+PASS VietQR enables a valid account
+PASS VietQR disables an empty account
+PASS VietQR encodes amount and reference
+PASS Formatting preserves the configured amount
+SKIP database integration (rerun with --db on the local QA database)
+8 pass, 0 fail

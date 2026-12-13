@@ -1,0 +1,22 @@
+# now 2026-12-03 13:30:23
+
+=== LT130013
+## booking (1)
+  code=LT130013 | status=cancelled | total_vnd=320000 | hold_expires_at=NULL | voucher_code=LTV1300136329 | voucher_issued_at=2026-12-03 13:26:37 | created_at=2026-12-03 13:24:58
+## payments (2)
+  reference=LT130013P1 | method=vietqr | amount_vnd=320000 | status=failed | response_code=NULL | provider_txn_id=NULL | bank_code=NULL | created_at=2026-12-03 13:25:13 | paid_at=NULL | note=QA TC-12: sao kê chỉ có 300.000đ, thiếu 20.000đ so với 320.000đ
+  reference=LT130013P2 | method=vietqr | amount_vnd=320000 | status=paid | response_code=NULL | provider_txn_id=NULL | bank_code=NULL | created_at=2026-12-03 13:26:19 | paid_at=2026-12-03 13:26:37 | note=QA TC-12: sao kê đủ 320.000đ, nội dung LT130013P2
+## payment_events (0)
+## booking_events (4)
+  created_at=2026-12-03 13:24:58 | actor=customer | action=created | from_status=NULL | to_status=awaiting_payment | note=1 khách, tổng 320.000 VND; giữ chỗ tới 13:54 03/12/2026
+  created_at=2026-12-03 13:25:24 | actor=customer | action=transfer_submitted | from_status=NULL | to_status=NULL | note=Khách báo đã chuyển khoản VietQR, nội dung LT130013P1
+  created_at=2026-12-03 13:26:23 | actor=customer | action=transfer_submitted | from_status=NULL | to_status=NULL | note=Khách báo đã chuyển khoản VietQR, nội dung LT130013P2
+  created_at=2026-12-03 13:26:37 | actor=system | action=voucher_issued | from_status=NULL | to_status=NULL | note=Mã voucher LTV1300136329
+## admin_logs (5)
+  created_at=2026-12-03 13:25:56 | action=payment_reject | from_status=NULL | to_status=NULL | note=Không khớp chuyển khoản VietQR LT130013P1: QA TC-12: sao kê chỉ có 300.000đ, thiếu 20.000đ
+  created_at=2026-12-03 13:26:37 | action=payment_confirm | from_status=awaiting_payment | to_status=confirmed | note=Đã nhận chuyển khoản VietQR LT130013P2: QA TC-12: sao kê đủ 320.000đ, nội dung LT130013P2
+  created_at=2026-12-03 13:30:11 | action=booking_status | from_status=confirmed | to_status=cancelled | note=QA dọn dữ liệu: hủy đơn thử thanh toán TC-12, hoàn tiền thử
+  created_at=2026-12-03 13:30:11 | action=refund_requested | from_status=NULL | to_status=NULL | note=Hoàn 320.000 VND cho khách vì quản trị viên hủy đơn, LocalTour hoàn tiền thủ công.
+  created_at=2026-12-03 13:30:16 | action=refund_completed | from_status=NULL | to_status=NULL | note=Đã hoàn 320.000 VND cho khách, mã giao dịch QA-HOAN-LT130013
+## refunds (1)
+  amount_vnd=320000 | status=completed | requested_at=2026-12-03 13:30:11 | reason=Quản trị viên hủy đơn đã thanh toán: QA dọn dữ liệu: hủy đơn thử thanh toán TC-12, hoàn ti

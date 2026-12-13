@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="LocalTour API QA Collection (Postman CLI Ready)" tests="10" time="0.751">
+  <testsuite name="GET /api/tours (Catalog List - FR-01)" id="1cd9dbfa-c37d-4f33-bb58-7bde50c0862b" timestamp="2026-12-02T12:59:59.911Z" tests="3" failures="0" errors="0" time="0.240">
+    <testcase name="Status 200 OK" time="0.240" classname="GetApiToursCatalogListFr01"/>
+    <testcase name="JSON response with success=true" time="0.240" classname="GetApiToursCatalogListFr01"/>
+    <testcase name="Response time &lt; 3000ms (NFR-03)" time="0.240" classname="GetApiToursCatalogListFr01"/>
+  </testsuite>
+  <testsuite name="GET /api/tours?price_min=900000&amp;price_max=500000 (Invalid Filter 422 - FR-06)" id="3d983120-4bb5-463d-927c-6087fde1872f" timestamp="2026-12-02T12:59:59.911Z" tests="2" failures="0" errors="0" time="0.009">
+    <testcase name="Status 400 or 422 on invalid price range" time="0.009" classname="GetApiToursPriceMin900000AmpPriceMax500000InvalidFilter422Fr06"/>
+    <testcase name="JSON error payload has success=false" time="0.009" classname="GetApiToursPriceMin900000AmpPriceMax500000InvalidFilter422Fr06"/>
+  </testsuite>
+  <testsuite name="GET /api/destinations (FR-01)" id="7fcbae8e-6679-40f6-8819-7c0d9db3100c" timestamp="2026-12-02T12:59:59.911Z" tests="2" failures="1" errors="0" time="0.010">
+    <testcase name="Status 200 OK" time="0.010" classname="GetApiDestinationsFr01"/>
+    <testcase name="JSON has success=true and data array" time="0.010" classname="GetApiDestinationsFr01">
+      <failure type="AssertionFailure" message="expected { destinations: [ { …(4) }, …(9) ] } to be an array">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fd9fddb9-126d-4582-a4a5-1a246c64906a.]]>
+        <![CDATA[Collection name: LocalTour API QA Collection (Postman CLI Ready).]]>
+        <![CDATA[Request name: GET /api/destinations (FR-01).]]>
+        <![CDATA[Test description: JSON has success=true and data array.]]>
+        <![CDATA[Error message: expected { destinations: [ { …(4) }, …(9) ] } to be an array.]]>
+        <![CDATA[Stacktrace: AssertionError: expected { destinations: [ { …(4) }, …(9) ] } to be an array
+   at Object.eval sandbox-script.js:2:3).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="GET /api/categories (FR-01)" id="53eedf36-158b-4e9a-8313-c3ff241685bb" timestamp="2026-12-02T12:59:59.911Z" tests="2" failures="1" errors="0" time="0.039">
+    <testcase name="Status 200 OK" time="0.039" classname="GetApiCategoriesFr01"/>
+    <testcase name="JSON has success=true and data array" time="0.039" classname="GetApiCategoriesFr01">
+      <failure type="AssertionFailure" message="expected { categories: [ { …(4) }, …(4) ] } to be an array">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: fd9fddb9-126d-4582-a4a5-1a246c64906a.]]>
+        <![CDATA[Collection name: LocalTour API QA Collection (Postman CLI Ready).]]>
+        <![CDATA[Request name: GET /api/categories (FR-01).]]>
+        <![CDATA[Test description: JSON has success=true and data array.]]>
+        <![CDATA[Error message: expected { categories: [ { …(4) }, …(4) ] } to be an array.]]>
+        <![CDATA[Stacktrace: AssertionError: expected { categories: [ { …(4) }, …(4) ] } to be an array
+   at Object.eval sandbox-script.js:2:4).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="GET /api/tours/{{tour_id}} (Tour Detail - FR-02)" id="b3784060-a0cf-4ef8-b670-389f76094b2b" timestamp="2026-12-02T12:59:59.911Z" tests="2" failures="0" errors="0" time="0.111">
+    <testcase name="Status 200 or 404 (valid UUID lookup)" time="0.111" classname="GetApiToursTourIdTourDetailFr02"/>
+    <testcase name="Response is valid JSON" time="0.111" classname="GetApiToursTourIdTourDetailFr02"/>
+  </testsuite>
+  <testsuite name="GET /api/tours/invalid-uuid (400 Bad Request - NFR-06)" id="f5b6543a-199f-422e-a484-3c5349a14715" timestamp="2026-12-02T12:59:59.911Z" tests="1" failures="0" errors="0" time="0.008">
+    <testcase name="Status 400 or 404 on malformed UUID" time="0.008" classname="GetApiToursInvalidUuid400BadRequestNfr06"/>
+  </testsuite>
+  <testsuite name="GET /api/compare?ids={{tour_id}} (422 &lt;2 tours - FR-15)" id="548f4321-95f7-43dd-a455-68bf3066d7b9" timestamp="2026-12-02T12:59:59.911Z" tests="1" failures="0" errors="0" time="0.046">
+    <testcase name="Status 400 or 422 when &lt;2 tours compared" time="0.046" classname="GetApiCompareIdsTourId422Lt2ToursFr15"/>
+  </testsuite>
+  <testsuite name="GET /api/tours/{{tour_id}}/comments (FR-34)" id="5cc03b41-ee7d-48df-81b0-ba958d7b715b" timestamp="2026-12-02T12:59:59.911Z" tests="2" failures="0" errors="0" time="0.074">
+    <testcase name="Status 200 or 404" time="0.074" classname="GetApiToursTourIdCommentsFr34"/>
+    <testcase name="Response is JSON" time="0.074" classname="GetApiToursTourIdCommentsFr34"/>
+  </testsuite>
+  <testsuite name="POST /api/tours/{{tour_id}}/like (No Auth -> 401 - NFR-04)" id="c798f0b7-a5e4-4d6f-bd42-9a3e8674f0d3" timestamp="2026-12-02T12:59:59.911Z" tests="1" failures="0" errors="0" time="0.041">
+    <testcase name="Unauthenticated POST rejected (401/403)" time="0.041" classname="PostApiToursTourIdLikeNoAuth401Nfr04"/>
+  </testsuite>
+  <testsuite name="GET /admin (Unauthenticated -> 303 Redirect or Login Page - NFR-04)" id="0c146b0f-2cce-4caa-9ebc-42081462dafe" timestamp="2026-12-02T12:59:59.911Z" tests="1" failures="0" errors="0" time="0.173">
+    <testcase name="Unauthenticated /admin protected (302/303/401/403 or login redirect 200)" time="0.173" classname="GetAdminUnauthenticated303RedirectOrLoginPageNfr04"/>
+  </testsuite>
+</testsuites>

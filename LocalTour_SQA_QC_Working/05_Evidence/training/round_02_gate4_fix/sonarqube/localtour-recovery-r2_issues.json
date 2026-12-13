@@ -1,0 +1,484 @@
+﻿{
+    "total":  8,
+    "p":  1,
+    "ps":  500,
+    "paging":  {
+                   "pageIndex":  1,
+                   "pageSize":  500,
+                   "total":  8
+               },
+    "effortTotal":  40,
+    "issues":  [
+                   {
+                       "key":  "5f33d5ff-2876-4c6e-b80b-1b943e5c56ee",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-recovery-r2:app/views/account/partials/email_verify.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  118,
+                       "hash":  "0b5d0c14254a6e0e0f51dbf83a12018a",
+                       "textRange":  {
+                                         "startLine":  118,
+                                         "endLine":  118,
+                                         "startOffset":  36,
+                                         "endOffset":  190
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "687038f9-b323-4351-8414-6fe075d84d27",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-recovery-r2:app/views/account/settings.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  169,
+                       "hash":  "3946de394a774c2a6a97fc7b0697b593",
+                       "textRange":  {
+                                         "startLine":  169,
+                                         "endLine":  169,
+                                         "startOffset":  28,
+                                         "endOffset":  123
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "e47d2f88-9108-4c48-88f3-48fcfc782df9",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-recovery-r2:app/views/account/settings.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  175,
+                       "hash":  "7a313f7fc45b3b34d362fd2e4bb09a81",
+                       "textRange":  {
+                                         "startLine":  175,
+                                         "endLine":  176,
+                                         "startOffset":  28,
+                                         "endOffset":  120
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "119a0367-36d5-4a87-8a05-09223441f579",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-recovery-r2:app/views/account/settings.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  178,
+                       "hash":  "ad99ed2838007fb67fde7aa8bdc73239",
+                       "textRange":  {
+                                         "startLine":  178,
+                                         "endLine":  179,
+                                         "startOffset":  28,
+                                         "endOffset":  253
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "9e766c9f-8dea-4e67-b99f-36e8c334469a",
+                       "rule":  "Web:InputWithoutLabelCheck",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-recovery-r2:app/views/account/settings.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  218,
+                       "hash":  "0b5d0c14254a6e0e0f51dbf83a12018a",
+                       "textRange":  {
+                                         "startLine":  218,
+                                         "endLine":  218,
+                                         "startOffset":  24,
+                                         "endOffset":  178
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility",
+                                    "wcag2-a"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "BUG",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "62d68f6d-c165-426a-ae39-94019c86292b",
+                       "rule":  "Web:S6845",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-recovery-r2:app/views/tours/compare.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  72,
+                       "hash":  "eaaa54aca3df79487fc97d52c8edb91d",
+                       "textRange":  {
+                                         "startLine":  72,
+                                         "endLine":  72,
+                                         "startOffset":  8,
+                                         "endOffset":  123
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "\"tabindex\" should only be declared on interactive elements.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "CODE_SMELL",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       },
+                                       {
+                                           "softwareQuality":  "MAINTAINABILITY",
+                                           "severity":  "LOW"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "38063539-50b6-43c9-a94c-8dec6a68e96e",
+                       "rule":  "Web:S6825",
+                       "severity":  "MAJOR",
+                       "component":  "localtour-recovery-r2:app/views/tours/compare.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  127,
+                       "hash":  "ad1aab5eaebae12569d339eabe18cf56",
+                       "textRange":  {
+                                         "startLine":  127,
+                                         "endLine":  127,
+                                         "startOffset":  24,
+                                         "endOffset":  86
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "aria-hidden=\"true\" must not be set on focusable elements.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "accessibility"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "CODE_SMELL",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "CONVENTIONAL",
+                       "cleanCodeAttributeCategory":  "CONSISTENT",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "RELIABILITY",
+                                           "severity":  "MEDIUM"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   },
+                   {
+                       "key":  "275ee7be-d79a-4504-aaf9-747571a62743",
+                       "rule":  "php:S2092",
+                       "severity":  "MINOR",
+                       "component":  "localtour-recovery-r2:core/Auth.php",
+                       "project":  "localtour-recovery-r2",
+                       "line":  29,
+                       "hash":  "11a78836becc431047bfe08ce8ab48dc",
+                       "textRange":  {
+                                         "startLine":  29,
+                                         "endLine":  29,
+                                         "startOffset":  8,
+                                         "endOffset":  33
+                                     },
+                       "flows":  [
+
+                                 ],
+                       "status":  "OPEN",
+                       "message":  "Make sure creating this cookie without the \"secure\" flag is safe here.",
+                       "effort":  "5min",
+                       "debt":  "5min",
+                       "author":  "",
+                       "tags":  [
+                                    "cwe",
+                                    "privacy",
+                                    "former-hotspot"
+                                ],
+                       "creationDate":  "2026-12-03T00:48:04+0700",
+                       "updateDate":  "2026-12-03T00:48:04+0700",
+                       "type":  "VULNERABILITY",
+                       "scope":  "MAIN",
+                       "quickFixAvailable":  false,
+                       "messageFormattings":  [
+
+                                              ],
+                       "codeVariants":  [
+
+                                        ],
+                       "cleanCodeAttribute":  "COMPLETE",
+                       "cleanCodeAttributeCategory":  "INTENTIONAL",
+                       "impacts":  [
+                                       {
+                                           "softwareQuality":  "SECURITY",
+                                           "severity":  "LOW"
+                                       }
+                                   ],
+                       "issueStatus":  "OPEN",
+                       "prioritizedRule":  false,
+                       "fromSonarQubeUpdate":  false,
+                       "internalTags":  [
+
+                                        ],
+                       "linkedTicketStatus":  "NOT_LINKED"
+                   }
+               ],
+    "components":  [
+                       {
+                           "key":  "localtour-recovery-r2:app/views/account/partials/email_verify.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "email_verify.php",
+                           "longName":  "app/views/account/partials/email_verify.php",
+                           "path":  "app/views/account/partials/email_verify.php"
+                       },
+                       {
+                           "key":  "localtour-recovery-r2:core/Auth.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "Auth.php",
+                           "longName":  "core/Auth.php",
+                           "path":  "core/Auth.php"
+                       },
+                       {
+                           "key":  "localtour-recovery-r2:app/views/tours/compare.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "compare.php",
+                           "longName":  "app/views/tours/compare.php",
+                           "path":  "app/views/tours/compare.php"
+                       },
+                       {
+                           "key":  "localtour-recovery-r2:app/views/account/settings.php",
+                           "enabled":  true,
+                           "qualifier":  "FIL",
+                           "name":  "settings.php",
+                           "longName":  "app/views/account/settings.php",
+                           "path":  "app/views/account/settings.php"
+                       },
+                       {
+                           "key":  "localtour-recovery-r2",
+                           "enabled":  true,
+                           "qualifier":  "TRK",
+                           "name":  "LocalTour Recovery (Round 2 Fixed)",
+                           "longName":  "LocalTour Recovery (Round 2 Fixed)"
+                       }
+                   ],
+    "facets":  [
+
+               ]
+}

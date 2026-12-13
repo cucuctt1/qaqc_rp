@@ -1,0 +1,86 @@
+{
+  "executedAt": "2026-12-02T17:52:20.521Z",
+  "completedAt": "2026-12-02T17:52:28.990Z",
+  "target": "http://127.0.0.1:8088",
+  "db": "db_localtour_gate4_retest@127.0.0.1:3309",
+  "screenshotsCaptured": 0,
+  "tc38": {
+    "test": "TC-38",
+    "status": "PASS",
+    "checks": [
+      {
+        "step": "generate_valid_64x64_png",
+        "bytes": 175,
+        "gdCheck": "GD_OK",
+        "pass": true
+      },
+      {
+        "step": "reject_fake_jpg",
+        "status": 422,
+        "pass": true
+      },
+      {
+        "step": "reject_oversized_png",
+        "status": 422,
+        "pass": true
+      },
+      {
+        "step": "upload_valid_png",
+        "redirect": "/tai-khoan?msg=avatar",
+        "avatarUrl": "uploads/avatars/d7ab2e1b29eceeb3e38e5c36ea8e1df1.png",
+        "pass": true
+      },
+      {
+        "step": "delete_avatar",
+        "redirect": "/tai-khoan?msg=avatar_removed",
+        "dbIsNull": "1",
+        "pass": true
+      },
+      {
+        "step": "password_change_and_relogin",
+        "oldRejected": 401,
+        "newLogin": 303,
+        "pass": true
+      }
+    ]
+  },
+  "edgeSmoke": {
+    "browser": "MicrosoftEdge",
+    "binary": "C:/Program Files (x86)/Microsoft/EdgeCore/158.0.4370.45/msedge.exe",
+    "version": "158.0.4370.45",
+    "status": "PASS",
+    "checks": [
+      {
+        "route": "/",
+        "title": "Bảng tin du lịch · LocalTour",
+        "pass": true
+      },
+      {
+        "route": "/tours",
+        "tourLinksVisible": 87,
+        "pass": true
+      },
+      {
+        "route": "/tours/c0000000-0000-4000-8000-000000000001",
+        "title": "Hà Nội qua những món ăn phố cổ · LocalTour",
+        "pass": true
+      },
+      {
+        "route": "/login -> /tai-khoan",
+        "finalUrl": "http://127.0.0.1:8088/tai-khoan",
+        "loggedInVerified": true,
+        "pass": true
+      },
+      {
+        "route": "/compare",
+        "title": "So sánh tour · LocalTour",
+        "pass": true
+      },
+      {
+        "route": "/admin/login",
+        "formPresent": true,
+        "pass": true
+      }
+    ]
+  }
+}

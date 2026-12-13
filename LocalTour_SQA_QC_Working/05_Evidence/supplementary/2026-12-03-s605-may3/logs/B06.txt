@@ -1,0 +1,9 @@
+> scripts\install_database.bat (lần 2)  (19:51:49)
+LocalTour – cài database
+OK        mysql: C:\xampp\mysql\bin\mysql.exe
+OK        Kết nối MySQL 127.0.0.1:3306 (tài khoản root, 10.4.32-MariaDB)
+LỖI       Database db_localtour_s605 đã có 40 bảng và 184 procedure, không cài đè.
+          Muốn xóa hết dữ liệu trong db_localtour_s605 rồi cài lại từ đầu: thêm --fresh (đứng ở thư mục src)
+            scripts\install_database.bat --fresh
+Press any key to continue . . . 
+exit=1

@@ -1,0 +1,13 @@
+# HTTP log, localtour.alwaysdata.net, 03/12/2026 (log time +0100, Viet Nam = +6h)
+# Fields: host, client IP, time, request, status, bytes, referer, user agent
+# vnp_TmnCode, vnp_SecureHash and the customer's IP are redacted; the IPN line keeps VNPAY's gateway IP
+
+localtour.alwaysdata.net [customer-ip] - - [03/Dec/2026:12:19:25 +0100] "GET /payments/vnpay/return?vnp_Amount=32000000&vnp_BankCode=NCB&vnp_BankTranNo=VNP15758282&vnp_CardType=ATM&vnp_OrderInfo=Thanh+toan+don+LT633444&vnp_PayDate=20261203181904&vnp_ResponseCode=00&vnp_TmnCode=<redacted>&vnp_TransactionNo=15758282&vnp_TransactionStatus=00&vnp_TxnRef=LT633444P1&vnp_SecureHash=<redacted> HTTP/2.0" 303 0 "https://sandbox.vnpayment.vn/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36" https 0.152631
+localtour.alwaysdata.net 58.187.148.92 - - [03/Dec/2026:12:19:26 +0100] "GET /payments/vnpay/ipn?vnp_Amount=32000000&vnp_BankCode=NCB&vnp_BankTranNo=VNP15758282&vnp_CardType=ATM&vnp_OrderInfo=Thanh+toan+don+LT633444&vnp_PayDate=20261203181904&vnp_ResponseCode=00&vnp_TmnCode=<redacted>&vnp_TransactionNo=15758282&vnp_TransactionStatus=00&vnp_TxnRef=LT633444P1&vnp_SecureHash=<redacted> HTTP/1.1" 200 67 "-" "VNPAY GATEWAY/2.0" https 1.351364
+
+# Replays by the QA team from the host (curl), 12:25-12:27 +0100, same VNPAY-signed query, to read the handler's answer:
+#   qa-replay-http11     -> {"RspCode":"02","Message":"Order already confirmed"}  status=200 bytes=52
+#   qa-replay-gzip       -> 02, status=200 bytes=56 (compressed)
+#   qa-replay-gzip-only  -> {"RspCode":"02","Message":"Order already confirmed"}  status=200 bytes=76 (gzip)
+# The handler's body is not logged; reply size changes with the request's Accept-Encoding. No PHP error at 12:19.
+# DB after the replays: unchanged (one payment_events row VNPAY-LT633444P1), see L28/L30.

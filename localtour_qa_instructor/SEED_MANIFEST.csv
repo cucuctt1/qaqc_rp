@@ -1,0 +1,41 @@
+﻿Seed_ID,Primary_tool,Secondary_tools,Feature,Severity,Priority,Difficulty,Must_classification,Source_file,Legacy_line,Method,Verification_status,Fix_patch
+SEED-001,Postman,Selenium,Advanced Price Filter,High,P1,Easy,Must,src/app/controllers/TourListController.php,129,TourListController::advancedFilters,UNVERIFIED,fix_patches/SEED-001.patch
+SEED-002,Postman,Selenium,Tour Keyword Search,Medium,P2,Easy,Must,src/app/controllers/TourListController.php,64,TourListController::apiIndex,UNVERIFIED,fix_patches/SEED-002.patch
+SEED-003,Postman,Selenium,Tour Comparison API,High,P1,Medium,Must,src/app/controllers/CompareController.php,63,CompareController::apiIndex,UNVERIFIED,fix_patches/SEED-003.patch
+SEED-004,Postman,Selenium,Schedule Availability,High,P1,Medium,Must,src/app/controllers/ScheduleController.php,69,ScheduleController::apiAvailability,UNVERIFIED,fix_patches/SEED-004.patch
+SEED-005,Postman,,Booking Max Passengers,High,P1,Hard,Must,src/app/controllers/BookingController.php,250,BookingController::validatedForm,UNVERIFIED,fix_patches/SEED-005.patch
+SEED-006,Postman,Selenium,Booking Extra Unit Case,Medium,P2,Medium,Should,src/app/controllers/BookingController.php,360,BookingController::extraOption,UNVERIFIED,fix_patches/SEED-006.patch
+SEED-007,Postman,Selenium,Tour Comments Pagination,Medium,P2,Easy,Must,src/app/controllers/TourCommentController.php,56,TourCommentController::index,UNVERIFIED,fix_patches/SEED-007.patch
+SEED-008,Postman,Selenium,Tour Comment Max Length,Medium,P2,Medium,Must,src/app/controllers/TourCommentController.php,75,TourCommentController::store,UNVERIFIED,fix_patches/SEED-008.patch
+SEED-009,Postman,Selenium,Customer Review Min Length,High,P1,Hard,Must,src/app/controllers/ReviewController.php,148,ReviewController::validate,UNVERIFIED,fix_patches/SEED-009.patch
+SEED-010,Postman,Selenium,Operating Settings Commission,High,P1,Medium,Must,src/app/controllers/AdminSettingController.php,88,AdminSettingController::validate,UNVERIFIED,fix_patches/SEED-010.patch
+SEED-011,Postman,Selenium,Change Request Full Refund,High,P1,Hard,Must,src/app/controllers/AdminChangeRequestController.php,120,AdminChangeRequestController::validate,UNVERIFIED,fix_patches/SEED-011.patch
+SEED-012,Postman,,Social Batch State Limit,High,P1,Expert,Must,src/app/controllers/TourSocialController.php,60,TourSocialController::apiState,UNVERIFIED,fix_patches/SEED-012.patch
+SEED-013,Selenium,,Compare UI 3rd Tour Limit,Medium,P2,Easy,Must,src/public/assets/js/compare.js,114,compare.js::toggle,UNVERIFIED,fix_patches/SEED-013.patch
+SEED-014,Selenium,,Filter Badge Hotel Pickup,Low,P3,Easy,Must,src/public/assets/js/tour-list.js,158,tour-list.js::advancedCount,UNVERIFIED,fix_patches/SEED-014.patch
+SEED-015,Selenium,,Filter URL Equal Price Restore,Medium,P2,Medium,Must,src/public/assets/js/tour-list.js,141,tour-list.js::readAdvanced,UNVERIFIED,fix_patches/SEED-015.patch
+SEED-016,Selenium,,Filter Date Badge Format,Medium,P2,Medium,Must,src/public/assets/js/tour-list.js,163,tour-list.js::formatDay,UNVERIFIED,fix_patches/SEED-016.patch
+SEED-017,Selenium,Postman,Booking Per-Person Extra Total,High,P1,Hard,Must,src/public/assets/js/booking.js,150,booking.js::selectedExtras,UNVERIFIED,fix_patches/SEED-017.patch
+SEED-018,Selenium,,Booking UI Last Seat Blocked,Medium,P2,Medium,Must,src/public/assets/js/booking.js,127,booking.js::maxGuests,UNVERIFIED,fix_patches/SEED-018.patch
+SEED-019,Selenium,,Tour Detail Increment Button,Medium,P2,Medium,Must,src/public/assets/js/tour-detail.js,174,tour-detail.js::render,UNVERIFIED,fix_patches/SEED-019.patch
+SEED-020,Selenium,,Single Comment Count Hidden,Low,P3,Easy,Should,src/public/assets/js/tour-comments.js,63,tour-comments.js::setCount,UNVERIFIED,fix_patches/SEED-020.patch
+SEED-021,Selenium,,Zero Social Count Shown,Medium,P2,Hard,Should,src/public/assets/js/tour-social.js,97,tour-social.js::labelled,UNVERIFIED,fix_patches/SEED-021.patch
+SEED-022,Selenium,Postman,Admin Monthly Label Slice,High,P1,Hard,Must,src/app/controllers/AdminDashboardController.php,109,AdminDashboardController::withLabels,UNVERIFIED,fix_patches/SEED-022.patch
+SEED-023,JMeter,,Catalog N+1 Lookup Amplification,Medium,P2,Medium,Must,src/app/controllers/TourListController.php,208,TourListController::presentTour,UNVERIFIED,fix_patches/SEED-023.patch
+SEED-024,JMeter,,Tour Detail Duplicate Sections,Medium,P2,Medium,Must,src/app/controllers/TourDetailController.php,71,TourDetailController::apiShow,UNVERIFIED,fix_patches/SEED-024.patch
+SEED-025,JMeter,,Destinations Full Catalog Scan,Medium,P2,Hard,Should,src/app/controllers/TourListController.php,161,TourListController::apiDestinations,UNVERIFIED,fix_patches/SEED-025.patch
+SEED-026,JMeter,,Categories Redundant SP Calls,Medium,P2,Medium,Should,src/app/controllers/TourListController.php,170,TourListController::apiCategories,UNVERIFIED,fix_patches/SEED-026.patch
+SEED-027,JMeter,,Availability Redundant Queries,High,P1,Hard,Must,src/app/controllers/ScheduleController.php,70,ScheduleController::apiAvailability,UNVERIFIED,fix_patches/SEED-027.patch
+SEED-028,JMeter,,Compare Duplicate Fetch,Medium,P2,Hard,Should,src/app/controllers/CompareController.php,73,CompareController::apiIndex,UNVERIFIED,fix_patches/SEED-028.patch
+SEED-029,JMeter,,Comments Page N+1 Re-Query,High,P1,Expert,Must,src/app/controllers/TourCommentController.php,52,TourCommentController::index,UNVERIFIED,fix_patches/SEED-029.patch
+SEED-030,JMeter,,Social Batch Degraded to N+1,High,P1,Expert,Must,src/app/controllers/TourSocialController.php,66,TourSocialController::apiState,UNVERIFIED,fix_patches/SEED-030.patch
+SEED-031,SonarQube,,Unused Local Variables (PHP),Low,P3,Easy,Should,src/app/controllers/PageController.php,64,PageController::percent,UNVERIFIED,fix_patches/SEED-031.patch
+SEED-032,SonarQube,,Duplicated String Literal & Branches,Low,P3,Easy,Should,src/app/controllers/AdminTourController.php,59,AdminTourController::statusBadgeText,UNVERIFIED,fix_patches/SEED-032.patch
+SEED-033,SonarQube,,Identical Sub-Expressions & Boolean,Medium,P2,Easy,Should,src/app/controllers/AdminBookingController.php,80,AdminBookingController::index,UNVERIFIED,fix_patches/SEED-033.patch
+SEED-034,SonarQube,,High Cognitive Complexity (PHP),Medium,P2,Medium,Should,src/app/controllers/AdminPayoutController.php,152,AdminPayoutController::classifyPayoutDisplayState,UNVERIFIED,fix_patches/SEED-034.patch
+SEED-035,SonarQube,,Empty Catch Block (PHP),Low,P3,Medium,Should,src/app/controllers/AdminReviewController.php,45,AdminReviewController::index,UNVERIFIED,fix_patches/SEED-035.patch
+SEED-036,SonarQube,,Unused Private Method (PHP),Low,P3,Easy,Should,src/app/controllers/AdminCommentController.php,137,AdminCommentController::formatAdminCommentSummary,UNVERIFIED,fix_patches/SEED-036.patch
+SEED-037,SonarQube,,Identical Conditional Branches,Medium,P2,Medium,Should,src/app/controllers/HostTourController.php,79,HostTourController::normalizeHostStatus,UNVERIFIED,fix_patches/SEED-037.patch
+SEED-038,SonarQube,,Too Many Method Parameters,Low,P3,Medium,Should,src/app/controllers/CustomerBookingController.php,135,CustomerBookingController::buildBookingSummaryMeta,UNVERIFIED,fix_patches/SEED-038.patch
+SEED-039,SonarQube,,Duplicated Code Block (PHP),Medium,P2,Hard,Should,src/app/controllers/AccountController.php,86,AccountController::formatContactSnippetA/B,UNVERIFIED,fix_patches/SEED-039.patch
+SEED-040,SonarQube,,"JS Complexity, Unused Var & Branches",Medium,P2,Expert,Should,src/public/assets/js/app.js,21,app.js::classifyDisplayTier,UNVERIFIED,fix_patches/SEED-040.patch

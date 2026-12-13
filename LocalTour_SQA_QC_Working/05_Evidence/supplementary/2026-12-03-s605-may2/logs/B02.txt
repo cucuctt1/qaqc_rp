@@ -1,0 +1,23 @@
+﻿[22:04:15] git clone https://github.com/kannar04/LocalTour_Project.git C:\xampp\htdocs\LocalTour_Project
+git : Cloning into 'C:\xampp\htdocs\LocalTour_Project'...
+At line:14 char:13
++ $cloneOut = git clone https://github.com/kannar04/LocalTour_Project.g ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'C...our_Project'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+HEAD: c54de06
+
+Name      
+----      
+docs      
+planning  
+src       
+tests     
+.gitignore
+README.md 
+
+
+
+src\.env.example exists: True

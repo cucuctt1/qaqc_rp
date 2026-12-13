@@ -1,0 +1,82 @@
+newman
+
+LocalTour API QA Collection (Postman CLI Ready)
+
+→ GET /api/tours (Catalog List - FR-01)
+  GET http://127.0.0.1:8088/api/tours [200 OK, 34.81kB, 240ms]
+  √  Status 200 OK
+  √  JSON response with success=true
+  √  Response time < 3000ms (NFR-03)
+
+→ GET /api/tours?price_min=900000&price_max=500000 (Invalid Filter 422 - FR-06)
+  GET http://127.0.0.1:8088/api/tours?price_min=900000&price_max=500000 [422 Unknown Status Code, 316B, 9ms]
+  √  Status 400 or 422 on invalid price range
+  √  JSON error payload has success=false
+
+→ GET /api/destinations (FR-01)
+  GET http://127.0.0.1:8088/api/destinations [200 OK, 1.35kB, 10ms]
+  √  Status 200 OK
+  1. JSON has success=true and data array
+
+→ GET /api/categories (FR-01)
+  GET http://127.0.0.1:8088/api/categories [200 OK, 849B, 39ms]
+  √  Status 200 OK
+  2. JSON has success=true and data array
+
+→ GET /api/tours/{{tour_id}} (Tour Detail - FR-02)
+  GET http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001 [200 OK, 7.59kB, 111ms]
+  √  Status 200 or 404 (valid UUID lookup)
+  √  Response is valid JSON
+
+→ GET /api/tours/invalid-uuid (400 Bad Request - NFR-06)
+  GET http://127.0.0.1:8088/api/tours/invalid-uuid [400 Bad Request, 273B, 8ms]
+  √  Status 400 or 404 on malformed UUID
+
+→ GET /api/compare?ids={{tour_id}} (422 <2 tours - FR-15)
+  GET http://127.0.0.1:8088/api/compare?ids=c0000000-0000-4000-8000-000000000001 [422 Unknown Status Code, 299B, 46ms]
+  √  Status 400 or 422 when <2 tours compared
+
+→ GET /api/tours/{{tour_id}}/comments (FR-34)
+  GET http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001/comments [200 OK, 1.39kB, 74ms]
+  √  Status 200 or 404
+  √  Response is JSON
+
+→ POST /api/tours/{{tour_id}}/like (No Auth -> 401 - NFR-04)
+  POST http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001/like [401 Unauthorized, 400B, 41ms]
+  √  Unauthenticated POST rejected (401/403)
+
+→ GET /admin (Unauthenticated -> 303 Redirect or Login Page - NFR-04)
+  GET http://127.0.0.1:8088/admin [200 OK, 9.63kB, 173ms]
+  √  Unauthenticated /admin protected (302/303/401/403 or login redirect 200)
+
+┌─────────────────────────┬───────────────────┬──────────────────┐
+│                         │          executed │           failed │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              iterations │                 1 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│                requests │                10 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│            test-scripts │                10 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│      prerequest-scripts │                 0 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              assertions │                17 │                2 │
+├─────────────────────────┴───────────────────┴──────────────────┤
+│ total run duration: 1546ms                                     │
+├────────────────────────────────────────────────────────────────┤
+│ total data received: 54.63kB (approx)                          │
+├────────────────────────────────────────────────────────────────┤
+│ average response time: 75ms [min: 8ms, max: 240ms, s.d.: 73ms] │
+└────────────────────────────────────────────────────────────────┘
+
+[31m  # [39m[31m failure        [39m[31m detail                                                       [39m
+[90m    [39m[90m                [39m[90m                                                              [39m
+ 1.  AssertionError  JSON has success=true and data array                         
+                     expected { destinations: [ { …(4) }, …(9) ] } to be an array 
+                     at assertion:1 in test-script                                
+                     inside "GET /api/destinations (FR-01)"                       
+[90m    [39m[90m                [39m[90m                                                              [39m
+ 2.  AssertionError  JSON has success=true and data array                         
+                     expected { categories: [ { …(4) }, …(4) ] } to be an array   
+                     at assertion:1 in test-script                                
+                     inside "GET /api/categories (FR-01)"                         

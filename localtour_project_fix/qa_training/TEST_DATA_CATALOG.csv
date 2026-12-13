@@ -1,0 +1,7 @@
+﻿Test_Data_ID,Category,Role,Identifier_Or_Pattern,Purpose,Safety_Note
+TD-TRAIN-01,Admin Account,admin,admin@localtour.test,"Admin workflows (dashboard, bookings, tours, reviews, settings, payouts)",Password generated locally via create_admin.php; store only in env var
+TD-TRAIN-02,Customer Account A,customer,customer_a@example.test,"Primary booking, review, comment, social, profile flows",Synthetic fixture only
+TD-TRAIN-03,Customer Account B,customer,customer_b@example.test,Privacy / cross-account isolation checks,Synthetic fixture only
+TD-TRAIN-04,Provider Account,provider,host_train@example.test,"Host tour creation, revision, archive, payout bank setup",Synthetic fixture only
+TD-TRAIN-05,Seeded Catalog Tours,guest/customer,db_localtour_legacy_train seeded tours (29 baseline tours),"Search, filter, compare, detail, schedule availability",Loaded via scripts/install_database.php
+TD-TRAIN-06,Boundary Inputs,all,"100-char keyword, 1000-char comment, 10-char review, exact price_min=price_max, 3-tour compare, max seats",Boundary value & equivalence partition verification,Purely synthetic strings/numbers

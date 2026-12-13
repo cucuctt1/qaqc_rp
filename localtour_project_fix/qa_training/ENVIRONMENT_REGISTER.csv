@@ -1,0 +1,6 @@
+﻿Environment_ID,Role,Base_URL,PHP_Runtime,Database_Host_Port,Database_Name,External_Services,Notes
+ENV-TRAIN-LOCAL,Primary Web & API,http://127.0.0.1:8088,PHP 8.4.0 CLI / XAMPP PHP 8.2+,127.0.0.1:3308,db_localtour_legacy_train,Disabled (VNPay/MoMo/SMTP/OAuth blank),Isolated training instance; never use production DB
+ENV-TRAIN-CONC,Secondary Parallel Node (TC-08),http://127.0.0.1:8089,PHP 8.4.0 CLI / XAMPP PHP 8.2+,127.0.0.1:3308,db_localtour_legacy_train,Disabled,Optional second PHP server sharing isolated DB for concurrency checks
+ENV-TRAIN-BROWSER,Headless Browser,http://127.0.0.1:8088,Node.js + selenium-webdriver 4.51.0,127.0.0.1:3308,db_localtour_legacy_train,N/A,Headless Chrome / Edge; screenshots disabled unless explicitly approved
+ENV-TRAIN-LOAD,Load Generator,http://127.0.0.1:8088,Apache JMeter 5.6.3 / Java 21.0.12.1,127.0.0.1:3308,db_localtour_legacy_train,Local only,Non-GUI CLI execution only; strictly local target
+ENV-TRAIN-SAST,Static Analysis,http://localhost:9000,SonarQube 26.11.0.134175,Embedded/Local,sonar-projectKey=localtour-legacy-train,Local only,Server not started yet; requires sonar-scanner & QA token

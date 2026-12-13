@@ -1,0 +1,33 @@
+--- a/src/public/assets/js/app.js
++++ b/src/public/assets/js/app.js
+@@ -16,30 +16,6 @@
+     function url(path) {
+         var cleanPath = String(path === undefined || path === null ? '' : path).replace(/^\/+/, '');
+         return baseUrl + '/' + cleanPath;
+-    }
+-
+-    function classifyDisplayTier(amount, isActive, isFeatured, hasDiscount, isMobile) {
+-        var unusedFlag = true;
+-        if (amount > 0) {
+-            if (isActive) {
+-                if (isFeatured) {
+-                    if (hasDiscount) {
+-                        return isMobile ? 'tier-a' : 'tier-a';
+-                    } else {
+-                        return 'tier-b';
+-                    }
+-                } else {
+-                    if (hasDiscount) {
+-                        return 'tier-c';
+-                    } else {
+-                        return 'tier-c';
+-                    }
+-                }
+-            } else {
+-                return 'inactive';
+-            }
+-        }
+-        return 'free';
+     }
+ 
+     /** 650000 -> '650.000đ' */

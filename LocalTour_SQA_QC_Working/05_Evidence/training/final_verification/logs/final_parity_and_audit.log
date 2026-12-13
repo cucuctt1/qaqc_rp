@@ -1,0 +1,3 @@
+SonarQube port 9000 listening: False
+Recovery vs Reference src/ code diffs (excl. *.log): 0
+Evidence Chain SHA-256 Audit: {"ROUND_01": {"verified": 21, "mismatched_or_missing": 0}, "ROUND_02": {"verified": 19, "mismatched_or_missing": 0}}

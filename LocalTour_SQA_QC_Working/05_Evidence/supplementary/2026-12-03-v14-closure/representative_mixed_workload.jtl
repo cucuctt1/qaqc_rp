@@ -1,0 +1,501 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796283982624,66,GET / (Home),200,OK,Mixed Browse & API Users 1-1,text,true,,26370,119,1,1,http://127.0.0.1:8088/,58,0,31
+1796283982693,36,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,26352,124,1,1,http://127.0.0.1:8088/tours,32,0,1
+1796283982729,26,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,34812,128,2,2,http://127.0.0.1:8088/api/tours,26,0,1
+1796283982751,22,GET / (Home),200,OK,Mixed Browse & API Users 1-2,text,true,,26370,119,2,2,http://127.0.0.1:8088/,18,0,1
+1796283982756,39,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,7590,165,2,2,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,38,0,1
+1796283982773,42,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,26352,124,2,2,http://127.0.0.1:8088/tours,38,0,1
+1796283982796,24,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,9784,126,2,2,http://127.0.0.1:8088/compare,22,0,1
+1796283982815,23,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,34812,128,2,2,http://127.0.0.1:8088/api/tours,22,0,1
+1796283982821,34,GET / (Home),200,OK,Mixed Browse & API Users 1-1,text,true,,26370,119,2,2,http://127.0.0.1:8088/,31,0,2
+1796283982838,44,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,7590,165,2,2,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,43,0,1
+1796283982856,59,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,26352,124,2,2,http://127.0.0.1:8088/tours,55,0,1
+1796283982882,38,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,9784,126,2,2,http://127.0.0.1:8088/compare,36,0,2
+1796283982915,23,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,34812,128,2,2,http://127.0.0.1:8088/api/tours,22,0,1
+1796283982921,33,GET / (Home),200,OK,Mixed Browse & API Users 1-2,text,true,,26370,119,2,2,http://127.0.0.1:8088/,30,0,0
+1796283982938,51,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,7590,165,2,2,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,51,0,1
+1796283982955,51,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,26352,124,3,3,http://127.0.0.1:8088/tours,47,0,1
+1796283982990,23,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,9784,126,3,3,http://127.0.0.1:8088/compare,19,0,1
+1796283982998,57,GET / (Home),200,OK,Mixed Browse & API Users 1-3,text,true,,26370,119,3,3,http://127.0.0.1:8088/,55,0,1
+1796283983006,75,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,34812,128,3,3,http://127.0.0.1:8088/api/tours,75,0,2
+1796283983014,81,GET / (Home),200,OK,Mixed Browse & API Users 1-1,text,true,,26370,119,3,3,http://127.0.0.1:8088/,79,0,1
+1796283983056,75,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,26352,124,3,3,http://127.0.0.1:8088/tours,71,0,1
+1796283983082,85,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,7590,165,3,3,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,85,0,1
+1796283983095,89,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,26352,124,3,3,http://127.0.0.1:8088/tours,86,0,1
+1796283983131,94,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,34812,128,3,3,http://127.0.0.1:8088/api/tours,94,0,2
+1796283983168,69,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,9784,126,3,3,http://127.0.0.1:8088/compare,66,0,1
+1796283983184,91,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,34812,128,4,4,http://127.0.0.1:8088/api/tours,90,0,1
+1796283983227,75,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,7590,165,4,4,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,75,0,2
+1796283983238,94,GET / (Home),200,OK,Mixed Browse & API Users 1-2,text,true,,26370,119,4,4,http://127.0.0.1:8088/,91,0,1
+1796283983247,106,GET / (Home),200,OK,Mixed Browse & API Users 1-4,text,true,,26370,119,4,4,http://127.0.0.1:8088/,103,0,1
+1796283983276,93,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,7590,165,4,4,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,92,0,1
+1796283983303,71,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,9784,126,4,4,http://127.0.0.1:8088/compare,68,0,1
+1796283983333,58,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,26352,124,4,4,http://127.0.0.1:8088/tours,55,0,1
+1796283983354,56,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,26352,124,4,4,http://127.0.0.1:8088/tours,54,0,1
+1796283983369,47,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,9784,126,4,4,http://127.0.0.1:8088/compare,44,0,1
+1796283983375,58,GET / (Home),200,OK,Mixed Browse & API Users 1-3,text,true,,26370,119,4,4,http://127.0.0.1:8088/,55,0,0
+1796283983392,81,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,34812,128,4,4,http://127.0.0.1:8088/api/tours,81,0,1
+1796283983410,81,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,34812,128,4,4,http://127.0.0.1:8088/api/tours,80,0,1
+1796283983416,96,GET / (Home),200,OK,Mixed Browse & API Users 1-1,text,true,,26370,119,5,5,http://127.0.0.1:8088/,92,0,1
+1796283983434,98,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,26352,124,5,5,http://127.0.0.1:8088/tours,94,0,1
+1796283983473,76,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,7590,165,5,5,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,76,0,1
+1796283983491,73,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,7590,165,5,5,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,73,0,1
+1796283983497,107,GET / (Home),200,OK,Mixed Browse & API Users 1-5,text,true,,26370,119,5,5,http://127.0.0.1:8088/,102,0,1
+1796283983513,116,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,26352,124,5,5,http://127.0.0.1:8088/tours,114,0,1
+1796283983532,117,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,34812,128,5,5,http://127.0.0.1:8088/api/tours,115,0,1
+1796283983549,105,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,9784,126,5,5,http://127.0.0.1:8088/compare,103,0,1
+1796283983565,95,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,9784,126,5,5,http://127.0.0.1:8088/compare,92,0,1
+1796283983605,68,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,26352,124,5,5,http://127.0.0.1:8088/tours,67,0,2
+1796283983629,59,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,34812,128,5,5,http://127.0.0.1:8088/api/tours,58,0,1
+1796283983649,82,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,7590,165,5,5,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,81,0,1
+1796283983654,117,GET / (Home),200,OK,Mixed Browse & API Users 1-2,text,true,,26370,119,6,6,http://127.0.0.1:8088/,114,0,1
+1796283983661,128,GET / (Home),200,OK,Mixed Browse & API Users 1-4,text,true,,26370,119,6,6,http://127.0.0.1:8088/,125,0,1
+1796283983674,161,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,34812,128,6,6,http://127.0.0.1:8088/api/tours,160,0,1
+1796283983688,171,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,7590,165,6,6,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,171,0,1
+1796283983732,132,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,9784,126,6,6,http://127.0.0.1:8088/compare,130,0,1
+1796283983745,146,GET / (Home),200,OK,Mixed Browse & API Users 1-6,text,true,,26370,119,6,6,http://127.0.0.1:8088/,145,0,1
+1796283983772,149,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,26352,124,6,6,http://127.0.0.1:8088/tours,148,0,1
+1796283983790,169,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,26352,124,6,6,http://127.0.0.1:8088/tours,166,0,2
+1796283983835,148,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,7590,165,6,6,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,148,0,1
+1796283983859,128,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,9784,126,6,6,http://127.0.0.1:8088/compare,126,0,1
+1796283983865,154,GET / (Home),200,OK,Mixed Browse & API Users 1-3,text,true,,26370,119,7,7,http://127.0.0.1:8088/,153,0,0
+1796283983892,154,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,26352,124,7,7,http://127.0.0.1:8088/tours,152,0,1
+1796283983922,135,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,34812,128,7,7,http://127.0.0.1:8088/api/tours,134,0,2
+1796283983959,133,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,34812,128,7,7,http://127.0.0.1:8088/api/tours,132,0,1
+1796283983983,112,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,9784,126,7,7,http://127.0.0.1:8088/compare,111,0,1
+1796283983987,121,GET / (Home),200,OK,Mixed Browse & API Users 1-1,text,true,,26370,119,7,7,http://127.0.0.1:8088/,119,0,1
+1796283983997,146,GET / (Home),200,OK,Mixed Browse & API Users 1-7,text,true,,26370,119,7,7,http://127.0.0.1:8088/,143,0,0
+1796283984020,160,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,26352,124,7,7,http://127.0.0.1:8088/tours,157,0,1
+1796283984046,157,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,34812,128,7,7,http://127.0.0.1:8088/api/tours,157,0,1
+1796283984057,182,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,7590,165,7,7,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,181,0,1
+1796283984092,191,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,7590,165,8,8,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,190,0,1
+1796283984096,214,GET / (Home),200,OK,Mixed Browse & API Users 1-5,text,true,,26370,119,8,8,http://127.0.0.1:8088/,213,0,1
+1796283984108,234,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,26352,124,8,8,http://127.0.0.1:8088/tours,232,0,1
+1796283984144,210,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,26352,124,8,8,http://127.0.0.1:8088/tours,208,0,1
+1796283984180,189,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,34812,128,8,8,http://127.0.0.1:8088/api/tours,189,0,1
+1796283984204,213,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,7590,165,8,8,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,212,0,0
+1796283984240,181,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,9784,126,8,8,http://127.0.0.1:8088/compare,179,0,1
+1796283984247,209,GET / (Home),200,OK,Mixed Browse & API Users 1-8,text,true,,26370,119,8,8,http://127.0.0.1:8088/,206,0,0
+1796283984283,179,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,9784,126,8,8,http://127.0.0.1:8088/compare,177,0,0
+1796283984310,202,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,26352,124,9,9,http://127.0.0.1:8088/tours,194,0,1
+1796283984343,207,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,34812,128,9,9,http://127.0.0.1:8088/api/tours,206,0,0
+1796283984355,220,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,34812,128,9,9,http://127.0.0.1:8088/api/tours,220,0,0
+1796283984369,237,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,7590,165,9,9,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,237,0,1
+1796283984417,193,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,9784,126,9,9,http://127.0.0.1:8088/compare,191,0,1
+1796283984421,203,GET / (Home),200,OK,Mixed Browse & API Users 1-2,text,true,,26370,119,9,9,http://127.0.0.1:8088/,202,0,1
+1796283984457,180,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,26352,124,9,9,http://127.0.0.1:8088/tours,179,0,1
+1796283984464,200,GET / (Home),200,OK,Mixed Browse & API Users 1-4,text,true,,26370,119,9,9,http://127.0.0.1:8088/,199,0,2
+1796283984497,202,GET / (Home),200,OK,Mixed Browse & API Users 1-9,text,true,,26370,119,9,9,http://127.0.0.1:8088/,200,0,1
+1796283984513,221,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,34812,128,9,9,http://127.0.0.1:8088/api/tours,220,0,2
+1796283984550,213,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-1,text,true,,7590,165,10,10,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,213,0,1
+1796283984575,217,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,7590,165,10,10,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,216,0,1
+1796283984606,191,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,9784,126,10,10,http://127.0.0.1:8088/compare,188,0,1
+1796283984610,210,GET / (Home),200,OK,Mixed Browse & API Users 1-6,text,true,,26370,119,10,10,http://127.0.0.1:8088/,208,0,1
+1796283984625,228,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,227,0,1
+1796283984637,247,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,34812,128,10,10,http://127.0.0.1:8088/api/tours,247,0,1
+1796283984665,250,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,248,0,0
+1796283984701,224,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,223,0,1
+1796283984734,229,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,7590,165,10,10,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,229,0,2
+1796283984746,234,GET / (Home),200,OK,Mixed Browse & API Users 1-10,text,true,,26370,119,10,10,http://127.0.0.1:8088/,233,0,1
+1796283984763,221,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-1,text,true,,9784,126,10,10,http://127.0.0.1:8088/compare,220,0,1
+1796283984792,196,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,9784,126,9,9,http://127.0.0.1:8088/compare,194,0,1
+1796283984797,204,GET / (Home),200,OK,Mixed Browse & API Users 1-3,text,true,,26370,119,10,10,http://127.0.0.1:8088/,202,0,1
+1796283984821,225,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,222,0,1
+1796283984853,211,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,34812,128,10,10,http://127.0.0.1:8088/api/tours,211,0,1
+1796283984884,225,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,7590,165,10,10,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,224,0,1
+1796283984915,215,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,34812,128,10,10,http://127.0.0.1:8088/api/tours,215,0,1
+1796283984926,235,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,34812,128,10,10,http://127.0.0.1:8088/api/tours,234,0,0
+1796283984964,200,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,9784,126,10,10,http://127.0.0.1:8088/compare,199,0,1
+1796283984981,197,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,195,0,0
+1796283984988,205,GET / (Home),200,OK,Mixed Browse & API Users 1-7,text,true,,26370,119,10,10,http://127.0.0.1:8088/,202,0,1
+1796283984996,228,GET / (Home),200,OK,Mixed Browse & API Users 1-11,text,true,,26370,119,10,10,http://127.0.0.1:8088/,226,0,1
+1796283985001,244,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,241,0,1
+1796283985047,217,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,34812,128,11,11,http://127.0.0.1:8088/api/tours,216,0,1
+1796283985065,237,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-2,text,true,,7590,165,11,11,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,237,0,1
+1796283985109,197,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,9784,126,11,11,http://127.0.0.1:8088/compare,195,0,1
+1796283985131,202,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,7590,165,11,11,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,201,0,0
+1796283985161,183,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,7590,165,11,11,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,183,0,1
+1796283985165,213,GET / (Home),200,OK,Mixed Browse & API Users 1-5,text,true,,26370,119,11,11,http://127.0.0.1:8088/,212,0,1
+1796283985178,234,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,34812,128,11,11,http://127.0.0.1:8088/api/tours,234,0,1
+1796283985193,236,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,26352,124,11,11,http://127.0.0.1:8088/tours,233,0,1
+1796283985224,232,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,26352,124,11,11,http://127.0.0.1:8088/tours,230,0,1
+1796283985245,247,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,34812,128,11,11,http://127.0.0.1:8088/api/tours,246,0,1
+1796283985247,259,GET / (Home),200,OK,Mixed Browse & API Users 1-12,text,true,,26370,119,12,12,http://127.0.0.1:8088/,256,0,1
+1796283985265,257,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,7590,165,12,12,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,257,0,0
+1796283985303,223,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-2,text,true,,9784,126,12,12,http://127.0.0.1:8088/compare,222,0,0
+1796283985307,235,GET / (Home),200,OK,Mixed Browse & API Users 1-8,text,true,,26370,119,11,11,http://127.0.0.1:8088/,233,0,1
+1796283985333,212,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,9784,126,11,11,http://127.0.0.1:8088/compare,211,0,0
+1796283985345,205,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,9784,126,11,11,http://127.0.0.1:8088/compare,202,0,0
+1796283985379,202,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,26352,124,11,11,http://127.0.0.1:8088/tours,200,0,1
+1796283985413,205,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,7590,165,11,11,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,204,0,1
+1796283985429,218,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,34812,128,11,11,http://127.0.0.1:8088/api/tours,217,0,1
+1796283985457,203,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,34812,128,11,11,http://127.0.0.1:8088/api/tours,203,0,1
+1796283985492,180,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,7590,165,11,11,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,179,0,1
+1796283985497,187,GET / (Home),200,OK,Mixed Browse & API Users 1-13,text,true,,26370,119,11,11,http://127.0.0.1:8088/,185,0,1
+1796283985507,189,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,26352,124,11,11,http://127.0.0.1:8088/tours,188,0,1
+1796283985523,177,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,9784,126,11,11,http://127.0.0.1:8088/compare,175,0,1
+1796283985543,198,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,26352,124,11,11,http://127.0.0.1:8088/tours,196,0,0
+1796283985545,227,GET / (Home),200,OK,Mixed Browse & API Users 1-4,text,true,,26370,119,12,12,http://127.0.0.1:8088/,224,0,1
+1796283985551,240,GET / (Home),200,OK,Mixed Browse & API Users 1-9,text,true,,26370,119,12,12,http://127.0.0.1:8088/,238,0,1
+1796283985582,257,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,34812,128,12,12,http://127.0.0.1:8088/api/tours,256,0,1
+1796283985618,226,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,9784,126,12,12,http://127.0.0.1:8088/compare,223,0,1
+1796283985648,216,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,7590,165,12,12,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,215,0,1
+1796283985661,233,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,7590,165,12,12,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,232,0,0
+1796283985672,232,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,9784,126,12,12,http://127.0.0.1:8088/compare,229,0,1
+1796283985684,256,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,26352,124,12,12,http://127.0.0.1:8088/tours,253,0,1
+1796283985697,257,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,34812,128,12,12,http://127.0.0.1:8088/api/tours,257,0,0
+1796283985700,286,GET / (Home),200,OK,Mixed Browse & API Users 1-6,text,true,,26370,119,12,12,http://127.0.0.1:8088/,285,0,1
+1796283985742,277,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,34812,128,13,13,http://127.0.0.1:8088/api/tours,277,0,1
+1796283985747,283,GET / (Home),200,OK,Mixed Browse & API Users 1-14,text,true,,26370,119,13,13,http://127.0.0.1:8088/,281,0,1
+1796283985773,271,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,26352,124,13,13,http://127.0.0.1:8088/tours,269,0,0
+1796283985791,288,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,26352,124,13,13,http://127.0.0.1:8088/tours,286,0,1
+1796283985839,274,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,7590,165,13,13,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,273,0,1
+1796283985845,294,GET / (Home),200,OK,Mixed Browse & API Users 1-10,text,true,,26370,119,13,13,http://127.0.0.1:8088/,293,0,1
+1796283985864,279,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,9784,126,13,13,http://127.0.0.1:8088/compare,277,0,1
+1796283985894,255,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,9784,126,13,13,http://127.0.0.1:8088/compare,253,0,1
+1796283985904,257,GET / (Home),200,OK,Mixed Browse & API Users 1-3,text,true,,26370,119,13,13,http://127.0.0.1:8088/,254,0,1
+1796283985941,247,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,34812,128,13,13,http://127.0.0.1:8088/api/tours,246,0,1
+1796283985955,264,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,7590,165,13,13,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,264,0,0
+1796283985986,247,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,26352,124,13,13,http://127.0.0.1:8088/tours,245,0,1
+1796283985996,270,GET / (Home),200,OK,Mixed Browse & API Users 1-15,text,true,,26370,119,14,14,http://127.0.0.1:8088/,269,0,1
+1796283986019,262,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,7590,165,14,14,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,262,0,1
+1796283986030,280,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,279,0,0
+1796283986044,280,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,34812,128,14,14,http://127.0.0.1:8088/api/tours,280,0,1
+1796283986080,278,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,34812,128,14,14,http://127.0.0.1:8088/api/tours,278,0,1
+1796283986113,249,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,9784,126,14,14,http://127.0.0.1:8088/compare,247,0,1
+1796283986139,248,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,238,0,1
+1796283986144,278,GET / (Home),200,OK,Mixed Browse & API Users 1-7,text,true,,26370,119,14,14,http://127.0.0.1:8088/,267,0,2
+1796283986150,301,GET / (Home),200,OK,Mixed Browse & API Users 1-11,text,true,,26370,119,14,14,http://127.0.0.1:8088/,298,0,0
+1796283986161,328,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,325,0,1
+1796283986188,320,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,319,0,0
+1796283986220,293,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,290,0,1
+1796283986234,296,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,296,0,0
+1796283986245,314,GET / (Home),200,OK,Mixed Browse & API Users 1-16,text,true,,26370,119,15,15,http://127.0.0.1:8088/,312,0,1
+1796283986266,322,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,321,0,1
+1796283986281,310,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,309,0,1
+1796283986311,307,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,306,0,2
+1796283986324,305,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,305,0,1
+1796283986358,307,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,307,0,1
+1796283986362,335,GET / (Home),200,OK,Mixed Browse & API Users 1-5,text,true,,26370,119,15,15,http://127.0.0.1:8088/,334,0,1
+1796283986388,339,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,339,0,0
+1796283986423,353,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,351,0,1
+1796283986452,352,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,350,0,1
+1796283986490,349,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,349,0,1
+1796283986496,377,GET / (Home),200,OK,Mixed Browse & API Users 1-17,text,true,,26370,119,16,16,http://127.0.0.1:8088/,371,0,2
+1796283986508,372,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,370,0,1
+1796283986513,400,GET / (Home),200,OK,Mixed Browse & API Users 1-12,text,true,,26370,119,16,16,http://127.0.0.1:8088/,399,0,1
+1796283986530,399,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,398,0,1
+1796283986559,389,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,386,0,1
+1796283986588,378,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,377,0,1
+1796283986591,402,GET / (Home),200,OK,Mixed Browse & API Users 1-8,text,true,,26370,119,16,16,http://127.0.0.1:8088/,399,0,1
+1796283986618,396,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,396,0,0
+1796283986630,389,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,388,0,0
+1796283986665,359,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,357,0,1
+1796283986697,360,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,358,0,1
+1796283986727,353,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,353,0,1
+1796283986745,354,GET / (Home),200,OK,Mixed Browse & API Users 1-18,text,true,,26370,119,17,17,http://127.0.0.1:8088/,352,0,0
+1796283986777,337,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,337,0,1
+1796283986804,326,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,325,0,1
+1796283986840,307,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-3,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,306,0,1
+1796283986874,292,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,290,0,3
+1796283986881,303,GET / (Home),200,OK,Mixed Browse & API Users 1-13,text,true,,26370,119,17,17,http://127.0.0.1:8088/,301,0,3
+1796283986914,307,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,305,0,1
+1796283986929,296,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,295,0,2
+1796283986948,302,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,34812,128,18,18,http://127.0.0.1:8088/api/tours,302,0,1
+1796283986966,319,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,7590,165,18,18,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,319,0,1
+1796283986993,322,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,26352,124,18,18,http://127.0.0.1:8088/tours,320,0,1
+1796283986996,350,GET / (Home),200,OK,Mixed Browse & API Users 1-19,text,true,,26370,119,18,18,http://127.0.0.1:8088/,349,0,1
+1796283987015,335,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,9784,126,18,18,http://127.0.0.1:8088/compare,333,0,2
+1796283987019,363,GET / (Home),200,OK,Mixed Browse & API Users 1-4,text,true,,26370,119,18,18,http://127.0.0.1:8088/,360,0,1
+1796283987025,392,GET / (Home),200,OK,Mixed Browse & API Users 1-9,text,true,,26370,119,18,18,http://127.0.0.1:8088/,390,0,2
+1796283987057,377,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,34812,128,18,18,http://127.0.0.1:8088/api/tours,376,0,3
+1796283987081,356,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,9784,126,18,18,http://127.0.0.1:8088/compare,354,0,0
+1796283987100,375,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,26352,124,18,18,http://127.0.0.1:8088/tours,373,0,1
+1796283987114,374,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,7590,165,18,18,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,374,0,1
+1796283987130,369,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,7590,165,18,18,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,368,0,2
+1796283987147,355,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-3,text,true,,9784,126,18,18,http://127.0.0.1:8088/compare,354,0,1
+1796283987167,365,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,365,0,1
+1796283987185,362,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,359,0,0
+1796283987221,341,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,340,0,2
+1796283987225,350,GET / (Home),200,OK,Mixed Browse & API Users 1-6,text,true,,26370,119,17,17,http://127.0.0.1:8088/,348,0,1
+1796283987246,343,GET / (Home),200,OK,Mixed Browse & API Users 1-20,text,true,,26370,119,17,17,http://127.0.0.1:8088/,341,0,0
+1796283987251,353,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,352,0,0
+1796283987286,320,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,319,0,1
+1796283987315,307,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,306,0,0
+1796283987346,289,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,287,0,1
+1796283987350,300,GET / (Home),200,OK,Mixed Browse & API Users 1-14,text,true,,26370,119,17,17,http://127.0.0.1:8088/,298,0,1
+1796283987383,283,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,282,0,1
+1796283987418,262,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,260,0,1
+1796283987434,286,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,286,0,1
+1796283987437,303,GET / (Home),200,OK,Mixed Browse & API Users 1-10,text,true,,26370,119,17,17,http://127.0.0.1:8088/,300,0,1
+1796283987476,290,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,289,0,1
+1796283987488,283,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,281,0,1
+1796283987499,278,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,275,0,1
+1796283987533,261,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,261,0,1
+1796283987547,282,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,282,0,1
+1796283987562,298,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,298,0,1
+1796283987575,298,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,296,0,1
+1796283987589,300,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,296,0,1
+1796283987604,291,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,288,0,1
+1796283987607,305,GET / (Home),200,OK,Mixed Browse & API Users 1-15,text,true,,26370,119,17,17,http://127.0.0.1:8088/,301,0,1
+1796283987622,306,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,306,0,1
+1796283987636,308,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,307,0,0
+1796283987651,309,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,305,0,1
+1796283987667,313,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,312,0,1
+1796283987680,314,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,314,0,1
+1796283987721,277,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,276,0,0
+1796283987740,296,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,295,0,2
+1796283987766,292,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,291,0,1
+1796283987771,305,GET / (Home),200,OK,Mixed Browse & API Users 1-7,text,true,,26370,119,17,17,http://127.0.0.1:8088/,301,0,1
+1796283987778,312,GET / (Home),200,OK,Mixed Browse & API Users 1-11,text,true,,26370,119,17,17,http://127.0.0.1:8088/,310,0,0
+1796283987794,300,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,299,0,1
+1796283987830,294,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,294,0,0
+1796283987860,268,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,267,0,1
+1796283987873,283,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,283,0,1
+1796283987889,298,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,298,0,1
+1796283987895,328,GET / (Home),200,OK,Mixed Browse & API Users 1-16,text,true,,26370,119,17,17,http://127.0.0.1:8088/,324,0,1
+1796283987912,348,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,347,0,2
+1796283987929,337,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,334,0,1
+1796283987944,347,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,346,0,1
+1796283987960,367,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,367,0,1
+1796283987980,371,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-4,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,371,0,1
+1796283987995,391,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,390,0,1
+1796283987998,406,GET / (Home),200,OK,Mixed Browse & API Users 1-5,text,true,,26370,119,17,17,http://127.0.0.1:8088/,403,0,1
+1796283988037,384,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,384,0,1
+1796283988058,370,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,368,0,1
+1796283988076,392,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,389,0,1
+1796283988090,421,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,418,0,1
+1796283988095,446,GET / (Home),200,OK,Mixed Browse & API Users 1-17,text,true,,26370,119,17,17,http://127.0.0.1:8088/,443,0,1
+1796283988124,421,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,420,0,1
+1796283988129,429,GET / (Home),200,OK,Mixed Browse & API Users 1-12,text,true,,26370,119,17,17,http://127.0.0.1:8088/,428,0,1
+1796283988156,430,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,429,0,1
+1796283988188,429,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,429,0,0
+1796283988224,408,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,26352,124,17,17,http://127.0.0.1:8088/tours,406,0,1
+1796283988261,386,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,34812,128,17,17,http://127.0.0.1:8088/api/tours,385,0,1
+1796283988266,416,GET / (Home),200,OK,Mixed Browse & API Users 1-8,text,true,,26370,119,17,17,http://127.0.0.1:8088/,413,0,0
+1796283988291,396,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,393,0,1
+1796283988327,380,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,7590,165,17,17,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,379,0,1
+1796283988352,361,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-4,text,true,,9784,126,17,17,http://127.0.0.1:8088/compare,358,0,1
+1796283988386,332,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,329,0,1
+1796283988405,353,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,351,0,1
+1796283988422,365,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,364,0,0
+1796283988428,390,GET / (Home),200,OK,Mixed Browse & API Users 1-18,text,true,,26370,119,16,16,http://127.0.0.1:8088/,388,0,0
+1796283988469,383,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,382,0,1
+1796283988511,353,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,353,0,2
+1796283988541,359,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,355,0,1
+1796283988545,393,GET / (Home),200,OK,Mixed Browse & API Users 1-13,text,true,,26370,119,16,16,http://127.0.0.1:8088/,390,0,1
+1796283988558,397,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,396,0,2
+1796283988586,373,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,371,0,1
+1796283988617,345,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,344,0,1
+1796283988633,355,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,355,0,1
+1796283988647,355,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,354,0,1
+1796283988682,335,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,334,0,1
+1796283988687,346,GET / (Home),200,OK,Mixed Browse & API Users 1-19,text,true,,26370,119,16,16,http://127.0.0.1:8088/,343,0,1
+1796283988708,330,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,328,0,1
+1796283988718,349,GET / (Home),200,OK,Mixed Browse & API Users 1-9,text,true,,26370,119,16,16,http://127.0.0.1:8088/,348,0,1
+1796283988758,346,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,346,0,1
+1796283988787,323,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,320,0,1
+1796283988818,311,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,308,0,1
+1796283988852,298,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,297,0,1
+1796283988864,302,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,302,0,1
+1796283988901,289,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,289,0,0
+1796283988939,270,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,267,0,0
+1796283988955,267,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,266,0,1
+1796283988959,294,GET / (Home),200,OK,Mixed Browse & API Users 1-6,text,true,,26370,119,16,16,http://127.0.0.1:8088/,292,0,1
+1796283988963,305,GET / (Home),200,OK,Mixed Browse & API Users 1-20,text,true,,26370,119,16,16,http://127.0.0.1:8088/,303,0,0
+1796283988989,297,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,296,0,1
+1796283989002,288,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,287,0,1
+1796283989017,319,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,317,0,1
+1796283989033,331,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,329,0,1
+1796283989039,355,GET / (Home),200,OK,Mixed Browse & API Users 1-14,text,true,,26370,119,16,16,http://127.0.0.1:8088/,352,0,0
+1796283989068,345,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,344,0,1
+1796283989105,371,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-5,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,370,0,0
+1796283989110,417,GET / (Home),200,OK,Mixed Browse & API Users 1-10,text,true,,26370,119,16,16,http://127.0.0.1:8088/,415,0,1
+1796283989129,444,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,442,0,1
+1796283989150,427,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,426,0,1
+1796283989167,417,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,415,0,0
+1796283989191,423,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,422,0,1
+1796283989210,421,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,421,0,1
+1796283989222,456,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,456,0,1
+1796283989253,470,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,461,0,1
+1796283989269,488,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,486,0,1
+1796283989286,476,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,473,0,2
+1796283989291,523,GET / (Home),200,OK,Mixed Browse & API Users 1-15,text,true,,26370,119,16,16,http://127.0.0.1:8088/,516,0,1
+1796283989336,530,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,7590,165,16,16,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,529,0,1
+1796283989365,520,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,520,0,2
+1796283989394,512,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,26352,124,16,16,http://127.0.0.1:8088/tours,509,0,2
+1796283989414,520,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,34812,128,16,16,http://127.0.0.1:8088/api/tours,520,0,1
+1796283989476,463,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-5,text,true,,9784,126,16,16,http://127.0.0.1:8088/compare,462,0,0
+1796283989527,458,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,454,0,1
+1796283989574,451,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,451,0,1
+1796283989578,486,GET / (Home),200,OK,Mixed Browse & API Users 1-7,text,true,,26370,119,15,15,http://127.0.0.1:8088/,482,0,2
+1796283989585,500,GET / (Home),200,OK,Mixed Browse & API Users 1-11,text,true,,26370,119,15,15,http://127.0.0.1:8088/,497,0,1
+1796283989614,475,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,474,0,1
+1796283989632,493,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,492,0,2
+1796283989679,451,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,448,0,0
+1796283989724,445,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,445,0,3
+1796283989758,427,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,427,0,0
+1796283989762,470,GET / (Home),200,OK,Mixed Browse & API Users 1-16,text,true,,26370,119,15,15,http://127.0.0.1:8088/,466,0,1
+1796283989815,461,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,457,0,4
+1796283989867,412,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,411,0,1
+1796283989886,434,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,433,0,1
+1796283989907,447,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,446,0,1
+1796283989934,459,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,459,0,2
+1796283989985,424,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,424,0,1
+1796283990028,385,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,384,0,1
+1796283990064,396,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,394,0,2
+1796283990085,411,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,408,0,0
+1796283990090,419,GET / (Home),200,OK,Mixed Browse & API Users 1-17,text,true,,26370,119,15,15,http://127.0.0.1:8088/,418,0,1
+1796283990125,389,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,387,0,1
+1796283990131,398,GET / (Home),200,OK,Mixed Browse & API Users 1-12,text,true,,26370,119,15,15,http://127.0.0.1:8088/,395,0,0
+1796283990170,406,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-6,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,405,0,0
+1796283990186,415,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,414,0,1
+1796283990233,386,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,384,0,2
+1796283990276,359,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,358,0,1
+1796283990279,371,GET / (Home),200,OK,Mixed Browse & API Users 1-8,text,true,,26370,119,15,15,http://127.0.0.1:8088/,368,0,2
+1796283990320,334,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,332,0,1
+1796283990355,314,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,313,0,2
+1796283990393,280,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,279,0,1
+1796283990409,279,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,7590,165,15,15,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,278,0,1
+1796283990413,292,GET / (Home),200,OK,Mixed Browse & API Users 1-18,text,true,,26370,119,15,15,http://127.0.0.1:8088/,288,0,1
+1796283990461,274,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,273,0,1
+1796283990496,286,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,34812,128,15,15,http://127.0.0.1:8088/api/tours,285,0,1
+1796283990510,289,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,287,0,1
+1796283990514,304,GET / (Home),200,OK,Mixed Browse & API Users 1-13,text,true,,26370,119,15,15,http://127.0.0.1:8088/,302,0,1
+1796283990529,330,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,26352,124,15,15,http://127.0.0.1:8088/tours,326,0,2
+1796283990576,289,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-6,text,true,,9784,126,15,15,http://127.0.0.1:8088/compare,286,0,2
+1796283990601,277,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,9784,126,14,14,http://127.0.0.1:8088/compare,273,0,2
+1796283990619,288,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,34812,128,14,14,http://127.0.0.1:8088/api/tours,287,0,2
+1796283990635,311,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,7590,165,14,14,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,310,0,1
+1796283990650,356,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,355,0,1
+1796283990655,406,GET / (Home),200,OK,Mixed Browse & API Users 1-19,text,true,,26370,119,14,14,http://127.0.0.1:8088/,404,0,1
+1796283990670,402,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,9784,126,14,14,http://127.0.0.1:8088/compare,397,0,1
+1796283990673,421,GET / (Home),200,OK,Mixed Browse & API Users 1-9,text,true,,26370,119,14,14,http://127.0.0.1:8088/,417,0,1
+1796283990688,414,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,9784,126,14,14,http://127.0.0.1:8088/compare,410,0,0
+1796283990705,416,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,413,0,1
+1796283990735,407,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-7,text,true,,7590,165,14,14,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,406,0,2
+1796283990782,374,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,7590,165,14,14,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,373,0,1
+1796283990799,371,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,34812,128,14,14,http://127.0.0.1:8088/api/tours,371,0,1
+1796283990818,371,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,369,0,1
+1796283990859,355,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,34812,128,14,14,http://127.0.0.1:8088/api/tours,354,0,1
+1796283990878,377,GET / (Home),200,OK,Mixed Browse & API Users 1-20,text,true,,26370,119,14,14,http://127.0.0.1:8088/,371,0,1
+1796283990907,412,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,7590,165,14,14,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,410,0,1
+1796283990946,392,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,9784,126,14,14,http://127.0.0.1:8088/compare,383,0,1
+1796283991007,356,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,34812,128,14,14,http://127.0.0.1:8088/api/tours,355,0,1
+1796283991061,322,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,319,0,3
+1796283991073,351,GET / (Home),200,OK,Mixed Browse & API Users 1-14,text,true,,26370,119,14,14,http://127.0.0.1:8088/,348,0,2
+1796283991095,349,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,26352,124,14,14,http://127.0.0.1:8088/tours,346,0,1
+1796283991102,363,GET / (Home),200,OK,Mixed Browse & API Users 1-10,text,true,,26370,119,14,14,http://127.0.0.1:8088/,358,0,1
+1796283991121,374,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,34812,128,14,14,http://127.0.0.1:8088/api/tours,373,0,1
+1796283991142,356,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-7,text,true,,9784,126,14,14,http://127.0.0.1:8088/compare,355,0,1
+1796283991156,347,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,9784,126,13,13,http://127.0.0.1:8088/compare,345,0,1
+1796283991171,349,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,7590,165,13,13,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,349,0,2
+1796283991190,368,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,34812,128,13,13,http://127.0.0.1:8088/api/tours,367,0,0
+1796283991214,598,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,7590,165,13,13,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,596,0,1
+1796283991256,667,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,26352,124,13,13,http://127.0.0.1:8088/tours,642,0,2
+1796283991320,613,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,9784,126,13,13,http://127.0.0.1:8088/compare,611,0,3
+1796283991339,613,GET / (Home),200,OK,Mixed Browse & API Users 1-15,text,true,,26370,119,13,13,http://127.0.0.1:8088/,611,0,3
+1796283991363,626,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-8,text,true,,7590,165,13,13,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,625,0,0
+1796283991383,663,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,34812,128,13,13,http://127.0.0.1:8088/api/tours,652,0,2
+1796283991424,674,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,26352,124,13,13,http://127.0.0.1:8088/tours,671,0,1
+1796283991444,700,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,34812,128,13,13,http://127.0.0.1:8088/api/tours,699,0,2
+1796283991465,724,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,26352,124,13,13,http://127.0.0.1:8088/tours,722,0,1
+1796283991495,752,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,7590,165,13,13,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,750,0,1
+1796283991503,782,GET / (Home),200,OK,Mixed Browse & API Users 1-11,text,true,,26370,119,13,13,http://127.0.0.1:8088/,781,0,1
+1796283991521,772,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,9784,126,13,13,http://127.0.0.1:8088/compare,769,0,1
+1796283991558,808,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,7590,165,13,13,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,807,0,1
+1796283991814,559,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,9784,126,13,13,http://127.0.0.1:8088/compare,557,0,1
+1796283991924,499,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,34812,128,13,13,http://127.0.0.1:8088/api/tours,499,0,2
+1796283991933,511,GET / (Home),200,OK,Mixed Browse & API Users 1-16,text,true,,26370,119,13,13,http://127.0.0.1:8088/,508,0,1
+1796283991953,508,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,26352,124,13,13,http://127.0.0.1:8088/tours,505,0,1
+1796283991989,478,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-8,text,true,,9784,126,13,13,http://127.0.0.1:8088/compare,476,0,1
+1796283992046,457,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,7590,165,12,12,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,457,0,1
+1796283992098,436,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,34812,128,12,12,http://127.0.0.1:8088/api/tours,436,0,4
+1796283992144,424,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-9,text,true,,7590,165,12,12,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,423,0,1
+1796283992190,396,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,34812,128,12,12,http://127.0.0.1:8088/api/tours,396,0,1
+1796283992248,343,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,9784,126,12,12,http://127.0.0.1:8088/compare,341,0,1
+1796283992286,327,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,26352,124,12,12,http://127.0.0.1:8088/tours,324,0,1
+1796283992293,340,GET / (Home),200,OK,Mixed Browse & API Users 1-17,text,true,,26370,119,12,12,http://127.0.0.1:8088/,336,0,2
+1796283992366,272,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,9784,126,12,12,http://127.0.0.1:8088/compare,270,0,1
+1796283992374,281,GET / (Home),200,OK,Mixed Browse & API Users 1-12,text,true,,26370,119,12,12,http://127.0.0.1:8088/,278,0,0
+1796283992424,246,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,7590,165,12,12,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,246,0,1
+1796283992444,260,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,26352,124,12,12,http://127.0.0.1:8088/tours,258,0,1
+1796283992462,277,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,34812,128,12,12,http://127.0.0.1:8088/api/tours,276,0,1
+1796283992504,239,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,9784,126,12,12,http://127.0.0.1:8088/compare,237,0,1
+1796283992535,247,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,7590,165,12,12,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,246,0,2
+1796283992568,219,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-9,text,true,,9784,126,12,12,http://127.0.0.1:8088/compare,217,0,1
+1796283992587,216,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-10,text,true,,7590,165,11,11,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,216,0,0
+1796283992596,222,GET / (Home),200,OK,Mixed Browse & API Users 1-18,text,true,,26370,119,11,11,http://127.0.0.1:8088/,220,0,1
+1796283992613,222,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,34812,128,11,11,http://127.0.0.1:8088/api/tours,221,0,1
+1796283992634,219,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,26352,124,11,11,http://127.0.0.1:8088/tours,215,0,1
+1796283992639,258,GET / (Home),200,OK,Mixed Browse & API Users 1-13,text,true,,26370,119,11,11,http://127.0.0.1:8088/,256,0,1
+1796283992655,256,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,26352,124,11,11,http://127.0.0.1:8088/tours,254,0,1
+1796283992671,243,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,9784,126,11,11,http://127.0.0.1:8088/compare,241,0,0
+1796283992704,225,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,34812,128,11,11,http://127.0.0.1:8088/api/tours,224,0,1
+1796283992739,229,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,7590,165,11,11,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,229,0,1
+1796283992743,255,GET / (Home),200,OK,Mixed Browse & API Users 1-19,text,true,,26370,119,11,11,http://127.0.0.1:8088/,253,0,1
+1796283992782,220,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,9784,126,11,11,http://127.0.0.1:8088/compare,218,0,1
+1796283992803,203,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-10,text,true,,9784,126,11,11,http://127.0.0.1:8088/compare,201,0,1
+1796283992818,212,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,209,0,1
+1796283992835,217,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-11,text,true,,7590,165,10,10,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,216,0,1
+1796283992853,215,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,34812,128,10,10,http://127.0.0.1:8088/api/tours,215,0,1
+1796283992899,212,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,209,0,0
+1796283992911,214,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,34812,128,10,10,http://127.0.0.1:8088/api/tours,214,0,1
+1796283992914,241,GET / (Home),200,OK,Mixed Browse & API Users 1-20,text,true,,26370,119,10,10,http://127.0.0.1:8088/,240,0,1
+1796283992929,242,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,7590,165,10,10,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,242,0,1
+1796283992968,209,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,9784,126,10,10,http://127.0.0.1:8088/compare,207,0,1
+1796283992998,219,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,26352,124,10,10,http://127.0.0.1:8088/tours,218,0,0
+1796283993002,251,GET / (Home),200,OK,Mixed Browse & API Users 1-14,text,true,,26370,119,10,10,http://127.0.0.1:8088/,249,0,1
+1796283993030,250,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,34812,128,10,10,http://127.0.0.1:8088/api/tours,249,0,2
+1796283993052,232,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-11,text,true,,9784,126,10,10,http://127.0.0.1:8088/compare,231,0,1
+1796283993068,231,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,7590,165,9,9,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,231,0,1
+1796283993111,206,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,34812,128,9,9,http://127.0.0.1:8088/api/tours,205,0,1
+1796283993125,207,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-12,text,true,,7590,165,9,9,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,206,0,1
+1796283993156,222,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,26352,124,9,9,http://127.0.0.1:8088/tours,220,0,0
+1796283993171,210,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,9784,126,9,9,http://127.0.0.1:8088/compare,209,0,1
+1796283993177,220,GET / (Home),200,OK,Mixed Browse & API Users 1-15,text,true,,26370,119,9,9,http://127.0.0.1:8088/,217,0,1
+1796283993218,198,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,34812,128,9,9,http://127.0.0.1:8088/api/tours,198,0,0
+1796283993253,195,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,26352,124,9,9,http://127.0.0.1:8088/tours,194,0,1
+1796283993280,198,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,7590,165,9,9,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,197,0,1
+1796283993300,182,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,9784,126,9,9,http://127.0.0.1:8088/compare,181,0,0
+1796283993317,180,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-13,text,true,,7590,165,9,9,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,180,0,0
+1796283993332,170,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-12,text,true,,9784,126,9,9,http://127.0.0.1:8088/compare,168,0,1
+1796283993378,165,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,34812,128,8,8,http://127.0.0.1:8088/api/tours,164,0,1
+1796283993381,176,GET / (Home),200,OK,Mixed Browse & API Users 1-16,text,true,,26370,119,8,8,http://127.0.0.1:8088/,175,0,1
+1796283993397,177,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,26352,124,8,8,http://127.0.0.1:8088/tours,174,0,1
+1796283993417,172,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,7590,165,8,8,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,171,0,0
+1796283993449,167,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,34812,128,8,8,http://127.0.0.1:8088/api/tours,166,0,1
+1796283993478,141,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,9784,126,8,8,http://127.0.0.1:8088/compare,140,0,1
+1796283993483,162,GET / (Home),200,OK,Mixed Browse & API Users 1-17,text,true,,26370,119,8,8,http://127.0.0.1:8088/,161,0,0
+1796283993498,151,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-13,text,true,,9784,126,8,8,http://127.0.0.1:8088/compare,149,0,1
+1796283993543,134,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,7590,165,7,7,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,133,0,1
+1796283993558,156,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,26352,124,7,7,http://127.0.0.1:8088/tours,154,0,0
+1796283993575,201,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,34812,128,7,7,http://127.0.0.1:8088/api/tours,200,0,0
+1796283993589,192,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,9784,126,7,7,http://127.0.0.1:8088/compare,190,0,1
+1796283993616,184,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-14,text,true,,7590,165,7,7,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,184,0,1
+1796283993619,201,GET / (Home),200,OK,Mixed Browse & API Users 1-18,text,true,,26370,119,7,7,http://127.0.0.1:8088/,198,0,1
+1796283993645,194,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,26352,124,7,7,http://127.0.0.1:8088/tours,190,0,1
+1796283993677,165,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,9784,126,7,7,http://127.0.0.1:8088/compare,164,0,1
+1796283993714,168,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,34812,128,7,7,http://127.0.0.1:8088/api/tours,168,0,1
+1796283993776,146,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-15,text,true,,7590,165,7,7,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,146,0,1
+1796283993782,172,GET / (Home),200,OK,Mixed Browse & API Users 1-19,text,true,,26370,119,7,7,http://127.0.0.1:8088/,170,0,0
+1796283993801,156,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-14,text,true,,9784,126,7,7,http://127.0.0.1:8088/compare,155,0,1
+1796283993820,153,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,26352,124,6,6,http://127.0.0.1:8088/tours,151,0,1
+1796283993839,183,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,34812,128,6,6,http://127.0.0.1:8088/api/tours,181,0,1
+1796283993842,216,GET / (Home),200,OK,Mixed Browse & API Users 1-20,text,true,,26370,119,6,6,http://127.0.0.1:8088/,213,0,1
+1796283993883,209,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-16,text,true,,7590,165,6,6,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,208,0,0
+1796283993923,179,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-15,text,true,,9784,126,6,6,http://127.0.0.1:8088/compare,174,0,1
+1796283993954,163,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,26352,124,5,5,http://127.0.0.1:8088/tours,159,0,1
+1796283993973,202,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,34812,128,5,5,http://127.0.0.1:8088/api/tours,201,0,1
+1796283994022,184,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-17,text,true,,7590,165,5,5,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,183,0,1
+1796283994058,209,GET /tours (Catalog HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,26352,124,5,5,http://127.0.0.1:8088/tours,207,0,1
+1796283994093,181,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-16,text,true,,9784,126,5,5,http://127.0.0.1:8088/compare,179,0,2
+1796283994117,175,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,34812,128,4,4,http://127.0.0.1:8088/api/tours,175,0,2
+1796283994176,152,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-18,text,true,,7590,165,4,4,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,152,0,0
+1796283994206,128,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-17,text,true,,9784,126,4,4,http://127.0.0.1:8088/compare,126,0,1
+1796283994267,110,GET /api/tours (Catalog JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,34812,128,3,3,http://127.0.0.1:8088/api/tours,110,0,1
+1796283994293,141,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-19,text,true,,7590,165,3,3,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,139,0,0
+1796283994329,109,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-18,text,true,,9784,126,3,3,http://127.0.0.1:8088/compare,107,0,1
+1796283994378,124,GET /api/tours/:id (Detail JSON),200,OK,Mixed Browse & API Users 1-20,text,true,,7590,165,2,2,http://127.0.0.1:8088/api/tours/c0000000-0000-4000-8000-000000000001,123,0,2
+1796283994434,75,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-19,text,true,,9784,126,2,2,http://127.0.0.1:8088/compare,73,0,1
+1796283994503,12,GET /compare (Compare HTML),200,OK,Mixed Browse & API Users 1-20,text,true,,9784,126,1,1,http://127.0.0.1:8088/compare,9,0,1

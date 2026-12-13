@@ -1,0 +1,10 @@
+--- a/src/app/controllers/TourDetailController.php
++++ b/src/app/controllers/TourDetailController.php
+@@ -69,7 +69,6 @@
+         }
+ 
+         $price = $tour['from_price_vnd'] === null ? null : (int) $tour['from_price_vnd'];
+-        $this->sections($tourId, $tour);
+ 
+         $this->json(true, '', [
+             'tour' => $tour + [

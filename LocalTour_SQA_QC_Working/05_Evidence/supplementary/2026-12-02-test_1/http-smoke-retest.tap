@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: Tour list renders the catalog
+ok 1 - Tour list renders the catalog
+  ---
+  duration_ms: 56.2493
+  type: 'test'
+  ...
+# Subtest: Seeded tour detail renders the tour heading
+ok 2 - Seeded tour detail renders the tour heading
+  ---
+  duration_ms: 32.8579
+  type: 'test'
+  ...
+# Subtest: Unknown tour returns 404
+ok 3 - Unknown tour returns 404
+  ---
+  duration_ms: 13.9931
+  type: 'test'
+  ...
+# Subtest: Guest is redirected from the admin dashboard
+ok 4 - Guest is redirected from the admin dashboard
+  ---
+  duration_ms: 9.5581
+  type: 'test'
+  ...
+# Subtest: QA admin can sign in and open the dashboard
+ok 5 - QA admin can sign in and open the dashboard
+  ---
+  duration_ms: 181.7255
+  type: 'test'
+  ...
+# Subtest: Customer registration, booking, hold, and duplicate submission
+ok 6 - Customer registration, booking, hold, and duplicate submission
+  ---
+  duration_ms: 178.2328
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 542.2612

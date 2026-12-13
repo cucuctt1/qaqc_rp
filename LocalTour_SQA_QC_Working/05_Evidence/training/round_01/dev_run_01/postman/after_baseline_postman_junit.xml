@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="LocalTour API QA Collection (Postman CLI Ready)" tests="10" time="0.239">
+  <testsuite name="GET /api/tours (Catalog List - FR-01)" id="0a3508f7-c767-4110-bcd9-9790ef1cc5ee" timestamp="2026-12-02T16:23:07.258Z" tests="3" failures="0" errors="0" time="0.054">
+    <testcase name="Status 200 OK" time="0.054" classname="GetApiToursCatalogListFr01"/>
+    <testcase name="JSON response with success=true" time="0.054" classname="GetApiToursCatalogListFr01"/>
+    <testcase name="Response time &lt; 3000ms (NFR-03)" time="0.054" classname="GetApiToursCatalogListFr01"/>
+  </testsuite>
+  <testsuite name="GET /api/tours?price_min=900000&amp;price_max=500000 (Invalid Filter 422 - FR-06)" id="f52a3706-2eec-4965-ae02-f6e5840ee0b8" timestamp="2026-12-02T16:23:07.258Z" tests="2" failures="0" errors="0" time="0.010">
+    <testcase name="Status 400 or 422 on invalid price range" time="0.010" classname="GetApiToursPriceMin900000AmpPriceMax500000InvalidFilter422Fr06"/>
+    <testcase name="JSON error payload has success=false" time="0.010" classname="GetApiToursPriceMin900000AmpPriceMax500000InvalidFilter422Fr06"/>
+  </testsuite>
+  <testsuite name="GET /api/destinations (FR-01)" id="444f4fb2-3263-4632-9c3b-120d0cb21b6d" timestamp="2026-12-02T16:23:07.258Z" tests="2" failures="0" errors="0" time="0.015">
+    <testcase name="Status 200 OK" time="0.015" classname="GetApiDestinationsFr01"/>
+    <testcase name="JSON contains data.destinations" time="0.015" classname="GetApiDestinationsFr01"/>
+  </testsuite>
+  <testsuite name="GET /api/categories (FR-01)" id="e958337e-b435-4e35-b08f-f941e2bbca72" timestamp="2026-12-02T16:23:07.258Z" tests="2" failures="0" errors="0" time="0.014">
+    <testcase name="Status 200 OK" time="0.014" classname="GetApiCategoriesFr01"/>
+    <testcase name="JSON contains data.categories" time="0.014" classname="GetApiCategoriesFr01"/>
+  </testsuite>
+  <testsuite name="GET /api/tours/{{tour_id}} (Tour Detail - FR-02)" id="d081c857-b3e4-4277-b05d-f226dc58c377" timestamp="2026-12-02T16:23:07.258Z" tests="2" failures="0" errors="0" time="0.068">
+    <testcase name="Status 200 or 404 (valid UUID lookup)" time="0.068" classname="GetApiToursTourIdTourDetailFr02"/>
+    <testcase name="Response is valid JSON" time="0.068" classname="GetApiToursTourIdTourDetailFr02"/>
+  </testsuite>
+  <testsuite name="GET /api/tours/invalid-uuid (400 Bad Request - NFR-06)" id="8854f200-21a4-4a22-b627-e0773f1d3673" timestamp="2026-12-02T16:23:07.258Z" tests="1" failures="0" errors="0" time="0.011">
+    <testcase name="Status 400 or 404 on malformed UUID" time="0.011" classname="GetApiToursInvalidUuid400BadRequestNfr06"/>
+  </testsuite>
+  <testsuite name="GET /api/compare?ids={{tour_id}} (422 &lt;2 tours - FR-15)" id="de6642b7-f5ef-41e6-bf51-69392cc53e1a" timestamp="2026-12-02T16:23:07.258Z" tests="1" failures="0" errors="0" time="0.007">
+    <testcase name="Status 400 or 422 when &lt;2 tours compared" time="0.007" classname="GetApiCompareIdsTourId422Lt2ToursFr15"/>
+  </testsuite>
+  <testsuite name="GET /api/tours/{{tour_id}}/comments (FR-34)" id="2a688b3d-8cd0-472c-a43e-a959e8075e2b" timestamp="2026-12-02T16:23:07.258Z" tests="2" failures="0" errors="0" time="0.017">
+    <testcase name="Status 200 or 404" time="0.017" classname="GetApiToursTourIdCommentsFr34"/>
+    <testcase name="Response is JSON" time="0.017" classname="GetApiToursTourIdCommentsFr34"/>
+  </testsuite>
+  <testsuite name="POST /api/tours/{{tour_id}}/like (No Auth -> 401 - NFR-04)" id="9ae69d4c-8300-4727-9292-982371f2627d" timestamp="2026-12-02T16:23:07.258Z" tests="1" failures="0" errors="0" time="0.009">
+    <testcase name="Unauthenticated POST rejected (401/403)" time="0.009" classname="PostApiToursTourIdLikeNoAuth401Nfr04"/>
+  </testsuite>
+  <testsuite name="GET /admin (Unauthenticated -> 303 Redirect or Login Page - NFR-04)" id="d81bda79-aeb6-4a50-aa34-4b8934d14f54" timestamp="2026-12-02T16:23:07.258Z" tests="1" failures="0" errors="0" time="0.034">
+    <testcase name="Unauthenticated /admin protected (302/303/401/403 or login redirect 200)" time="0.034" classname="GetAdminUnauthenticated303RedirectOrLoginPageNfr04"/>
+  </testsuite>
+</testsuites>

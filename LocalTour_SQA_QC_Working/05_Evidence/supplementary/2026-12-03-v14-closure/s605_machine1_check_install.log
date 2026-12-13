@@ -1,0 +1,39 @@
+Timestamp: 2026-12-03T14:47:20.9412178+07:00
+Machine: Machine #1 (Windows 11 Pro 24H2 x64, clean isolated temp directory)
+PHP: PHP 8.4.0 (cli) (built: Nov 21 2024 08:18:43) (NTS Visual C++ 2019 x64)
+MariaDB: C:\xampp\mysql\bin\mysql.exe  Ver 15.1 Distrib 10.4.32-MariaDB, for Win64 (AMD64), source revision c4143f909528e3fab0677a28631d10389354c491
+Target: LocalTour_Project (c2156e9 / upstream c3859d5)
+DB: db_localtour_s605 @ 127.0.0.1:3309 (42 SQL files imported)
+--- create_admin.php ---
+LocalTour – tài khoản quản trị
+LỖI       Tham số không hợp lệ: admin@localtour.test
+          Cách dùng (đứng ở thư mục src):
+            C:\xampp\php\php.exe scripts\create_admin.php --email=<email> [--generate] [--name="Tên"] [--database=ten_database]
+            --generate  tự sinh mật khẩu và in ra một lần; không có thì gõ mật khẩu (2 lần)
+--- check_install.php ---
+LocalTour – kiểm tra cài đặt (C:\Users\Minht\AppData\Local\Temp\s605_m1_074712\src)
+OK        PHP 8.4.0 (C:\Users\Minht\.config\herd-lite\bin\php.exe)
+OK        Extension PHP: pdo_mysql, mbstring, curl, openssl, json, fileinfo
+OK        Có file src\.env
+OK        APP_DEBUG=false
+CẢNH BÁO  APP_URL=http://127.0.0.1:8088: mọi link và ảnh dùng địa chỉ này. Link hoặc ảnh trỏ sai thì để trống APP_URL.
+CẢNH BÁO  VNPay sandbox chưa có VNPAY_TMN_CODE / VNPAY_HASH_SECRET (tùy chọn): trang thanh toán hiện "VNPay đang tạm ngưng".
+CẢNH BÁO  VietQR chưa có PAYMENT_BANK_ID / PAYMENT_ACCOUNT_NO hợp lệ (tùy chọn): trang thanh toán hiện "VietQR đang tạm ngưng".
+OK        Kết nối database db_localtour_s605 tại 127.0.0.1:3309 (tài khoản root), 10.4.32-MariaDB
+OK        Bảng mã database: utf8mb4_unicode_ci
+OK        Đủ 40 bảng của 42 file 01_schema.sql → 42_map_tours_NTK.sql
+OK        Đủ 184 procedure của 42 file 01_schema.sql → 42_map_tours_NTK.sql
+CẢNH BÁO  Chưa có tài khoản quản trị đăng nhập được (tài khoản mẫu không có mật khẩu). Tạo bằng:
+            C:\Users\Minht\.config\herd-lite\bin\php.exe scripts\create_admin.php --email=admin@localtour.test --generate
+OK        242 lịch khởi hành còn nhận khách
+OK        Ảnh tour: đủ file của 32 ảnh lưu trên máy
+OK        Ghi được thư mục log storage\logs
+OK        Ghi được thư mục ảnh tải lên public\assets\uploads\tours (hiện có 0 ảnh)
+OK        Ghi được thư mục phiên đăng nhập của PHP (C:\Users\Minht\AppData\Local\Temp)
+OK        Có public\index.php, public\router.php (php -S), .htaccess và public\.htaccess (Apache)
+          Chạy bằng PHP built-in server (đứng ở thư mục src):
+            C:\Users\Minht\.config\herd-lite\bin\php.exe -S 127.0.0.1:8080 -t public public/router.php
+            rồi mở http://127.0.0.1:8080
+          Thư mục không nằm trong htdocs của XAMPP: muốn chạy bằng Apache thì đặt thư mục dự án trong C:\xampp\htdocs.
+Kết quả: 14 OK, 4 cảnh báo, 0 lỗi.
+ExitCode: 0

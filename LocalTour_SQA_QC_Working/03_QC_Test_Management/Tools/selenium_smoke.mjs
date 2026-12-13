@@ -3,15 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const require = createRequire(import.meta.url);
-// Resolve selenium-webdriver from user's installed npm path or NODE_PATH
-let webdriver;
-try {
-  webdriver = require('selenium-webdriver');
-} catch {
-  webdriver = require('C:\\Users\\Minht\\node_modules\\selenium-webdriver');
-}
-const { Builder, By, until } = webdriver;
-const chrome = require('C:\\Users\\Minht\\node_modules\\selenium-webdriver\\chrome.js');
+const { Builder, By, until } = require('selenium-webdriver');
+const chrome = require('selenium-webdriver/chrome.js');
 
 const BASE_URL = (process.env.BASE_URL || 'http://127.0.0.1:8088').replace(/\/$/, '');
 const HEADLESS = process.env.HEADLESS !== 'false';

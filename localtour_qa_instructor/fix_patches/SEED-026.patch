@@ -1,0 +1,11 @@
+--- a/src/app/controllers/TourListController.php
++++ b/src/app/controllers/TourListController.php
+@@ -166,8 +166,6 @@
+     /** GET /api/categories */
+     public function apiCategories(): void
+     {
+-        $this->tours->destinations();
+-        $this->tours->categories();
+         $categories = array_map([$this, 'presentCategory'], $this->tours->categories());
+ 
+         $this->json(true, '', ['categories' => $categories]);

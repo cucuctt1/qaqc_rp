@@ -1,0 +1,122 @@
+TAP version 13
+# Subtest: Batch TC-31/32/34/35: likes, personal saves and comment moderation
+    # Subtest: TC-31: setting the same like twice is idempotent and count resets after removal
+    ok 1 - TC-31: setting the same like twice is idempotent and count resets after removal
+      ---
+      duration_ms: 80.0832
+      type: 'test'
+      ...
+    # Subtest: TC-32: saved tours are visible only in the owner list and can be removed
+    ok 2 - TC-32: saved tours are visible only in the owner list and can be removed
+      ---
+      duration_ms: 116.5176
+      type: 'test'
+      ...
+    # Subtest: TC-34: comment length, rate limit, ownership and totals
+    ok 3 - TC-34: comment length, rate limit, ownership and totals
+      ---
+      duration_ms: 270.7441
+      type: 'test'
+      ...
+    # Subtest: TC-35: admin hide/show requires a reason and updates public count and audit
+    ok 4 - TC-35: admin hide/show requires a reason and updates public count and audit
+      ---
+      duration_ms: 154.464
+      type: 'test'
+      ...
+    1..4
+ok 1 - Batch TC-31/32/34/35: likes, personal saves and comment moderation
+  ---
+  duration_ms: 986.4677
+  type: 'test'
+  ...
+# Subtest: Batch TC-36/37: customer rating and administrator moderation lifecycle
+    # Subtest: TC-36: validates boundaries and eligibility, and edits one pending review
+    ok 1 - TC-36: validates boundaries and eligibility, and edits one pending review
+      ---
+      duration_ms: 506.1067
+      type: 'test'
+      ...
+    # Subtest: TC-37: rejects with a reason, requires resubmission, approves and removes
+    ok 2 - TC-37: rejects with a reason, requires resubmission, approves and removes
+      ---
+      duration_ms: 348.6075
+      type: 'test'
+      ...
+    1..2
+ok 2 - Batch TC-36/37: customer rating and administrator moderation lifecycle
+  ---
+  duration_ms: 1285.2785
+  type: 'test'
+  ...
+# Subtest: Batch TC-01/02/30/39: public catalog, tour detail, advanced filters and help pages
+    # Subtest: TC-01: public catalog matches eligible tour records and their summaries
+    ok 1 - TC-01: public catalog matches eligible tour records and their summaries
+      ---
+      duration_ms: 58.7706
+      type: 'test'
+      ...
+    # Subtest: TC-02: detail matches the selected tour and omits unavailable optional data
+    ok 2 - TC-02: detail matches the selected tour and omits unavailable optional data
+      ---
+      duration_ms: 81.659
+      type: 'test'
+      ...
+    # Subtest: TC-30: date, price, duration and language filters apply and invalid ranges are rejected
+    ok 3 - TC-30: date, price, duration and language filters apply and invalid ranges are rejected
+      ---
+      duration_ms: 97.1672
+      type: 'test'
+      ...
+    # Subtest: TC-39: help and terms are public and render the operating information
+    ok 4 - TC-39: help and terms are public and render the operating information
+      ---
+      duration_ms: 49.6468
+      type: 'test'
+      ...
+    1..4
+ok 3 - Batch TC-01/02/30/39: public catalog, tour detail, advanced filters and help pages
+  ---
+  duration_ms: 320.261
+  type: 'test'
+  ...
+# Subtest: Batch TC-17/18/19/20: admin dashboard totals and date filters reconcile to MariaDB
+    # Subtest: TC-17: customer total and active/locked counts exclude non-customers
+    ok 1 - TC-17: customer total and active/locked counts exclude non-customers
+      ---
+      duration_ms: 43.6375
+      type: 'test'
+      ...
+    # Subtest: TC-18: tour counts by state match eligible main/revision counts
+    ok 2 - TC-18: tour counts by state match eligible main/revision counts
+      ---
+      duration_ms: 29.084
+      type: 'test'
+      ...
+    # Subtest: TC-19: all six order statuses and date-filtered day/month/year totals match
+    ok 3 - TC-19: all six order statuses and date-filtered day/month/year totals match
+      ---
+      duration_ms: 89.7663
+      type: 'test'
+      ...
+    # Subtest: TC-20: revenue is paid gross less completed refunds grouped by payment day
+    ok 4 - TC-20: revenue is paid gross less completed refunds grouped by payment day
+      ---
+      duration_ms: 27.0632
+      type: 'test'
+      ...
+    1..4
+ok 4 - Batch TC-17/18/19/20: admin dashboard totals and date filters reconcile to MariaDB
+  ---
+  duration_ms: 329.2841
+  type: 'test'
+  ...
+1..4
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2994.5493

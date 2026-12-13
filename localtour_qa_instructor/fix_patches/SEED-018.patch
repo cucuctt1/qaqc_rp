@@ -1,0 +1,11 @@
+--- a/src/public/assets/js/booking.js
++++ b/src/public/assets/js/booking.js
+@@ -124,7 +124,7 @@
+ 
+         function maxGuests(schedule) {
+             var remaining = toInt(schedule && schedule.remaining);
+-            return Math.max(1, remaining > 1 ? Math.min(maxGroup, remaining) - 1 : maxGroup);
++            return Math.max(1, remaining > 0 ? Math.min(maxGroup, remaining) : maxGroup);
+         }
+ 
+         function totalGuests(exceptRow) {

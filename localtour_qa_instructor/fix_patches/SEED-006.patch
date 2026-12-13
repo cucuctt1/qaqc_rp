@@ -1,0 +1,11 @@
+--- a/src/app/controllers/BookingController.php
++++ b/src/app/controllers/BookingController.php
+@@ -357,7 +357,7 @@
+             'kind' => (string) $extra['kind'],
+             'name' => (string) $extra['name'],
+             'price' => $price,
+-            'perPerson' => in_array($unit, self::PER_PERSON_UNITS, true),
++            'perPerson' => in_array(mb_strtolower($unit), self::PER_PERSON_UNITS, true),
+             'priceText' => $price === null ? 'Chưa có giá, chưa chọn được' : format_vnd($price) . ($unit !== '' ? ' / ' . $unit : ' / nhóm'),
+             'conditions' => trim((string) ($extra['conditions'] ?? '')),
+         ];

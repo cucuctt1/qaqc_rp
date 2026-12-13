@@ -1,0 +1,23 @@
+--- a/src/app/controllers/AdminTourController.php
++++ b/src/app/controllers/AdminTourController.php
+@@ -58,20 +58,6 @@
+             'success' => $this->flash(self::MESSAGES),
+             'pageStyles' => ['css/admin.css'],
+         ]);
+-    }
+-
+-    private function statusBadgeText(string $status): string
+-    {
+-        if ($status === 'pending') {
+-            return 'Trạng thái xử lý nội bộ';
+-        }
+-        if ($status === 'approved') {
+-            return 'Trạng thái xử lý nội bộ';
+-        }
+-        if ($status === 'rejected') {
+-            return 'Trạng thái xử lý nội bộ';
+-        }
+-        return 'Trạng thái xử lý nội bộ';
+     }
+ 
+     /** GET /admin/tours/{id} */

@@ -1,0 +1,69 @@
+{
+  "executedAt": "2026-12-03T07:46:36.129Z",
+  "workload": "20 threads x 5 loops x 5 endpoints (500 samples), ramp-up 5s",
+  "target": "http://127.0.0.1:8088 (LocalTour_Project baseline on isolated MariaDB 3309)",
+  "durationSec": 11.88,
+  "throughputRps": 42.09,
+  "overall": {
+    "samples": 500,
+    "errors": 0,
+    "errorPct": 0,
+    "avgMs": 280.15,
+    "p50Ms": 278,
+    "p95Ms": 486,
+    "p99Ms": 700,
+    "maxMs": 808
+  },
+  "byEndpoint": {
+    "GET / (Home)": {
+      "samples": 100,
+      "errors": 0,
+      "errorPct": 0,
+      "avgMs": 282.69,
+      "p50Ms": 286,
+      "p95Ms": 486,
+      "p99Ms": 613,
+      "maxMs": 782
+    },
+    "GET /tours (Catalog HTML)": {
+      "samples": 100,
+      "errors": 0,
+      "errorPct": 0,
+      "avgMs": 280.52,
+      "p50Ms": 271,
+      "p95Ms": 488,
+      "p99Ms": 674,
+      "maxMs": 724
+    },
+    "GET /api/tours (Catalog JSON)": {
+      "samples": 100,
+      "errors": 0,
+      "errorPct": 0,
+      "avgMs": 278.28,
+      "p50Ms": 278,
+      "p95Ms": 447,
+      "p99Ms": 663,
+      "maxMs": 700
+    },
+    "GET /api/tours/:id (Detail JSON)": {
+      "samples": 100,
+      "errors": 0,
+      "errorPct": 0,
+      "avgMs": 288.69,
+      "p50Ms": 274,
+      "p95Ms": 493,
+      "p99Ms": 752,
+      "maxMs": 808
+    },
+    "GET /compare (Compare HTML)": {
+      "samples": 100,
+      "errors": 0,
+      "errorPct": 0,
+      "avgMs": 270.57,
+      "p50Ms": 272,
+      "p95Ms": 475,
+      "p99Ms": 613,
+      "maxMs": 772
+    }
+  }
+}

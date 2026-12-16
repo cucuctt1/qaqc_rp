@@ -1,0 +1,43 @@
+{
+  "component": {
+    "key": "localtour-rc2-v5",
+    "name": "LocalTour RC-2 V5",
+    "qualifier": "TRK",
+    "measures": [
+      {
+        "metric": "lines_to_cover",
+        "value": "5123"
+      },
+      {
+        "metric": "new_lines",
+        "period": {
+          "index": 1,
+          "value": "3"
+        }
+      },
+      {
+        "metric": "new_coverage",
+        "period": {
+          "index": 1,
+          "value": "0.0",
+          "bestValue": false
+        }
+      },
+      {
+        "metric": "new_uncovered_lines",
+        "period": {
+          "index": 1,
+          "value": "2",
+          "bestValue": false
+        }
+      },
+      {
+        "metric": "new_lines_to_cover",
+        "period": {
+          "index": 1,
+          "value": "2"
+        }
+      }
+    ]
+  }
+}

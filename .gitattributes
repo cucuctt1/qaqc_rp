@@ -1,0 +1,3 @@
+# Preserve the exact bytes used by the SHA-256 manifests and release ZIPs.
+/V7/** -text
+"/Change Log/Archive V1-V6/**" -text

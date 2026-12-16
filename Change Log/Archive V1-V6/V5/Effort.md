@@ -1,0 +1,20 @@
+# Đối chiếu giờ Sprint 4 · 17/12/2026
+
+[Kế hoạch](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/Tu%E1%BA%A7n%203/Sprint%204.docx) ghi việc 28–35, [WBS](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/Excel_qu%E1%BA%A3n%20l%C3%AD/WPS%20%2B%20WPS%20TRACKER%20%2B%20EFFORT%20LOG%20%28LOCAL_TOUR%29.xlsx) ghi nhóm 4.6, [tổng kết](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/Tu%E1%BA%A7n%204/B%C3%A1o%20c%C3%A1o%20Sprint%204%20-%20Nh%C3%B3m%201.docx) ghi nhóm 4.7. Bảng 4 dòng 7 trong tổng kết xác nhận 8/8 việc ở cấp nhóm. Chưa có bảng chuyển mã được duyệt. Dòng 35 dùng 4.6.4.1 trong kế hoạch và 4.6.4 trong WBS.
+
+|Dòng WBS|Mã|Công việc|Người theo kế hoạch|Giờ dự toán|Giờ xác nhận|Bằng chứng và ngày ký|
+|---|---|---|---|---:|---|---|
+|68|4.6.1.1|Soạn test case tài khoản và Booking|Hải, Thành|1.5| | |
+|69|4.6.1.2|Soạn test case bảo mật và thanh toán|Hải, Thành|1.0| | |
+|70|4.6.1.3|Review test case lỗi và dữ liệu biên|Hải, Thành|1.0| | |
+|71|4.6.2.1|Kiểm thử kỹ thuật tích hợp và ghi lỗi|Phong, Thức, Khôi|1.5| | |
+|72|4.6.2.2|Sửa lỗi kỹ thuật ưu tiên cao|Phong, Thức, Khôi|1.5| | |
+|73|4.6.3.1|QA/QC thực thi và ghi Defect Log|Hải, Thành|1.5| | |
+|74|4.6.3.2|Retest lỗi blocker/critical và báo cáo|Hải, Thành|1.5| | |
+|75|4.6.4|Demo end-to-end, Sprint Review và Retro|Hải, Thành|1.5| | |
+
+## Bằng chứng đối chiếu
+
+Báo cáo Sprint 4 ghi thử sớm 02/11, 42/42 ca đạt và demo ngày 04/11. Hồ sơ ghi hai lỗi nhẹ DEF-10 và DEF-11. [Commit 027ea78](https://github.com/kannar04/LocalTour_Project/commit/027ea78) ngày 03/11 sửa ba tệp giao diện. Ngày commit khác ngày kiểm lại ghi trong báo cáo. Chưa quy hai lỗi nhẹ cho dòng sửa lỗi ưu tiên cao. Không suy ra số giờ từ commit.
+
+PM đối chiếu người thực hiện, ngày, thời lượng và nguồn ghi giờ trước khi ký. Kiểm tra trùng với công việc đang có trong Effort Log. Nếu chưa đủ bằng chứng, giữ kế hoạch 190 giờ, sổ 179 và 191,2 giờ. Tổng 202,2 giờ chỉ khớp khi giả định thêm 11 giờ đúng dự toán. Không cộng dự toán vào CoQ thực tế.

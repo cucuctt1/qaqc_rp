@@ -1,0 +1,107 @@
+[
+  [
+    "SEL-01",
+    "Home renders",
+    "PASS"
+  ],
+  [
+    "SEL-02",
+    "Catalog title",
+    "PASS"
+  ],
+  [
+    "SEL-03",
+    "Login password field",
+    "PASS"
+  ],
+  [
+    "SEL-04",
+    "Guest admin redirects to login",
+    "PASS"
+  ],
+  [
+    "UAT-02",
+    "Detail itinerary and departure",
+    "PASS"
+  ],
+  [
+    "UAT-39",
+    "Host login has no self registration link",
+    "PASS"
+  ],
+  [
+    "UAT-64",
+    "Help and terms pages",
+    "PASS"
+  ],
+  [
+    "UAT-08",
+    "Login and return to selected tour",
+    "PASS"
+  ],
+  [
+    "UAT-63",
+    "Address limit and associated label",
+    "PASS"
+  ],
+  [
+    "UAT-12",
+    "Order list for new customer",
+    "PASS"
+  ],
+  [
+    "UAT-56",
+    "Like then unlike",
+    "PASS"
+  ],
+  [
+    "UAT-57",
+    "Save, find in list, remove",
+    "PASS"
+  ],
+  [
+    "ADM",
+    "Admin login with disposable fixture",
+    "PASS"
+  ],
+  [
+    "UAT-31",
+    "Admin view only /admin/providers",
+    "PASS"
+  ],
+  [
+    "UAT-34",
+    "Admin view only /admin/tours",
+    "PASS"
+  ],
+  [
+    "UAT-35",
+    "Admin view only /admin/",
+    "PASS"
+  ],
+  [
+    "UAT-36",
+    "Admin view only /admin/bookings",
+    "PASS"
+  ],
+  [
+    "UAT-37",
+    "Admin view only /admin/revenue",
+    "PASS"
+  ],
+  [
+    "UAT-38",
+    "Admin view only /admin/providers/new",
+    "PASS"
+  ],
+  [
+    "UAT-60",
+    "Admin view only /admin/comments",
+    "PASS"
+  ],
+  [
+    "UAT-62",
+    "Admin view only /admin/reviews",
+    "PASS"
+  ]
+]

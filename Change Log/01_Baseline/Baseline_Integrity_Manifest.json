@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-12-16T22:33:08.588327",
+  "working_directory": "D:\\dan\\qaqc\\rp",
+  "filename_note": "Original report on disk is named 'Nhóm03.docx' (corresponding to 'nhóm 3.docx' in the task prompt). Original file is strictly preserved untouched; revised clone will be named 'nhóm 3 - Revised.docx'.",
+  "originals": {
+    "Nhóm03.docx": {
+      "path": "D:\\dan\\qaqc\\rp\\Nhóm03.docx",
+      "size_bytes": 3649006,
+      "sha256": "c508af636b23cb07f54e48aab3ecdb40a912fa6a2351012a2b05df2f5dfcf967"
+    },
+    "feedback qaqc.docx": {
+      "path": "D:\\dan\\qaqc\\rp\\feedback qaqc.docx",
+      "size_bytes": 22246,
+      "sha256": "2bc6383d2c50fe2c06e99b12608b69052e367c1ae7ac7427a4c1577b87b7b9d8"
+    }
+  }
+}

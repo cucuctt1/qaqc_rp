@@ -1,5 +1,24 @@
 # Hồ sơ Đóng các Hạng mục Kỹ thuật tồn đọng từ Handoff v1.4 (Ngày 03/12/2026)
 
+## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
+
+Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
+
+**PCG • 19/11.** Giữ kết quả độc lập của 64 ca gồm 28 đạt, 32 một phần, 2 không đạt và 2 bị chặn. Không thể tổ chức thêm UAT trong đồ án. QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở.  
+Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 62 và Phụ lục B.
+
+**Hồi quy nội bộ.** Regression.html đối chiếu 36 mã chưa đạt trọn vẹn. Có 25 ca một phần thiếu ghi chú chi tiết. Điểm thử đề nghị và log nội bộ không thay thế xác nhận của PCG.  
+Nguồn trong gói LocalTour V7, Regression.html và Audit.md, FB-002.
+
+**Thanh toán.** TC-11 và TC-28 có lượt CSDL trong Evidence/RC2.txt và lượt HTTP mang nhãn TC11_HTTP, TC28_HTTP trong Evidence/Run6/modules/payout.log. Không tính lặp các phép kiểm hỗ trợ. Thanh toán mô phỏng.  
+Nguồn trong gói LocalTour V7, Dashboard.html, mục Thực thi.
+
+**Tải cục bộ.** JMeter 5.6.3 ghi 500/500 mẫu HTTP 200 với 20 người dùng ảo, 5 vòng, 5 tuyến. Trung bình 218,19 ms, p95 357 ms, tối đa 424 ms. Tốc độ 51,04 yêu cầu/giây theo khoảng 9,796 giây. Chưa đo lại trên hosting.  
+Nguồn trong gói LocalTour V7, Bảng 4.16, tr. 59 và Evidence/Run6/load.jtl.
+
+---
+
+
 - **Ngày thực hiện:** `2026-12-03` (UTC+7)
 - **Nhánh / Commit căn cứ:** `test_1` @ `b41e86e` (sau [Handoff v1.5](../../HANDOFF_LocalTour_SQA_QC_v1.5.md) và [Handoff v1.4](../../HANDOFF_LocalTour_SQA_QC_v1.4.md))
 - **Nguyên tắc bảo toàn:** Không sửa mã nguồn gốc (`LocalTour_Project`, `localtour_project_legacy`, `localtour_project_recovery`), không chạm MySQL cổng `3308`, không chụp screenshot tự động (`screenshotsCaptured = 0`), không giả lập các hạng mục cần con người/bên ngoài.

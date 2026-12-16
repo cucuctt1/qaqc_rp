@@ -1,5 +1,30 @@
 # BÁO CÁO ĐÁNH GIÁ CHẤT LƯỢNG SẢN PHẨM (QUALITY EVALUATION REPORT)
 
+## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
+
+Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
+
+**Truy vết.** Đã liên kết 36/36 FR, 39/39 US và 10/10 NFR ở mức thiết kế. Tách 49 ca nền và 20 ca bổ sung. API-10 đối chiếu FR-14 và TC-08, giữ nhãn FR-05 trong collection gốc.  
+Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 61 và Bảng 4.16, tr. 59.
+
+**PCG • 19/11.** Giữ kết quả độc lập của 64 ca gồm 28 đạt, 32 một phần, 2 không đạt và 2 bị chặn. Không thể tổ chức thêm UAT trong đồ án. QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở.  
+Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 62 và Phụ lục B.
+
+**Bảo mật.** Rà soát tĩnh ghi nhận 78/78 POST có CSRF, không phát hiện SQL trực tiếp hoặc bí mật hardcode trong phạm vi rà soát. Chưa có kiểm thử xâm nhập động toàn diện.  
+Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 62.
+
+**Tải cục bộ.** JMeter 5.6.3 ghi 500/500 mẫu HTTP 200 với 20 người dùng ảo, 5 vòng, 5 tuyến. Trung bình 218,19 ms, p95 357 ms, tối đa 424 ms. Tốc độ 51,04 yêu cầu/giây theo khoảng 9,796 giây. Chưa đo lại trên hosting.  
+Nguồn trong gói LocalTour V7, Bảng 4.16, tr. 59 và Evidence/Run6/load.jtl.
+
+**SonarQube.** Cấu hình 11 ngưỡng. RC-1 đạt 2/6 điều kiện trả về, RC-2 đạt 9/9. Độ phủ toàn dự án là 413/5.433 dòng (7,6%). Chỉ có 2/2 dòng mới cần đo. CAPA-04 còn mở cho mở rộng kiểm thử và tích hợp CI.  
+Nguồn trong gói LocalTour V7, Bảng 4.15, tr. 58 và Evidence/RC2/gate.json.
+
+**Sprint 4.** Tám việc có tổng dự toán 11 giờ, chưa có giờ xác nhận. Giữ 190 giờ kế hoạch WBS, 179 giờ kế hoạch và 191,2 giờ ghi thực hiện trong Effort Log. 202,2 giờ là giả định. Không cộng 11 giờ vào CoQ thực tế.  
+Nguồn trong gói LocalTour V7, Bảng 5.3–5.4, tr. 63 và Effort.md.
+
+---
+
+
 | Thuộc tính | Giá trị |
 | --- | --- |
 | Sản phẩm đánh giá | LocalTour (Sprint 6 / CR2, baseline `c3859d5` / `c2156e9`, hồ sơ đối soát `test_1` @ `b41e86e`, bản Recovery `5fb5ba6`) |

@@ -1,5 +1,18 @@
 # BÁO CÁO CÀI ĐẶT & TƯƠNG THÍCH (INSTALLATION & COMPATIBILITY REPORT)
 
+## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
+
+Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
+
+**Cài đặt.** Máy 2 và Máy 3 đã đủ B01–B19, mỗi máy có 18 bước đạt và 1 bước tùy chọn bỏ qua. QO-06 đạt tối thiểu. Máy 1 còn thiếu biên bản từng bước, tiếp tục theo dõi CAPA-03.  
+Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 62 và tr. 68.
+
+**Kiểm thử tích hợp.** Newman đạt 15/15 yêu cầu và 29/29 xác nhận. Selenium trên Edge 159 đạt 21 bước. Các phép thử dùng PHP 8.2.12 và MariaDB 10.4.32 tạm trên máy cục bộ. Không cộng số bước vào số ca UAT.  
+Nguồn trong gói LocalTour V7, Bảng 4.16, tr. 59 và Evidence/Run6.
+
+---
+
+
 ## 1. Đối chiếu hồ sơ lịch sử (OBS-08)
 - `docs/sprint6/02-huong-dan-cai-dat.md` và các script `src/scripts/install_database.php`, `create_admin.php`, `check_install.php` khớp với kiến trúc thực tế (42 script SQL, 40 bảng, 184 procedure).
 - Ngày 20/11/2026, chạy `src/scripts/check_install.php` trên trang demo cho kết quả: **17 mục OK, 1 cảnh báo về `APP_URL`, 0 lỗi**.

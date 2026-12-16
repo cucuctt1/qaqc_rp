@@ -1,5 +1,18 @@
 # Phiếu quan sát kiểm thử khả dụng TC-40
 
+## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
+
+Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
+
+**TC-40 • NFR-01.** Nguồn quan sát là phiên UAT 19/11. Việc dùng lại ghi chép ngày 03/12 không tạo thêm người tham gia hay một phiên thử mới. Không suy ra kết quả khả dụng từ các bước Selenium.  
+Nguồn trong gói LocalTour V7, TC40_Observation_Sheet.md và Phụ lục B.
+
+**PCG • 19/11.** Giữ kết quả độc lập của 64 ca gồm 28 đạt, 32 một phần, 2 không đạt và 2 bị chặn. Không thể tổ chức thêm UAT trong đồ án. QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở.  
+Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 62 và Phụ lục B.
+
+---
+
+
 Ca đánh giá NFR-01 của LocalTour. Người dùng mục tiêu thực hiện các tác vụ trên bản chạy do QA chuẩn bị. Dùng tài khoản và dữ liệu tổng hợp. Ghi nhận nơi người dùng tìm thấy thông tin, điểm vướng và mức hỗ trợ cần thiết.
 
 **Lượt ghi nhận: phiên UAT độc lập của nhóm PCG ngày 19/11/2026.** Từ ngày 03/12/2026, phiên này được dùng làm lượt quan sát người dùng mục tiêu cho TC-40, thay cho một phiên quan sát riêng (cập nhật của Khôi, [Handoff v1.9](../../HANDOFF_LocalTour_SQA_QC_v1.9.md)). Dữ liệu dưới đây lấy từ báo cáo UAT do PCG viết (gửi ngày 20/11) và [đối soát UAT](../03_QC_Test_Management/UAT_Reconciliation.xlsx).

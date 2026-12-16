@@ -1,5 +1,27 @@
 # KẾ HOẠCH ĐẢM BẢO CHẤT LƯỢNG PHẦN MỀM (SQA PLAN) — LOCALTOUR
 
+## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
+
+Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
+
+**Trách nhiệm.** PM theo dõi phê duyệt và cấu hình. Dev xử lý lỗi. QA/QC đối chiếu bằng chứng và phạm vi kiểm thử. PCG là bên nghiệm thu độc lập. Kế hoạch lập hồi tố không chứng minh đã vận hành từ đầu Sprint.  
+Nguồn trong gói LocalTour V7, Audit.md, FB-001 và FB-007.2.
+
+**Quản lý cấu hình.** RC-1 c54de06 là mốc so sánh. RC-2 ddfab9f gồm ba commit sau RC-1, lưu trong Evidence/RC2.bundle. Chưa đủ hồ sơ phê duyệt yêu cầu thay đổi CR2. NC-01 chưa thể đóng.  
+Nguồn trong gói LocalTour V7, Bảng 3.8, tr. 35 và README.md.
+
+**SonarQube.** Cấu hình 11 ngưỡng. RC-1 đạt 2/6 điều kiện trả về, RC-2 đạt 9/9. Độ phủ toàn dự án là 413/5.433 dòng (7,6%). Chỉ có 2/2 dòng mới cần đo. CAPA-04 còn mở cho mở rộng kiểm thử và tích hợp CI.  
+Nguồn trong gói LocalTour V7, Bảng 4.15, tr. 58 và Evidence/RC2/gate.json.
+
+**PCG • 19/11.** Giữ kết quả độc lập của 64 ca gồm 28 đạt, 32 một phần, 2 không đạt và 2 bị chặn. Không thể tổ chức thêm UAT trong đồ án. QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở.  
+Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 62 và Phụ lục B.
+
+**Sprint 4.** Tám việc có tổng dự toán 11 giờ, chưa có giờ xác nhận. Giữ 190 giờ kế hoạch WBS, 179 giờ kế hoạch và 191,2 giờ ghi thực hiện trong Effort Log. 202,2 giờ là giả định. Không cộng 11 giờ vào CoQ thực tế.  
+Nguồn trong gói LocalTour V7, Bảng 5.3–5.4, tr. 63 và Effort.md.
+
+---
+
+
 | Thuộc tính | Giá trị |
 | --- | --- |
 | Mã tài liệu | SUPPLEMENT_SQA_Plan_v1.0 |

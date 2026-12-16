@@ -1,5 +1,21 @@
 # BÁO CÁO KIỂM THỬ HIỆU NĂNG (PERFORMANCE TEST REPORT)
 
+## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
+
+Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
+
+**Tải cục bộ.** JMeter 5.6.3 ghi 500/500 mẫu HTTP 200 với 20 người dùng ảo, 5 vòng, 5 tuyến. Trung bình 218,19 ms, p95 357 ms, tối đa 424 ms. Tốc độ 51,04 yêu cầu/giây theo khoảng 9,796 giây. Chưa đo lại trên hosting.  
+Nguồn trong gói LocalTour V7, Bảng 4.16, tr. 59 và Evidence/Run6/load.jtl.
+
+**EXC-HASH-001.** Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc.  
+Nguồn trong gói LocalTour V7, Mục 3.2.5 và tr. 67.
+
+**Dữ liệu thử.** Tách CSDL mẫu theo lượt chạy. Bộ catalog có 27 tour sau điều chỉnh trạng thái, Postman có 29 tour. TC-08 dùng hai phiên gửi nối tiếp. Chưa chứng minh xử lý đồng thời trên hosting.  
+Nguồn trong gói LocalTour V7, README.md và Evidence/Run6.
+
+---
+
+
 - **Yêu cầu tham chiếu:** `NFR-03` — Thời gian hiện nội dung chính của `/tours` và `/tours/{id}` ≤ **3.000 ms (3 giây)**.
 - **Nguồn số liệu lịch sử (trích `Test Documentation LocalTour.xlsx`, Sheet `C.4 Hiệu năng`):**
 

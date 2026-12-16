@@ -1,5 +1,24 @@
 # Đối soát bằng chứng LocalTour ngày 03/12/2026
 
+## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
+
+Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
+
+**EXC-HASH-001.** Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc.  
+Nguồn trong gói LocalTour V7, Mục 3.2.5 và tr. 67.
+
+**Kiểm thử tích hợp.** Newman đạt 15/15 yêu cầu và 29/29 xác nhận. Selenium trên Edge 159 đạt 21 bước. Các phép thử dùng PHP 8.2.12 và MariaDB 10.4.32 tạm trên máy cục bộ. Không cộng số bước vào số ca UAT.  
+Nguồn trong gói LocalTour V7, Bảng 4.16, tr. 59 và Evidence/Run6.
+
+**Thanh toán.** TC-11 và TC-28 có lượt CSDL trong Evidence/RC2.txt và lượt HTTP mang nhãn TC11_HTTP, TC28_HTTP trong Evidence/Run6/modules/payout.log. Không tính lặp các phép kiểm hỗ trợ. Thanh toán mô phỏng.  
+Nguồn trong gói LocalTour V7, Dashboard.html, mục Thực thi.
+
+**Hồi quy nội bộ.** Regression.html đối chiếu 36 mã chưa đạt trọn vẹn. Có 25 ca một phần thiếu ghi chú chi tiết. Điểm thử đề nghị và log nội bộ không thay thế xác nhận của PCG.  
+Nguồn trong gói LocalTour V7, Regression.html và Audit.md, FB-002.
+
+---
+
+
 Đối soát hồ sơ tại `test_1` / `e13a206`, phục vụ báo cáo học phần QA/QC. Trạng thái nghiệm thu sản phẩm vẫn là **chưa đủ điều kiện nghiệm thu**. PCG đã có UAT lịch sử ngày 19/11 với 28 Đạt, 32 Một phần, 2 Fail và 2 Blocked. Hồ sơ chưa có xác nhận UAT sau sửa hoặc biên bản cài đặt trên ba máy. [Kiểm toán ngày 02/12](Final_Documentation_Audit.md)
 
 ## Phạm vi và nhận diện bản chạy

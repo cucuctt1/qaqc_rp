@@ -1,3 +1,8 @@
 # Preserve the exact bytes used by the SHA-256 manifests and release ZIPs.
 /V7/** -text
 "/Change Log/Archive V1-V6/**" -text
+# Keep the working Markdown copies byte-identical to the V7 and Drive files.
+/LocalTour_SQA_QC_Working/README.md text eol=lf
+/LocalTour_SQA_QC_Working/0[1-46]_*/*.md text eol=lf
+/LocalTour_SQA_QC_Working/01_SQA_Planning/Review_Records/SUPPLEMENT_Code_and_DB_Review_2026-12-02.md text eol=lf
+/handoff/LocalTour_QA_QC_Completion_Master_Plan.md text eol=lf

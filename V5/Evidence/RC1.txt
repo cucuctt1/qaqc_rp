@@ -1,0 +1,56 @@
+RC-1 c54de0676dc8337fdce42628f0df734f793ef953 2026-12-17T01:22:46.563717+07:00
+PASS TC-050 VNPay complete vs empty fields
+PASS TC-051 VNPay roundtrip
+PASS TC-052 hold deadline
+PASS TC-053 reject changed or missing fields
+PASS TC-054 message fallback
+PASS TC-055 VietQR fields
+PASS TC-056 VietQR amount and reference
+PASS TC-057 text encoding
+PASS TC-058 local paths
+PASS TC-059 price duration rating null
+PASS TC-060 policy boundaries
+PASS TC-061 reconciliation state
+PASS TC-062 invalid procedure name
+PASS TC-063 routing
+PASS TC-064 temporary env
+PASS TC-065 app PHP files=159, query/prepare/exec files excluding Controller input helper=0
+PASS TC-066 POST routes=79, 1 external IPN excluded. Methods requiring manual review: []
+PASS TC-067 SQL tables/procedures=[40, 184]
+PASS TC-068 182 PHP files, nonempty literal configuration values (4 key patterns)=0. Limited static check.
+PHP syntax checks: 182 / 182
+MariaDB: 10.4.32-MariaDB loopback port 43319
+Schema input SHA-256: 25ba20c84caabb0002386b4a125fd7e5a53c2b0aec7ce09dcae4877059858e18
+Installed procedures: 184
+External QA runner SHA256 6b3f0cd80799ab5f847a96f60dce0119f681b1071ab88c63a505ae3d95d5848c
+PHP 8.2.12 | 2026-12-17T01:23:02+07:00
+PASS VNPay enables complete configuration
+PASS VNPay disables missing configuration
+PASS VNPay produces a verifiable payment URL
+PASS VNPay uses minor units and respects the hold deadline
+PASS VietQR enables a valid account
+PASS VietQR disables an empty account
+PASS VietQR encodes amount and reference
+PASS Formatting preserves the configured amount
+PASS QA database connection and schema
+PASS QA catalog stored procedures return seeded rows
+10 pass, 0 fail
+PDO +07:00 PHP Asia/Ho_Chi_Minh
+TC-069 catalog 29 rows, 29 unique IDs
+PASS TC-069 schema and seeded catalog. PASS DEF-16 PHP/PDO timezone
+TC-13 simulated hold: 2 seats, 30 min. seconds/status/remaining [['QA13', '1799', 'awaiting_payment', '5'], ['QA13', '1800', 'cancelled', '7'], ['QA13', '1801', 'cancelled', '7'], ['QA13', '1802', 'cancelled', '7']]
+PASS TC-13 awaiting_reconciliation protected, awaiting_payment, 5 seats remain
+PASS TC-13 expiry and idempotent seat return (synthetic booking)
+PASS TC28_PENDING_REFUND: 0
+PASS TC28_ONE_PAYOUT: 1
+PASS TC28_AMOUNTS: 800000	80000	720000
+PASS TC28_BLANK_REFERENCE: reference_required
+PASS TC28_UNVERIFIED_BANK: bank_unverified
+PASS TC28_VERIFY: ok
+PASS TC28_RECORD: ok
+PASS TC28_RECORD_AUDIT: paid	QA-TRANSFER	1
+PASS TC11_EXACT: ok
+PASS TC11_SUBMIT: ok
+PASS TC11_RECONCILIATION: awaiting_reconciliation	awaiting_payment
+PASS TC11_LATE: vietqr_closed
+Disposable MariaDB stopped and temporary data removed.

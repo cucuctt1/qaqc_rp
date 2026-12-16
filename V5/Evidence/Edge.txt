@@ -1,0 +1,2 @@
+localhost PASS Edge HTTP redirect session continuity
+127.0.0.1 PASS Edge HTTP redirect session continuity

@@ -1,25 +1,6 @@
 # Hồ sơ Đóng các Hạng mục Kỹ thuật tồn đọng từ Handoff v1.4 (Ngày 03/12/2026)
 
-## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
-
-Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
-
-**PCG • 19/11.** Giữ kết quả độc lập của 64 ca gồm 28 đạt, 32 một phần, 2 không đạt và 2 bị chặn. Không thể tổ chức thêm UAT trong đồ án. QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở.  
-Nguồn trong gói LocalTour V7, Bảng 5.2, tr. 62 và Phụ lục B.
-
-**Hồi quy nội bộ.** Regression.html đối chiếu 36 mã chưa đạt trọn vẹn. Có 25 ca một phần thiếu ghi chú chi tiết. Điểm thử đề nghị và log nội bộ không thay thế xác nhận của PCG.  
-Nguồn trong gói LocalTour V7, Regression.html và Audit.md, FB-002.
-
-**Thanh toán.** TC-11 và TC-28 có lượt CSDL trong Evidence/RC2.txt và lượt HTTP mang nhãn TC11_HTTP, TC28_HTTP trong Evidence/Run6/modules/payout.log. Không tính lặp các phép kiểm hỗ trợ. Thanh toán mô phỏng.  
-Nguồn trong gói LocalTour V7, Dashboard.html, mục Thực thi.
-
-**Tải cục bộ.** JMeter 5.6.3 ghi 500/500 mẫu HTTP 200 với 20 người dùng ảo, 5 vòng, 5 tuyến. Trung bình 218,19 ms, p95 357 ms, tối đa 424 ms. Tốc độ 51,04 yêu cầu/giây theo khoảng 9,796 giây. Chưa đo lại trên hosting.  
-Nguồn trong gói LocalTour V7, Bảng 4.16, tr. 59 và Evidence/Run6/load.jtl.
-
----
-
-
-- **Ngày thực hiện:** `2026-12-03` (UTC+7)
+- **Mốc xử lý và xác minh.** Triage ngày 03/12 và đối chiếu RC-2 ngày 17/12/2026.
 - **Nhánh / Commit căn cứ:** `test_1` @ `b41e86e` (sau [Handoff v1.5](../../HANDOFF_LocalTour_SQA_QC_v1.5.md) và [Handoff v1.4](../../HANDOFF_LocalTour_SQA_QC_v1.4.md))
 - **Nguyên tắc bảo toàn:** Không sửa mã nguồn gốc (`LocalTour_Project`, `localtour_project_legacy`, `localtour_project_recovery`), không chạm MySQL cổng `3308`, không chụp screenshot tự động (`screenshotsCaptured = 0`), không giả lập các hạng mục cần con người/bên ngoài.
 
@@ -57,7 +38,7 @@ Căn cứ: [localtour-recovery-r2_issues.json](../05_Evidence/training/round_02_
   - Nội dung thực tế của tệp (6 dòng): log lỗi CLI JMeter do sai cú pháp tham số (`An error occurred: Unknown arg: .0.0.1` / `errorlevel=1`), **không chứa số liệu đo hiệu năng**.
 - **Quyết định ngoại lệ (Evidence Exception Disposition):**
   - Ghi nhận **Ngoại lệ Hash chính thức (`EXC-HASH-001`)** do không còn bản sao lưu gốc trước commit `e13a206`.
-  - **Tác động tới kết luận hiệu năng:** **Không ảnh hưởng** — toàn bộ bằng chứng JMeter thực tế (`.jtl` trước/sau sửa và 46/46 tệp QA + 24/25 tệp Dev) đều khớp 100% SHA-256.
+  - **Dữ liệu hợp lệ.** Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc. Dùng load.jtl của RC-2 cho số đo 17/12.
 
 ---
 
@@ -65,7 +46,7 @@ Căn cứ: [localtour-recovery-r2_issues.json](../05_Evidence/training/round_02_
 
 ### 3.1. Trạng thái CR2 (`NC-01`)
 - **Triển khai kỹ thuật:** Đã triển khai đầy đủ trong `src/database/33_migration_cr2_NTK.sql` → `42_map_tours_NTK.sql` và kiểm chứng chức năng đạt (`TC-30`–`TC-39` đều **Pass** trong đối soát ngày 03/12).
-- **Minh chứng phê duyệt:** Trong repo và thư mục `Nhóm01_Quản Lí Dự Án CNTT` **chưa lưu biên bản/chữ ký phê duyệt CR2 chính thức**. Do đó giữ nguyên lưu ý `NC-01`: tách biệt giữa *kết quả triển khai/kiểm thử (Đạt)* và *trạng thái phê duyệt quản trị thay đổi (Chờ đính kèm biên bản ký)*.
+- **Minh chứng phê duyệt:** Trong repo và thư mục `Nhóm01_Quản Lí Dự Án CNTT` **chưa lưu biên bản/chữ ký phê duyệt CR2 chính thức**. Do đó giữ nguyên lưu ý `NC-01`: tách biệt giữa *kết quả triển khai/kiểm thử (Đạt)* và *trạng thái phê duyệt quản trị thay đổi (Chờ đính kèm biên bản ký)*. RC-1 c54de06 là mốc so sánh. RC-2 ddfab9f gồm ba commit sau RC-1, lưu trong Evidence/RC2.bundle. Chưa đủ hồ sơ phê duyệt yêu cầu thay đổi CR2. NC-01 chưa thể đóng.
 
 ### 3.2. Ma trận Phạm vi Tích hợp Ngoài (Cập nhật theo v1.5)
 
@@ -94,7 +75,9 @@ Bằng chứng thô: [tc42_5sample_cold_cache.json](../05_Evidence/supplementary
 | `/compare` (So sánh tour) | 5 | 208.0 | 269.8 | 446.2 | 446.2 | `< 3,000 ms` | **PASS (5/5)** |
 | **Tổng cộng** | **20** | **208.0** | — | — | **1,757.1** | **`< 3,000 ms`** | **PASS (20/20)** |
 
-### 4.2. Tải đại diện hỗn hợp JMeter (`Apache JMeter 5.6.3`)
+## 4.2. Tải cục bộ theo bản chạy
+
+JMeter 5.6.3 ghi 500/500 mẫu HTTP 200 với 20 người dùng ảo, 5 vòng, 5 tuyến. Trung bình 218,19 ms, p95 357 ms, tối đa 424 ms. Tốc độ 51,04 yêu cầu/giây theo khoảng 9,796 giây. Chưa đo lại trên hosting. Tách các lượt trước theo bảng dưới đây.
 
 Workload: **20 người dùng ảo đồng thời × 5 vòng × 5 tuyến (HTML + API JSON) = 500 mẫu**, ramp-up `5s`, thời lượng `11.88 s`, thông lượng **`42.09 req/s`**.
 Bằng chứng thô: [representative_mixed_workload.jmx](../05_Evidence/supplementary/2026-12-03-v14-closure/representative_mixed_workload.jmx) · [representative_mixed_workload.jtl](../05_Evidence/supplementary/2026-12-03-v14-closure/representative_mixed_workload.jtl) · [representative_jmeter_summary.json](../05_Evidence/supplementary/2026-12-03-v14-closure/representative_jmeter_summary.json)
@@ -125,7 +108,7 @@ Bằng chứng thô: [s605_machine1_check_install.log](../05_Evidence/supplement
 ## 6. Danh sách Hạng mục Bắt buộc Chờ Con người / Bên ngoài (Không giả lập)
 
 1. **`TC-40` (NFR-01):** Đã đóng ngày 03/12 theo phiên UAT độc lập của PCG 19/11 ([TC40_Observation_Sheet.md](TC40_Observation_Sheet.md), Handoff v1.9).
-2. **PCG UAT Rerun (36 ca chờ) & S6-04 §8–9:** Cần PCG độc lập chạy lại và ký quyết định nghiệm thu.
+2. **S6-04, mục 8–9.** Giữ kết quả độc lập của 64 ca gồm 28 đạt, 32 một phần, 2 không đạt và 2 bị chặn. Không thể tổ chức thêm UAT trong đồ án. QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở. Regression.html đối chiếu 36 mã chưa đạt trọn vẹn. Có 25 ca một phần thiếu ghi chú chi tiết. Điểm thử đề nghị và log nội bộ không thay thế xác nhận của PCG.
 3. **`BLK-06` (VNPAY IPN URL): đã đóng 03/12.** Khôi đã khai báo IPN URL trên merchant sandbox; VNPAY gửi IPN tới site lúc 18:19 ([PAY-L9](../05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md)).
 4. **S6-05 Máy #2: đã đóng 03/12.** Máy #2 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may2/RESULTS.md)) và Máy #3 ([kết quả](../05_Evidence/supplementary/2026-12-03-s605-may3/RESULTS.md)) đều đã chạy đủ B01–B19 (`18 Đạt, 0 Không đạt, 1 Bỏ qua`); chỉ còn điền bảng B01–B19 của Máy #1.
-5. **Hoàn thiện trang bìa & bảng phân công trong Word ([báo cáo QA/QC](../../Bao_cao_QAQC_LocalTour_UEH.docx)):** Đã có họ tên, MSSV của 5 thành viên và cập nhật đến S6-05 Máy #2 & Máy #3; còn xác nhận số nhóm, tỷ lệ đóng góp và người duyệt cuối.
+5. **Hồ sơ nộp.** Xem Report.pdf, Response.pdf và Evidence-Index.md. Tám việc có tổng dự toán 11 giờ, chưa có giờ xác nhận. Giữ 190 giờ kế hoạch WBS, 179 giờ kế hoạch và 191,2 giờ ghi thực hiện trong Effort Log. 202,2 giờ là giả định. Không cộng 11 giờ vào CoQ thực tế.

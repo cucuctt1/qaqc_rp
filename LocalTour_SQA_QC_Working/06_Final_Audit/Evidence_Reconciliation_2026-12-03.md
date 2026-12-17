@@ -1,25 +1,6 @@
 # Đối soát bằng chứng LocalTour ngày 03/12/2026
 
-## Đối chiếu V7 · 17/12/2026 · RC-2 ddfab9f
-
-Dùng phần này để đọc kết quả tại thời điểm nộp. Các mốc kiểm tra và kế hoạch bên dưới giữ phạm vi tại ngày lập. Nhóm chưa đề nghị phát hành.
-
-**EXC-HASH-001.** Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc.  
-Nguồn trong gói LocalTour V7, Mục 3.2.5 và tr. 67.
-
-**Kiểm thử tích hợp.** Newman đạt 15/15 yêu cầu và 29/29 xác nhận. Selenium trên Edge 159 đạt 21 bước. Các phép thử dùng PHP 8.2.12 và MariaDB 10.4.32 tạm trên máy cục bộ. Không cộng số bước vào số ca UAT.  
-Nguồn trong gói LocalTour V7, Bảng 4.16, tr. 59 và Evidence/Run6.
-
-**Thanh toán.** TC-11 và TC-28 có lượt CSDL trong Evidence/RC2.txt và lượt HTTP mang nhãn TC11_HTTP, TC28_HTTP trong Evidence/Run6/modules/payout.log. Không tính lặp các phép kiểm hỗ trợ. Thanh toán mô phỏng.  
-Nguồn trong gói LocalTour V7, Dashboard.html, mục Thực thi.
-
-**Hồi quy nội bộ.** Regression.html đối chiếu 36 mã chưa đạt trọn vẹn. Có 25 ca một phần thiếu ghi chú chi tiết. Điểm thử đề nghị và log nội bộ không thay thế xác nhận của PCG.  
-Nguồn trong gói LocalTour V7, Regression.html và Audit.md, FB-002.
-
----
-
-
-Đối soát hồ sơ tại `test_1` / `e13a206`, phục vụ báo cáo học phần QA/QC. Trạng thái nghiệm thu sản phẩm vẫn là **chưa đủ điều kiện nghiệm thu**. PCG đã có UAT lịch sử ngày 19/11 với 28 Đạt, 32 Một phần, 2 Fail và 2 Blocked. Hồ sơ chưa có xác nhận UAT sau sửa hoặc biên bản cài đặt trên ba máy. [Kiểm toán ngày 02/12](Final_Documentation_Audit.md)
+Đối soát 49 ca nền trên các bản ghi đến 03/12. Giữ kết quả theo lượt chạy. Để tra bằng chứng ngày 17/12, xem hai cột RC-2 trong Baseline_Reconciliation của Test_Execution_Register.xlsx.
 
 ## Phạm vi và nhận diện bản chạy
 
@@ -40,7 +21,7 @@ Nguồn phiên bản và giới hạn tích hợp: [Handoff v1.3](../../HANDOFF_
 | AUD-01 – Coverage | Đếm theo **mã yêu cầu duy nhất** trong RTM, dòng 4–68. Một mã có truy vết thiết kế khi ít nhất một dòng chứa ID ca ở cột I. Kết quả **36/36 FR, 10/10 NFR, tổng 46/46**. Công thức cũ dùng dòng 4–49 cho cả hai nhóm, tạo mẫu số FR theo dòng trùng và bỏ sót NFR. Coverage thực thi và tỷ lệ đạt yêu cầu cần được tính từ kết quả trên từng build sau khi đối chiếu các bước. | [RTM Master](../02_Requirements_and_Design_Quality/RTM_Master.xlsx), `RTM_Master!A4:I68` và `Coverage_Summary!B4:D6`. |
 | AUD-02 – Mã NFR | SRS v1.2 quy định **NFR-08 là khả năng bảo trì**, **NFR-09 là khả năng phục hồi và nhật ký**. Sửa tham chiếu maintainability trong phần diễn giải training thành NFR-08. Với yêu cầu SRS, minh chứng cần thể hiện khả năng đổi nội dung tour qua quản trị/dữ liệu. Phân tích tĩnh hỗ trợ đánh giá kỹ thuật về bảo trì. | [SRS v1.2](<../../LocalTour_Project/docs/docs/SRS v1.2>) mục 5; RTM dòng 66–67. |
 | AUD-03 – Trạng thái ca | Bảng bên dưới ghi đủ TC-01–TC-49. Trạng thái được chốt theo mức minh chứng của từng ca. | [Test Case Catalog](../03_QC_Test_Management/Test_Case_Catalog.xlsx) và các log được dẫn bên dưới. |
-| AUD-04 – Checklist | Có **20 Đạt**, **3 Đạt trong phạm vi nội bộ/gói bổ sung**, **1 chờ xác nhận phía PCG (CHK-15)** và **8 chưa đạt hoặc chưa đạt hoàn toàn**. Báo cáo theo quy tắc này có **23 mục đáp ứng theo phạm vi đã ghi, 9 mục còn mở hoặc chưa đạt**. Nếu đếm theo tiền tố văn bản “Đạt”, kết quả là 24. CHK-15 ghi Đạt theo phân loại nhóm, còn xác nhận lại của PCG đối với DEF-17 đang chờ. Đây là thống kê 32 tiêu chí khác loại. | [Checklist](Report_Readiness_Checklist.xlsx), `32_Item_Completion_Checklist!A4:E35`. |
+| AUD-04 – Checklist | 20 đạt, 4 đạt có giới hạn, 2 một phần hoặc thiếu xác nhận (CHK-15, CHK-21), 6 chưa đạt. Tổng 24/32, còn 8. | [Checklist](Report_Readiness_Checklist.xlsx), Bảng 4.12 tr. 55 |
 | AUD-08 – SonarQube | Bản Recovery có gate `OK` theo cấu hình lúc chạy, mảng `conditions` rỗng. Có **8 finding OPEN (5 bug, 2 code smell, 1 vulnerability)**. Mỗi finding cần được triage, gán trách nhiệm và lưu quyết định xử lý trước khi dùng gate làm tiêu chí phát hành. Kết quả xác minh 12 lỗi huấn luyện được báo cáo theo phạm vi retest của từng lỗi. | [Gate JSON](../05_Evidence/training/round_02_gate4_fix/sonarqube/localtour-recovery-r2_quality_gate.json) · [Issues JSON](../05_Evidence/training/round_02_gate4_fix/sonarqube/localtour-recovery-r2_issues.json). |
 | AUD-10 – Hash | **46/46 mục QA** và **24/25 mục developer** khớp khi chấp nhận đối chiếu byte trong checkout hoặc Git blob. QA có 35 khớp checkout, 11 khớp blob; developer có 20 khớp checkout và 4 khớp blob. Riêng `DEV-EV-R1-008` có 569 byte trong checkout như index nhưng hash khác; Git blob và bản chuẩn hóa LF cũng khác hash đã ghi. Lịch sử repo cha chỉ có bản nhập tại `e13a206`. Trạng thái **chưa xác minh nguồn gốc**, cần bản lưu trước khi nhập Git để đối chiếu tiếp. | [Developer index](../07_Training_Repair_Cycle/ROUND_01/DEV_Fix_Notes/EVIDENCE_INDEX.csv) · [Log trước sửa](../05_Evidence/training/round_01/dev_run_01/jmeter/before_jmeter_console.log). |
 
@@ -125,10 +106,10 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 
 ## Số liệu dùng khi viết báo cáo
 
-- **TC-069** đạt ở lượt `P0-DB69` trên `e13a206`. Runner hiện tại ghi 10 Pass, 0 Fail, gồm hai kiểm tra DB. Danh mục trả 29 tour công khai với 29 ID duy nhất. Suite bổ sung lịch sử `cd46c1f` ghi 19 Pass và 1 Skip. Hai lượt cùng cung cấp bằng chứng cho 20 ca bổ sung. [Log TC-069](../05_Evidence/supplementary/2026-12-03-p0-followup/tc069-database.log)
+- **TC-069** đạt ở lượt `P0-DB69` trên `e13a206`. Runner hiện tại ghi 10 Pass, 0 Fail, gồm hai kiểm tra DB. Danh mục trả 29 tour công khai với 29 ID duy nhất. Suite bổ sung lịch sử `cd46c1f` ghi 19 Pass và 1 Skip. Hai lượt cùng cung cấp bằng chứng cho 20 ca bổ sung. [Log TC-069](../05_Evidence/supplementary/2026-12-03-p0-followup/tc069-database.log) Ngày 17/12, TC-069 kiểm tra kết nối, lược đồ và danh mục trên MariaDB tạm. Xem Evidence/RC2.txt.
 - **Round 2 HTTP/DB** ghi 50/51 kết quả theo đơn vị đếm của runner. Gate 4 xác nhận TC-38 bằng một lượt chạy lại có chủ đích, dùng fixture ảnh hợp lệ. Gate 4 cũng ghi 6/6 tuyến Edge smoke. [HTTP/DB Round 2](../05_Evidence/training/round_02/logs/round2_http_db_qa.log) · [Gate 4](../05_Evidence/training/round_02_gate4_fix/gate4_tc38_and_edge_results.json).
 - **Final Verification** có 29 assertion đạt trên 15 request Postman và 8 kiểm thử PHP đạt, 1 bỏ qua tích hợp DB trong suite đó. Suite PHP 19 pass thuộc lượt bổ sung khác. Các lần chạy HTTP/DB trên MariaDB cô lập có phạm vi riêng. [Postman XML](../05_Evidence/training/final_verification/postman/final_regression_recovery.junit.xml) · [PHP log](../05_Evidence/training/final_verification/logs/php_automated_final.log).
-- **JMeter Recovery** có 150 mẫu, 0 lỗi request, trung bình 19,97 ms và p95 48 ms theo nearest-rank (mẫu thứ 143 sau sắp tăng dần). Báo cáo cũ ghi 46 ms. Dùng 48 ms kèm phương pháp khi trích số đối soát. Đây là độ trễ workload API GET, còn phép đo hiển thị nội dung trên trình duyệt nằm ở B4. [JTL](../05_Evidence/training/round_02/jmeter/recovery_10vu.jtl) · [Browser TAP](../05_Evidence/supplementary/2026-12-02-consolidated/browser-accepted.tap).
+- **JMeter Recovery** có 150 mẫu, 0 lỗi request, trung bình 19,97 ms và p95 48 ms theo nearest-rank (mẫu thứ 143 sau sắp tăng dần). Báo cáo cũ ghi 46 ms. Dùng 48 ms kèm phương pháp khi trích số đối soát. Đây là độ trễ workload API GET, còn phép đo hiển thị nội dung trên trình duyệt nằm ở B4. [JTL](../05_Evidence/training/round_02/jmeter/recovery_10vu.jtl) · [Browser TAP](../05_Evidence/supplementary/2026-12-02-consolidated/browser-accepted.tap). Lượt RC-2 độc lập ngày 17/12 có 500 mẫu, p95 357 ms. Không gộp với 150 mẫu Recovery.
 
 ## Phân loại finding SonarQube còn mở
 
@@ -138,4 +119,4 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 | 2 CODE_SMELL về focus và thuộc tính hỗ trợ tiếp cận, `tours/compare.php` | Frontend rà thứ tự focus và trạng thái ẩn của phần tử ở trang so sánh. | Kiểm thử bàn phím và quét lại đúng commit. |
 | 1 VULNERABILITY cảnh báo cờ Secure của cookie phiên, `core/Auth.php` | Nhóm phụ trách xác thực rà chính sách cookie theo cấu hình HTTPS và xác nhận rủi ro còn lại. | Ghi quyết định xử lý và xác nhận thuộc tính cookie trong môi trường bàn giao. |
 
-Đây là phân loại và hướng xử lý đề xuất cho cả 8 finding. Việc giao người phụ trách cụ thể và xác nhận xử lý còn mở. [Kết quả quét gốc](../05_Evidence/training/round_02_gate4_fix/sonarqube/localtour-recovery-r2_issues.json).
+Tám phát hiện trên thuộc lượt quét cũ. Cấu hình 11 ngưỡng. RC-1 đạt 2/6 điều kiện trả về, RC-2 đạt 9/9. Độ phủ toàn dự án là 413/5.433 dòng (7,6%). Chỉ có 2/2 dòng mới cần đo. CAPA-04 còn mở cho mở rộng kiểm thử và tích hợp CI. Tra Evidence/RC2/gate.json. Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc.

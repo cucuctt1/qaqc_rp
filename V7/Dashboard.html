@@ -87,7 +87,7 @@ Bước 4: khách thấy “Đã hủy” và “Lý do: …”, không còn “
 Bước 2: B2 “Đã hủy”, số chỗ còn của lịch cộng lại đúng số khách; trang đơn báo có khoản cần hoàn tiền cho khách; mục “Cập nhật trạng thái” ghi đơn đã ở trạng thái cuối, không cập nhật được nữa.
 Bước 3: có dòng của B2, số tiền hoàn = số tiền khách đã trả (để lại, ghi “Đã hoàn tiền” ở UAT-53).
 Bước 4: khách thấy “Đã hủy” và lý do.</td><td>-</td><td>13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-17</td><td>Must</td><td>Một phần</td><td>Không đặt vượt sức chứa</td><td><a href="Regression.html#UAT-17">Hai phiên giữ chỗ nối tiếp, yêu cầu thứ hai nhận 409</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. QTV thêm cho tour 1 một lịch mới, “Sức chứa (chỗ)” = 2.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-17</td><td>Must</td><td>Một phần</td><td>Không đặt vượt sức chứa</td><td><a href="Regression.html#UAT-17">Hai phiên giữ chỗ nối tiếp, yêu cầu thứ hai nhận 409</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. QTV thêm cho tour 1 một lịch mới, “Sức chứa (chỗ)” = 2.
 2. KH-B (trình duyệt thứ hai) chọn lịch này, 2 người lớn, nhập thông tin tới “Xem lại đơn đặt tour”, chưa bấm đặt.
 3. KH-A đặt lịch này 2 người lớn, “Đặt tour và thanh toán” (đơn A3).
 4. KH-B bấm “Đặt tour và thanh toán”.
@@ -97,32 +97,32 @@ Bước 4 bị chặn: “Lịch này vừa hết chỗ. Vui lòng chọn ngày 
 Bước 5: lịch “Còn nhận” 0, trạng thái “Hết chỗ”; lịch không còn trong ô “Ngày tham gia”.</td><td>Đạt</td><td>PCG: cần chạy lại với hai phiên độc lập (mức “Cần bổ sung bằng chứng”).
 21/11: chạy lại với hai trình duyệt riêng; chỉ đơn đầu giữ được 2 chỗ cuối, khách sau nhận “Lịch này vừa hết chỗ…”; đạt.
 13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-18</td><td>Must</td><td>Một phần</td><td>Chuyển khoản VietQR</td><td><a href="Regression.html#UAT-18">Khai báo chuyển khoản chuyển sang chờ đối soát</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. KH-A đặt tour 1, 2 người lớn (đơn A4); ở trang thanh toán bấm “Lấy mã VietQR”.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-18</td><td>Must</td><td>Một phần</td><td>Chuyển khoản VietQR</td><td><a href="Regression.html#UAT-18">Khai báo chuyển khoản chuyển sang chờ đối soát</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. KH-A đặt tour 1, 2 người lớn (đơn A4); ở trang thanh toán bấm “Lấy mã VietQR”.
 2. Không chuyển tiền thật; bấm “Tôi đã chuyển khoản”.</td><td>Bước 1: có mã QR, số tiền = tổng tiền của đơn, nội dung là mã thanh toán của A4 (LTxxxxxxP1).
 Bước 2: “Đã ghi nhận bạn báo chuyển khoản…”; khoản “Chờ đối chiếu”; A4 có trong “Đối chiếu thanh toán” của QTV.</td><td>Đạt</td><td>PCG: lần bấm “Tôi đã chuyển khoản” đầu tiên chưa cập nhật trạng thái (đơn LT597435, LT226390), mức “Ưu tiên cao”.
 DEF-17, sửa 20/11: cbb0f80 (hiện “Chờ LocalTour đối chiếu” sau khi báo chuyển khoản), 14d2641 (khóa các nút thanh toán trong lúc gửi, báo rõ khi thao tác từ trang cũ).
 21/11 trên trang demo: đạt (đơn LT703581).
 Đạt* (15/11): ảnh QR không được tải, chỉ kiểm tra phần tử ảnh, số tiền và nội dung chuyển khoản.
 13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-19</td><td>Must</td><td>Một phần</td><td>Đối chiếu VietQR: đã nhận tiền</td><td><a href="Regression.html#UAT-19">Xác nhận đủ tiền và tạo một voucher</a></td><td>Chờ PCG xác nhận đầy đủ bước</td><td>1. QTV “Đối chiếu thanh toán”, bấm “Đối chiếu” ở A4.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-19</td><td>Must</td><td>Một phần</td><td>Đối chiếu VietQR: đã nhận tiền</td><td><a href="Regression.html#UAT-19">Xác nhận đủ tiền và tạo một voucher</a></td><td>PCG chưa xác nhận đủ bước. Giữ kết quả 19/11.</td><td>1. QTV “Đối chiếu thanh toán”, bấm “Đối chiếu” ở A4.
 2. Bấm “Đã nhận tiền”.
 3. KH-A mở A4.</td><td>Bước 2: “Đã xác nhận nhận tiền. Đơn còn chờ thanh toán thì chuyển “Đã xác nhận” và khách nhận được voucher; …”; lịch sử ghi người làm và thời điểm.
 Bước 3: A4 “Đã xác nhận”, khoản “Thành công”, có “Mã voucher”.</td><td>-</td><td>Ca liên quan DEF-17 (Bảng C.10).
 Thuộc điểm nối VietQR – đối chiếu – voucher: PCG ghi 5 ca chạy một phần (Bảng C.5).
 13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-20</td><td>Must</td><td>Một phần</td><td>Đối chiếu VietQR: không khớp</td><td><a href="Regression.html#UAT-20">Từ chối khoản thiếu, đơn vẫn chưa thanh toán</a></td><td>Chờ PCG xác nhận đầy đủ bước</td><td>1. KH-B đặt một tour (đơn B3); ghi hạn thanh toán.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-20</td><td>Must</td><td>Một phần</td><td>Đối chiếu VietQR: không khớp</td><td><a href="Regression.html#UAT-20">Từ chối khoản thiếu, đơn vẫn chưa thanh toán</a></td><td>PCG chưa xác nhận đủ bước. Giữ kết quả 19/11.</td><td>1. KH-B đặt một tour (đơn B3); ghi hạn thanh toán.
 2. KH-B “Lấy mã VietQR”, “Tôi đã chuyển khoản”.
 3. QTV bấm “Không khớp” không nhập lý do, rồi nhập lý do và bấm lại.
 4. KH-B mở B3.</td><td>Bước 3: thiếu lý do báo “Không khớp” / “Không có giao dịch” cần nhập lý do; có lý do: “Đã báo chuyển khoản không khớp. Đơn còn hạn giữ chỗ thì khách thanh toán lại được; đã quá hạn thì đơn tự hủy và trả lại chỗ.”
 Bước 4: B3 “Chờ thanh toán”, hạn không đổi, chưa có voucher, thanh toán lại được.</td><td>-</td><td>Ca liên quan DEF-17 (Bảng C.10).
 Thuộc điểm nối VietQR – đối chiếu – voucher: PCG ghi 5 ca chạy một phần (Bảng C.5).
 13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-21</td><td>Must</td><td>Bị chặn</td><td>Thanh toán VNPay sandbox</td><td><a href="Regression.html#UAT-21">Xử lý phản hồi thành công</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. KH-A đặt tour 3 có gói (đơn A5); ở trang thanh toán bấm “Thanh toán qua VNPay”.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-21</td><td>Must</td><td>Bị chặn</td><td>Thanh toán VNPay sandbox</td><td><a href="Regression.html#UAT-21">Xử lý phản hồi thành công</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. KH-A đặt tour 3 có gói (đơn A5); ở trang thanh toán bấm “Thanh toán qua VNPay”.
 2. Thanh toán bằng thẻ thử ở cổng VNPay sandbox.</td><td>Số thẻ chỉ nhập ở cổng VNPay, không nhập ở LocalTour. Về trang A5 với “Thanh toán VNPay thành công. Đơn đã được xác nhận và voucher đã sẵn sàng.”; A5 “Đã xác nhận” ngay, không cần QTV; khoản “Thành công” đúng tổng tiền của đơn; có mã voucher.</td><td>Đạt</td><td>PCG: trình duyệt thử không mở được trang VNPay sandbox (đơn LT663273); máy chủ chỉ có lượt tạo giao dịch, không có kết quả trả về. Không sửa mã nguồn, không cấp mã lỗi vì nguyên nhân nằm ở môi trường thử.
 21/11 trên trang demo: thanh toán thành công và hủy giao dịch trên cổng VNPay đều đúng (đơn LT784117).
 Đạt* (15/11): kết quả VNPay trả về được tạo bằng một trang thay thế và ký bằng khóa thử theo đúng cách ứng dụng kiểm tra chữ ký.
 13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-22</td><td>Must</td><td>Bị chặn</td><td>Hủy giao dịch ở cổng VNPay</td><td><a href="Regression.html#UAT-22">Hủy tại cổng giả lập, đơn còn thanh toán được</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. KH-B mở B3 (còn hạn giữ chỗ), “Thanh toán ngay”, “Thanh toán qua VNPay”.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-22</td><td>Must</td><td>Bị chặn</td><td>Hủy giao dịch ở cổng VNPay</td><td><a href="Regression.html#UAT-22">Hủy tại cổng giả lập, đơn còn thanh toán được</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. KH-B mở B3 (còn hạn giữ chỗ), “Thanh toán ngay”, “Thanh toán qua VNPay”.
 2. Bấm hủy giao dịch ở cổng VNPay.</td><td>Về trang B3 với thông báo đã hủy giao dịch ở VNPay; B3 vẫn “Chờ thanh toán”, hạn không đổi; thanh toán lại được.</td><td>Đạt</td><td>PCG: trình duyệt thử không mở được trang VNPay sandbox (đơn LT663273); máy chủ chỉ có lượt tạo giao dịch, không có kết quả trả về. Không sửa mã nguồn, không cấp mã lỗi vì nguyên nhân nằm ở môi trường thử.
 21/11 trên trang demo: thanh toán thành công và hủy giao dịch trên cổng VNPay đều đúng (đơn LT784117).
 Đạt* (15/11): kết quả VNPay trả về được tạo bằng một trang thay thế và ký bằng khóa thử theo đúng cách ứng dụng kiểm tra chữ ký.
@@ -132,7 +132,7 @@ Thuộc điểm nối VietQR – đối chiếu – voucher: PCG ghi 5 ca chạy
 3. “Đối chiếu”, nhập ghi chú, bấm “Không có giao dịch”.</td><td>Bước 2: khoản của B4 ở “Giao dịch VNPay chưa rõ kết quả”.
 Bước 3: “Đã ghi “Không có giao dịch VNPay”. Đơn còn hạn giữ chỗ thì khách thanh toán lại được.”; B4 vẫn “Chờ thanh toán” tới hết hạn giữ chỗ.</td><td>-</td><td>Đạt* (15/11): kết quả VNPay trả về được tạo bằng một trang thay thế và ký bằng khóa thử theo đúng cách ứng dụng kiểm tra chữ ký; thời điểm tạo đơn hoặc giờ khởi hành được dời trên cơ sở dữ liệu thử thay cho việc chờ thật.
 13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-24</td><td>Must</td><td>Một phần</td><td>Voucher</td><td><a href="Regression.html#UAT-24">Khách xem được voucher sau xác nhận</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. KH-A mở A4, “Xem và in voucher”, “In voucher”.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-24</td><td>Must</td><td>Một phần</td><td>Voucher</td><td><a href="Regression.html#UAT-24">Khách xem được voucher sau xác nhận</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. KH-A mở A4, “Xem và in voucher”, “In voucher”.
 2. KH-B mở /bookings/&lt;mã B3&gt;/voucher.</td><td>Bước 1: voucher có mã voucher, mã đơn, tour, ngày, giờ, điểm gặp, đơn vị tổ chức, danh sách khách, số tiền đã thanh toán; in được.
 Bước 2: không có voucher, quay về trang đơn B3.</td><td>Đạt</td><td>PCG: thiếu bằng chứng bản in (mức “Cần bổ sung bằng chứng”).
 Thuộc điểm nối VietQR – đối chiếu – voucher: PCG ghi 5 ca chạy một phần (Bảng C.5).
@@ -147,7 +147,7 @@ Bước 3: số chỗ còn trở lại bằng số đã ghi ở bước 1 của 
 PCG 19/11: đơn LT776244 tự hủy sau 5 phút theo cấu hình thử, lịch trở lại 2 chỗ; cấu hình được khôi phục 30 phút.
 Đạt* (15/11): thời điểm tạo đơn hoặc giờ khởi hành được dời trên cơ sở dữ liệu thử thay cho việc chờ thật.
 13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-26</td><td>Must</td><td>Một phần</td><td>Đơn chờ đối chiếu không bị tự hủy</td><td><a href="Regression.html#UAT-26">Đơn chờ đối soát không bị hủy sau hạn</a></td><td>Chờ PCG xác nhận đầy đủ bước</td><td>1. KH-A đặt một tour (đơn A6), “Lấy mã VietQR”, “Tôi đã chuyển khoản”; ghi hạn giữ chỗ; QTV chưa đối chiếu.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-26</td><td>Must</td><td>Một phần</td><td>Đơn chờ đối chiếu không bị tự hủy</td><td><a href="Regression.html#UAT-26">Đơn chờ đối soát không bị hủy sau hạn</a></td><td>PCG chưa xác nhận đủ bước. Giữ kết quả 19/11.</td><td>1. KH-A đặt một tour (đơn A6), “Lấy mã VietQR”, “Tôi đã chuyển khoản”; ghi hạn giữ chỗ; QTV chưa đối chiếu.
 2. Sau hạn giữ chỗ của A6 (chạy UAT-27 → UAT-29 trong lúc chờ), KH-A mở A6; QTV mở “Đối chiếu thanh toán”.</td><td>A6 hiện “Chờ LocalTour đối chiếu” ở trang của khách (trang quản trị vẫn ghi “Chờ thanh toán”), khoản “Chờ đối chiếu”, chỗ vẫn được giữ; A6 vẫn có trong “Chuyển khoản VietQR chờ đối chiếu”.</td><td>-</td><td>Ca liên quan DEF-17 (Bảng C.10).
 Thuộc điểm nối VietQR – đối chiếu – voucher: PCG ghi 5 ca chạy một phần (Bảng C.5).
 Đạt* (15/11): thời điểm tạo đơn hoặc giờ khởi hành được dời trên cơ sở dữ liệu thử thay cho việc chờ thật.
@@ -159,7 +159,7 @@ Thuộc điểm nối VietQR – đối chiếu – voucher: PCG ghi 5 ca chạy
 Bước 2: không gửi được (đơn đang có yêu cầu chờ xử lý).
 Bước 3: “Đã đồng ý yêu cầu và cập nhật đơn.”
 Bước 4: A4 ở lịch mới, giữ số khách và tổng tiền; yêu cầu “Đã đồng ý” kèm “Phản hồi của LocalTour”; lịch sử đơn ghi lại.</td><td>-</td><td>13/11 và 14/11: nằm trong bộ 54 ca chạy thử; cả hai ngày 54/54 ca đạt (ngày 13/11 sau khi sửa DEF-14, DEF-15).
-20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-28</td><td>Should</td><td>Một phần</td><td>Hủy tour, được đồng ý</td><td><a href="Regression.html#UAT-28">Phê duyệt hủy, trả chỗ và tạo yêu cầu hoàn đúng chính sách</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. KH-A mở A5, “Đổi ngày / hủy tour”, chọn “Hủy tour”, xem số tiền dự kiến hoàn, nhập lý do, gửi.
+20/11: chạy lại bằng script trên bản sao mã nguồn mới, khớp.</td></tr><tr><td>UAT-28</td><td>Should</td><td>Một phần</td><td>Hủy tour, được đồng ý</td><td><a href="Regression.html#UAT-28">Phê duyệt hủy, trả chỗ và tạo yêu cầu hoàn đúng chính sách</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. KH-A mở A5, “Đổi ngày / hủy tour”, chọn “Hủy tour”, xem số tiền dự kiến hoàn, nhập lý do, gửi.
 2. QTV “Xử lý”, chọn “Đồng ý hủy tour”, nhập “Số tiền hoàn (đ)” và ghi chú, “Lưu kết quả”.
 3. KH-A mở A5.</td><td>Bước 1: số tiền dự kiến hoàn đúng chính sách hủy lưu cùng đơn.
 Bước 2: A5 “Đã hủy”, chỗ được trả lại lịch, ghi khoản hoàn; khoản hoàn có ở mục “Hoàn tiền cho khách” của “Chi trả đơn vị tổ chức” (chuyển khoản lại thủ công, không hoàn qua VNPay; ghi “Đã hoàn tiền” ở UAT-53).
@@ -475,7 +475,7 @@ Bước 6: dưới tên tour T ghi “5,0/5 (1 đánh giá)”; mục “Đánh 
 Bước 7: không có lý do thì không gỡ được; có lý do: “Đã từ chối đánh giá và lưu lý do. …”, đánh giá về “Không được duyệt”.
 Bước 8: tour T lại “Chưa có đánh giá”.
 Bước 9: “Bạn không có quyền truy cập trang này.”</td><td>-</td><td>Ca thêm vào checklist ngày 15/11 (CR2, lượt 15/11).
-20/11: lần chạy script dừng giữa UAT-57 do máy chạy hết bộ nhớ, ca không có kết quả hồi quy của lượt này; chức năng được nhóm kiểm tra bằng tay trên trang demo ngày 21/11.</td></tr><tr><td>UAT-63</td><td>Must</td><td>Không đạt</td><td>Trang “Tài khoản” của khách hàng</td><td><a href="Regression.html#UAT-63">Kiểm tra lưu thông tin, quyền xem, ảnh và mật khẩu</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. Chưa đăng nhập, mở /tai-khoan; đăng nhập KH-B.
+20/11: lần chạy script dừng giữa UAT-57 do máy chạy hết bộ nhớ, ca không có kết quả hồi quy của lượt này; chức năng được nhóm kiểm tra bằng tay trên trang demo ngày 21/11.</td></tr><tr><td>UAT-63</td><td>Must</td><td>Không đạt</td><td>Trang “Tài khoản” của khách hàng</td><td><a href="Regression.html#UAT-63">Kiểm tra lưu thông tin, quyền xem, ảnh và mật khẩu</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. Chưa đăng nhập, mở /tai-khoan; đăng nhập KH-B.
 2. “Chọn ảnh”: chọn ảnh trên 2 MB; rồi chọn file văn bản đổi đuôi .jpg.
 3. Chọn ảnh dưới 2 MB, “Lưu ảnh”; mở tour 1, mục “Bình luận”.
 4. Ở “Tài khoản” bấm “Xóa ảnh”, đồng ý.
@@ -495,7 +495,7 @@ Bước 9: lưu được.</td><td>Đạt</td><td>PCG: dán 300 ký tự vào ô 
 DEF-18, sửa 20/11 ở bc72100: thêm dòng đếm “Còn N ký tự” và cắt phần vượt 255 ký tự khi gõ hoặc dán.
 21/11: ô dừng ở 255 ký tự và hiện “Còn 0 ký tự.”; đạt.
 Ca thêm vào checklist ngày 15/11 (CR2, lượt 15/11).
-20/11: lần chạy script dừng giữa UAT-57 do máy chạy hết bộ nhớ, ca không có kết quả hồi quy của lượt này; chức năng được nhóm kiểm tra bằng tay trên trang demo ngày 21/11.</td></tr><tr><td>UAT-64</td><td>Must</td><td>Không đạt</td><td>Trợ giúp, Điều khoản sử dụng, nút Menu</td><td><a href="Regression.html#UAT-64">Mở trang trợ giúp và điều khoản</a></td><td>Đã sửa &amp; retest nội bộ — Chờ PCG xác nhận lại</td><td>1. Chưa đăng nhập, bấm “Trợ giúp” ở menu trái.
+20/11: lần chạy script dừng giữa UAT-57 do máy chạy hết bộ nhớ, ca không có kết quả hồi quy của lượt này; chức năng được nhóm kiểm tra bằng tay trên trang demo ngày 21/11.</td></tr><tr><td>UAT-64</td><td>Must</td><td>Không đạt</td><td>Trợ giúp, Điều khoản sử dụng, nút Menu</td><td><a href="Regression.html#UAT-64">Mở trang trợ giúp và điều khoản</a></td><td>Đã sửa &amp; retest nội bộ — Không có lượt PCG mới. Giữ kết quả 19/11.</td><td>1. Chưa đăng nhập, bấm “Trợ giúp” ở menu trái.
 2. Bấm “Điều khoản sử dụng” ở cuối trang.
 3. Mở /tours, bấm “Menu” ở đầu trang; tải lại trang; bấm lại “Menu”.
 4. Mở tour 1, bấm “Menu”.

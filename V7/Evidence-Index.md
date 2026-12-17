@@ -4,7 +4,7 @@
 
 Bản đối chiếu gồm 24 sổ Excel, 18 tài liệu Markdown và phụ lục A–F. Khi đóng gói, cả 43 tệp khớp SHA-256 với tệp tương ứng trên Drive. Sau thời điểm này, dùng SHA256SUMS.txt để kiểm tra bản nộp. Các tệp trên Drive có thể tiếp tục thay đổi.
 
-Trong Excel, mở trang **V7** để xem kết luận tại ngày nộp. Các trang cũ giữ số liệu theo từng mốc. Trong Markdown, đọc phần **Đối chiếu V7** trước khi xem nội dung theo ngày lập. Các đường dẫn tương đối trong phần lịch sử dùng cấu trúc kho gốc. Đường dẫn Evidence/ trong phần V7 tính từ thư mục gốc của gói.
+Tra cứu theo mã ngay trong từng bảng. Cột kết quả gốc giữ ngày kiểm thử. Các cột RC-2 ghi riêng bằng chứng nội bộ ngày 17/12. Đường dẫn Evidence/ tính từ thư mục V7. Liên kết tương đối trong tài liệu lịch sử sử dụng cấu trúc kho gốc.
 
 RC-2 ddfab9f là bằng chứng nội bộ. Giữ UAT ngày 19/11 do không thể tổ chức lại PCG. Tám việc Sprint 4 có tổng dự toán 11 giờ, chưa có xác nhận thực tế. Chưa đề nghị phát hành.
 
@@ -12,30 +12,30 @@ RC-2 ddfab9f là bằng chứng nội bộ. Giữ UAT ngày 19/11 do không th�
 
 | Tệp | Nội dung đối chiếu |
 |---|---|
-| [00_Baseline_Inventory_and_Access_Report.xlsx](Evidence/QAQC/00_Project_Control/00_Baseline_Inventory_and_Access_Report.xlsx) | Quản lý cấu hình · EXC-HASH-001 · Sprint 4 |
-| [01_Document_Evidence_Gap_Analysis.xlsx](Evidence/QAQC/00_Project_Control/01_Document_Evidence_Gap_Analysis.xlsx) | Quản lý cấu hình · PCG • 19/11 · Hồi quy nội bộ · Cài đặt · EXC-HASH-001 · Sprint 4 |
-| [02_Cross_Document_Consistency_Register.xlsx](Evidence/QAQC/00_Project_Control/02_Cross_Document_Consistency_Register.xlsx) | Quản lý cấu hình · Cài đặt · Thanh toán · Sprint 4 · EXC-HASH-001 |
-| [03_Change_Log.xlsx](Evidence/QAQC/00_Project_Control/03_Change_Log.xlsx) | Quản lý cấu hình · Truy vết · Kiểm thử tích hợp · SonarQube · PCG • 19/11 · Sprint 4 |
-| [04_Decision_and_Assumption_Log.xlsx](Evidence/QAQC/00_Project_Control/04_Decision_and_Assumption_Log.xlsx) | Quản lý cấu hình · Trách nhiệm · PCG • 19/11 · Sprint 4 |
-| [Corrective_and_Preventive_Action_Register.xlsx](Evidence/Registers/Corrective_and_Preventive_Action_Register.xlsx) | PCG • 19/11 · RCA-02 • DEF-16 · Cài đặt · SonarQube · EXC-HASH-001 |
-| [Defect_Register.xlsx](Evidence/Registers/Defect_Register.xlsx) | RCA-02 • DEF-16 · Hồi quy nội bộ · Thanh toán · PCG • 19/11 |
-| [Environment_and_Configuration_Register.xlsx](Evidence/QAQC/03_QC_Test_Management/Environment_and_Configuration_Register.xlsx) | Kiểm thử tích hợp · Tải cục bộ · Cài đặt · Dữ liệu thử |
-| [Nonconformance_Register.xlsx](Evidence/Registers/Nonconformance_Register.xlsx) | Quản lý cấu hình · Cài đặt · PCG • 19/11 · EXC-HASH-001 |
-| [Open_Gaps_and_Limitations.xlsx](Evidence/QAQC/06_Final_Audit/Open_Gaps_and_Limitations.xlsx) | PCG • 19/11 · Hồi quy nội bộ · Quản lý cấu hình · Cài đặt · EXC-HASH-001 · Sprint 4 · SonarQube |
-| [Quality_Metrics_Dashboard.xlsx](Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dashboard.xlsx) | Truy vết · PCG • 19/11 · Kiểm thử tích hợp · SonarQube · Tải cục bộ · Sprint 4 |
-| [Quality_Metrics_Dictionary.xlsx](Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dictionary.xlsx) | Truy vết · PCG • 19/11 · SonarQube · Tải cục bộ · Sprint 4 |
-| [Quality_Objectives_and_Acceptance_Criteria.xlsx](Evidence/QAQC/01_SQA_Planning/Quality_Objectives_and_Acceptance_Criteria.xlsx) | QO-01 đến QO-07 |
-| [RTM_Master.xlsx](Evidence/Registers/RTM_Master.xlsx) | Truy vết · Hồi quy nội bộ · PCG • 19/11 |
-| [Report_Readiness_Checklist.xlsx](Evidence/QAQC/06_Final_Audit/Report_Readiness_Checklist.xlsx) | PCG • 19/11 · Quản lý cấu hình · Cài đặt · SonarQube · EXC-HASH-001 · Sprint 4 |
-| [Requirements_Baseline_and_Change_History.xlsx](Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Baseline_and_Change_History.xlsx) | Quản lý cấu hình · Truy vết · PCG • 19/11 |
-| [Retest_and_Regression_Matrix.xlsx](Evidence/QAQC/03_QC_Test_Management/Retest_and_Regression_Matrix.xlsx) | Hồi quy nội bộ · PCG • 19/11 · Thanh toán · RCA-02 • DEF-16 |
-| [Root_Cause_Analysis.xlsx](Evidence/Registers/Root_Cause_Analysis.xlsx) | RCA-02 • DEF-16 · Cài đặt · SonarQube · EXC-HASH-001 · PCG • 19/11 |
-| [SQA_Review_Checklists.xlsx](Evidence/QAQC/01_SQA_Planning/SQA_Checklists/SQA_Review_Checklists.xlsx) | Trách nhiệm · Quản lý cấu hình · Cài đặt · EXC-HASH-001 · SonarQube |
-| [SQA_Roles_and_Responsibilities.xlsx](Evidence/QAQC/01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx) | Trách nhiệm · PCG • 19/11 · Cài đặt |
-| [Test_Case_Catalog.xlsx](Evidence/Registers/Test_Case_Catalog.xlsx) | Truy vết · Dữ liệu thử · Thanh toán · Kiểm thử tích hợp |
-| [Test_Data_Catalog.xlsx](Evidence/QAQC/03_QC_Test_Management/Test_Data_Catalog.xlsx) | Dữ liệu thử · Thanh toán · Kiểm thử tích hợp |
-| [Test_Execution_Register.xlsx](Evidence/Registers/Test_Execution_Register.xlsx) | Kiểm thử tích hợp · Tải cục bộ · SonarQube · Thanh toán · Dữ liệu thử |
-| [UAT_Reconciliation.xlsx](Evidence/Registers/UAT_Reconciliation.xlsx) | PCG • 19/11 · Hồi quy nội bộ · TC-40 • NFR-01 |
+| [00_Baseline_Inventory_and_Access_Report.xlsx](Evidence/QAQC/00_Project_Control/00_Baseline_Inventory_and_Access_Report.xlsx) | Access_Summary • A1:E12 |
+| [01_Document_Evidence_Gap_Analysis.xlsx](Evidence/QAQC/00_Project_Control/01_Document_Evidence_Gap_Analysis.xlsx) | Gap_Analysis • A1:I13 |
+| [02_Cross_Document_Consistency_Register.xlsx](Evidence/QAQC/00_Project_Control/02_Cross_Document_Consistency_Register.xlsx) | Consistency_Register • A1:I24 |
+| [03_Change_Log.xlsx](Evidence/QAQC/00_Project_Control/03_Change_Log.xlsx) | Change_Log • A1:H11 |
+| [04_Decision_and_Assumption_Log.xlsx](Evidence/QAQC/00_Project_Control/04_Decision_and_Assumption_Log.xlsx) | Decisions_Assumptions • A1:G11 |
+| [Corrective_and_Preventive_Action_Register.xlsx](Evidence/Registers/Corrective_and_Preventive_Action_Register.xlsx) | CAPA_Register • C4:H8 • CAPA-01 đến CAPA-04 và ngoại lệ mã băm. |
+| [Defect_Register.xlsx](Evidence/Registers/Defect_Register.xlsx) | Defect_Register • A1:O26 |
+| [Environment_and_Configuration_Register.xlsx](Evidence/QAQC/03_QC_Test_Management/Environment_and_Configuration_Register.xlsx) | Environments • A1:J8 |
+| [Nonconformance_Register.xlsx](Evidence/Registers/Nonconformance_Register.xlsx) | Nonconformances • A1:J7 |
+| [Open_Gaps_and_Limitations.xlsx](Evidence/QAQC/06_Final_Audit/Open_Gaps_and_Limitations.xlsx) | Open_Gaps_Limitations • A1:F10 |
+| [Quality_Metrics_Dashboard.xlsx](Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dashboard.xlsx) | Quality_Dashboard • A17:F25 • chỉ số nghiệm thu, RC-2 và giờ xác nhận. |
+| [Quality_Metrics_Dictionary.xlsx](Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dictionary.xlsx) | Metrics_Dictionary • A1:G21 |
+| [Quality_Objectives_and_Acceptance_Criteria.xlsx](Evidence/QAQC/01_SQA_Planning/Quality_Objectives_and_Acceptance_Criteria.xlsx) | Quality_Objectives • A1:J10 |
+| [RTM_Master.xlsx](Evidence/Registers/RTM_Master.xlsx) | RTM_Master • A4:Q68 • 65 dòng, 46 yêu cầu. Cột Q ghi ca có bằng chứng RC-2. |
+| [Report_Readiness_Checklist.xlsx](Evidence/QAQC/06_Final_Audit/Report_Readiness_Checklist.xlsx) | 32_Item_Completion_Checklist • D37:D40 • 20 đạt, 4 có giới hạn, 2 một phần hoặc thiếu xác nhận, 6 chưa đạt. |
+| [Requirements_Baseline_and_Change_History.xlsx](Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Baseline_and_Change_History.xlsx) | Requirements_Baseline • I4:I68 • truy vết RC-2. CR_History • tình trạng CR2. |
+| [Retest_and_Regression_Matrix.xlsx](Evidence/QAQC/03_QC_Test_Management/Retest_and_Regression_Matrix.xlsx) | Retest_Regression • A1:H11 |
+| [Root_Cause_Analysis.xlsx](Evidence/Registers/Root_Cause_Analysis.xlsx) | RCA_5Whys • A1:F7 |
+| [SQA_Review_Checklists.xlsx](Evidence/QAQC/01_SQA_Planning/SQA_Checklists/SQA_Review_Checklists.xlsx) | SQA_Review_Findings • A1:L13 |
+| [SQA_Roles_and_Responsibilities.xlsx](Evidence/QAQC/01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx) | SQA_Roles_RACI • A1:F10 |
+| [Test_Case_Catalog.xlsx](Evidence/Registers/Test_Case_Catalog.xlsx) | Test_Case_Catalog • O4:P72 • 69 ca, tách lượt đầu và bổ sung. |
+| [Test_Data_Catalog.xlsx](Evidence/QAQC/03_QC_Test_Management/Test_Data_Catalog.xlsx) | Test_Data_Catalog • A1:H12 |
+| [Test_Execution_Register.xlsx](Evidence/Registers/Test_Execution_Register.xlsx) | Historical_Runs_Summary • A18:N54 • 37 dòng kiểm chứng. Baseline_Reconciliation F:G • đối chiếu theo ca. |
+| [UAT_Reconciliation.xlsx](Evidence/Registers/UAT_Reconciliation.xlsx) | UAT_64_Reconciliation • G4:G67 • kết quả PCG. M4:O67 • hành vi, giới hạn và log. |
 
 ## Kế hoạch, rà soát và đánh giá
 

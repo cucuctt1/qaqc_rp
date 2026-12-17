@@ -6,6 +6,28 @@ Ngày 17/12/2026. Đối chiếu 7 nhóm trong feedback qaqc.docx theo 36 mã c�
 
 [Báo cáo](Report.pdf) · [Giải trình](Response.pdf) · [Hồi quy 36 mã](Regression.html) · [Đối soát giờ](Effort.md)
 
+## Kết quả rà soát theo phản biện vòng 1
+
+Mốc so sánh là `Đồ án QAQC.docx`. Phản biện nêu 7 nhóm. Nhóm triển khai tách thành 36 mã để truy vết. Cả 36 mã có vị trí giải trình. Số mã này không thể quy đổi thành tỷ lệ nghiệm thu.
+
+| Nhóm | Đã đối chiếu trong báo cáo | Giới hạn còn lại |
+|---|---|---|
+| 1. SQA qua các Sprint | Hình 2.1 và Bảng 2.4–2.5 nối cổng kiểm soát với hoạt động, người phụ trách và hồ sơ từng Sprint. | Kế hoạch lập ngày 02/12 là tài liệu hồi tố. Một số mốc thiếu biên bản chi tiết. |
+| 2. Kiểm thử và UAT | Bảng B.2 đối chiếu 64 ca. Sheet Hồi quy chỉ rõ phạm vi kiểm tra nội bộ của 36 mã. | Giữ 28/61 Must đạt. Có 25 ca một phần thiếu ghi chú chi tiết. PCG không thể tổ chức phiên mới nên QO-02 chưa đạt. |
+| 3. Phiên bản đánh giá | Bảng 3.7, 4.1 và 4.15–4.16 tách RC-2 ddfab9f khỏi RC-1 c54de06. | 49/49 là tổng hợp lịch sử. Một số phép kiểm RC-2 chỉ bao phủ từng hành vi. |
+| 4. Quản lý cấu hình | Mục 3.2.6 và Bảng 3.8 trình bày bảy hoạt động SCM. | CR2 thiếu phê duyệt chính thức. Máy 1 thiếu B01–B19. G5 và NC-04 còn mở. |
+| 5. Minh chứng thực nghiệm | Bảng 4.15–4.16 tách số đo công cụ. Bảng 4.6 và C.1 tách 21 lỗi dự án khỏi 12 lỗi huấn luyện. | DEV-EV-R1-008 đã bị loại khỏi số liệu. Chưa xác định được nguyên nhân lệch mã băm. Tải chỉ đo cục bộ. |
+| 6. Đo lường và chi phí | Bảng 2.7–2.8 tách chỉ số quy trình và sản phẩm. Bảng 5.3–5.4 nêu bốn nhóm chi phí cùng giả định. | 11 giờ của tám việc là dự toán. Không ghi nhận là chi phí thực tế. |
+| 7. Tiêu chuẩn và cải tiến | Bảng 5.5–5.9 nối CMMI và hướng dẫn ISO với RCA, CAPA và tình huống DEF-16. | Chưa xác nhận hiệu lực phòng ngừa dài hạn. CAPA-04 còn mở, độ phủ dòng toàn dự án là 7,6%. |
+
+### Đánh dấu thay đổi trong báo cáo
+
+Báo cáo vòng 1 có 38 bảng, bản sửa có 57 bảng. Đã kiểm tra toàn bộ chữ trong 19 bảng bổ sung và Bảng 4.11 viết lại từ Bảng 4.8 cũ, gồm cả hàng tiêu đề và nội dung 954 ô có chữ. Bảng G.2 dùng lại danh mục cuối bản gốc nên chỉ tô tiêu đề mới và các ô thay đổi. Hình 2.1 và 3.2 có viền vàng để giữ rõ chi tiết hình.
+
+Mục lục, danh mục hình và danh mục bảng có 43 dòng mới hoặc đổi tên và 109 dòng chỉ đổi số trang. Dòng chỉ đổi trang được tô ở số trang. Đã đối chiếu 79 tham chiếu trong bảng dưới và 37 tham chiếu trong bản giải trình với PDF 99 trang.
+
+## Chi tiết 36 mã
+
 | Yêu cầu | Trang V6 | Vị trí V7 | Kết quả đối chiếu và giới hạn |
 |---|---|---|---|
 | FB-001.1 | 22, 27 | [Bảng 2.4 tr. 22](Report.pdf#page=22), [Bảng 3.1 tr. 27](Report.pdf#page=27) | Hoạt động theo bảy Sprint và hồ sơ rà soát. |
@@ -23,10 +45,10 @@ Ngày 17/12/2026. Đối chiếu 7 nhóm trong feedback qaqc.docx theo 36 mã c�
 | FB-003.1 | 34, 59 | [Bảng 3.7 tr. 34](Report.pdf#page=34), [Bảng 4.15 tr. 58](Report.pdf#page=58) | Bảng 3.7 ghi RC-2 ddfab9f là bản đánh giá cuối. RC-1 c54de06 là mốc đối chứng. |
 | FB-003.2 | 41, 59, 60 | [Bảng 4.1 tr. 40](Report.pdf#page=40), [Bảng 4.15 tr. 58](Report.pdf#page=58), [Bảng 4.16 tr. 59](Report.pdf#page=59) | Phân biệt PHP 8.4.0 trên RC-1 ngày 16/12 với PHP 8.2.12 trên RC-2 và CSDL tạm. |
 | FB-003.3 | 59, 60 | [Bảng 4.15 tr. 58](Report.pdf#page=58), [Bảng 4.16 tr. 59](Report.pdf#page=59) | Có log Newman, Selenium và JMeter trên RC-2. Không thay số liệu lịch sử RC-1. |
-| FB-003.4 | 33, 60 | [Bảng 3.5 tr. 33](Report.pdf#page=33), [Bảng 4.16 tr. 59](Report.pdf#page=59), [Bảng 2.8 tr. 26](Report.pdf#page=26), [Bảng 5.1 tr. 60](Report.pdf#page=60) | Dashboard tách log CSDL và HTTP cho TC-11, TC-28. Các sổ Excel gốc giữ mốc cũ. |
+| FB-003.4 | 33, 60 | [Bảng 3.5 tr. 33](Report.pdf#page=33), [Bảng 4.16 tr. 59](Report.pdf#page=59), [Bảng 2.8 tr. 26](Report.pdf#page=26), [Bảng 5.1 tr. 60](Report.pdf#page=60) | Sheet Thực thi trong LocalTour-MinhChung.xlsx tách log CSDL và HTTP của TC-11, TC-28 theo từng lượt. |
 | FB-003.5 | 55, 60 | [Bảng 4.11 tr. 54](Report.pdf#page=54), [Bảng 4.16 tr. 59](Report.pdf#page=59), [Bảng 5.2 tr. 61](Report.pdf#page=61) | Không suy rộng 49/49 lịch sử hoặc tải máy cục bộ cho bản triển khai. |
 | FB-004.1 | 35 | [Bảng 3.8 tr. 35](Report.pdf#page=35) | Kế hoạch kiểm soát cấu hình, phê duyệt và khôi phục được đánh dấu là đề xuất. |
-| FB-004.2 | 35, 59 | [Bảng 3.8 tr. 35](Report.pdf#page=35), [Bảng 4.15 tr. 58](Report.pdf#page=58) | Định danh mã, SQL, tài liệu và bản thử bằng SHA. Có bundle và bản vá. |
+| FB-004.2 | 35, 59 | [Bảng 3.8 tr. 35](Report.pdf#page=35), [Bảng 4.15 tr. 58](Report.pdf#page=58) | Định danh mã, SQL, tài liệu và bản thử bằng SHA. Gói nộp lưu ba commit trong Evidence/RC2.bundle. |
 | FB-004.3 | 32, 35 | [Bảng 3.4 tr. 32](Report.pdf#page=32), [Bảng 3.8 tr. 35](Report.pdf#page=35) | CR2 chưa đủ bằng chứng phê duyệt chính thức, NC-01 chưa thể xác nhận đóng. CR2 khác RC-2. |
 | FB-004.4 | 35, 59 | [Bảng 3.8 tr. 35](Report.pdf#page=35), [Bảng 4.15 tr. 58](Report.pdf#page=58) | Lưu mốc phiên bản cha và ba commit con. RC-2 chưa push lên kho mã nguồn. |
 | FB-004.5 | 35, 84 | [Bảng 3.8 tr. 35](Report.pdf#page=35), [Bảng C.2 tr. 83](Report.pdf#page=83) | G5 và NC-04 còn mở. Chưa đề nghị phát hành. Máy 1 còn thiếu biên bản từng bước S6-05. |

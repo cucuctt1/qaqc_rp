@@ -1,5 +1,7 @@
 # Minh chứng LocalTour V7 · 17/12/2026
 
+Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọc theo mốc đo ở cột A hoặc loại minh chứng ở cột G. Sau khi giải nén toàn bộ gói, mở Excel và chọn tên tệp ở cột B. Nếu xem trên Drive, tra đường dẫn ở cột J trong thư mục V7 đã giải nén. Dòng 45–107 giữ 63 nguồn lịch sử.
+
 [Mở sổ Excel trong gói](LocalTour-MinhChung.xlsx) · [Mở trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit?usp=drivesdk&ouid=106078524946890317371&rtpof=true&sd=true)
 
 Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** ghi kết quả PCG 19/11 ở cột C, kết quả nội bộ ở cột E–H và ngày thử RC-2 ở cột J. Chưa có lượt PCG mới. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.

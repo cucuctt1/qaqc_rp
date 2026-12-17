@@ -1,18 +1,18 @@
 # Minh chứng LocalTour V7 · 17/12/2026
 
-Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọc theo mốc đo ở cột A hoặc loại minh chứng ở cột G. Sau khi giải nén toàn bộ gói, mở Excel và chọn tên tệp ở cột B. Nếu xem trên Drive, tra đường dẫn ở cột J trong thư mục V7 đã giải nén. Dòng 45–107 giữ 63 nguồn lịch sử.
+Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọc theo mốc đo ở cột A hoặc loại minh chứng ở cột G. Sau khi giải nén toàn bộ gói, mở Excel và chọn tên tệp ở cột B. Nếu xem trên Drive, tra đường dẫn ở cột J trong thư mục V7 đã giải nén. Dòng 45–107 giữ 63 nguồn lịch sử. Cột C ghi SHA-256 của tệp đúng như GitHub trả về. Bản sao cùng tên trong Evidence/ có thể có mã băm khác; với tệp trong gói, dùng SHA256SUMS.txt.
 
-[Mở sổ Excel trong gói](LocalTour-MinhChung.xlsx) · [Mở trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit?usp=drivesdk&ouid=106078524946890317371&rtpof=true&sd=true)
+[Mở sổ Excel trong gói](LocalTour-MinhChung.xlsx) · [Mở trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit)
 
 Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** ghi kết quả PCG 19/11 ở cột C, kết quả nội bộ ở cột E–H và ngày thử RC-2 ở cột J. Chưa có lượt PCG mới. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
 
-[Dashboard](Dashboard.html) · [Báo cáo](Report.pdf) · [Đối chiếu phản biện](Audit.md) · [Mã băm](SHA256SUMS.txt)
+[Sổ Excel](LocalTour-MinhChung.xlsx) · [Dashboard](Dashboard.html) (chỉ có trong thư mục làm việc) · [Báo cáo](Report.pdf) · [Đối chiếu phản biện](Audit.md) · [Mã băm](SHA256SUMS.txt)
 
-Bản đối chiếu gồm 24 sổ Excel, 18 tài liệu Markdown và phụ lục A–F. Khi đóng gói, cả 43 tệp khớp SHA-256 với tệp tương ứng trên Drive. Sau thời điểm này, dùng SHA256SUMS.txt để kiểm tra bản nộp. Các tệp trên Drive có thể tiếp tục thay đổi.
+Bản đối chiếu gồm 24 sổ Excel, 18 tài liệu Markdown và phụ lục A–F. Dùng SHA256SUMS.txt để kiểm tra bản nộp. Bản trên Drive có thể khác bản nộp.
 
 Tra cứu theo mã ngay trong từng bảng. Cột kết quả gốc giữ ngày kiểm thử. Các cột RC-2 ghi riêng bằng chứng nội bộ ngày 17/12. Đường dẫn Evidence/ tính từ thư mục V7. Liên kết tương đối trong tài liệu lịch sử sử dụng cấu trúc kho gốc.
 
-RC-2 ddfab9f là bằng chứng nội bộ. Giữ UAT ngày 19/11 do không thể tổ chức lại PCG. Tám việc Sprint 4 có tổng dự toán 11 giờ, chưa có xác nhận thực tế. Chưa đề nghị phát hành.
+RC-2 ddfab9f là bằng chứng nội bộ. Không tổ chức lại UAT trong khuôn khổ đồ án. 36 ca chưa xác nhận giữ kết quả PCG ngày 19/11. Tám việc Sprint 4 có tổng dự toán 11 giờ, chưa có xác nhận thực tế. Chưa đề nghị phát hành.
 
 ## Sổ quản lý và kiểm thử
 
@@ -70,14 +70,14 @@ RC-2 ddfab9f là bằng chứng nội bộ. Giữ UAT ngày 19/11 do không th�
 
 | Tệp | Nội dung đối chiếu |
 |---|---|
-| [PhuLuc_A-F.docx](Evidence/QAQC/PhuLuc_A-F.docx) | 23 ảnh xếp dọc, kèm bảng A–C |
+| [PhuLuc_A-F.docx](Evidence/QAQC/PhuLuc_A-F.docx) (chỉ có trong thư mục làm việc; bản nộp: [Phụ lục A–F trong báo cáo](Report.pdf#page=75)) | 23 ảnh xếp dọc, kèm bảng A–C |
 
 ## Nguồn lịch sử
 
-Giữ nguyên năm tệp nguồn được dẫn trong báo cáo. Các bản này dùng để tra lại phạm vi ban đầu.
+Năm tệp nguồn dưới đây được dẫn trong báo cáo nhưng không đóng gói trong ZIP. Bản lưu trên GitHub tại mốc fb477c6 dùng để tra lại phạm vi ban đầu.
 
-- S6-03 Hướng dẫn sử dụng.docx
-- S6-02 Hướng dẫn cài đặt.docx
-- BaoCao_Sprint3_LocalTour.docx
-- S6-04 Kế hoạch, checklist và kết quả UAT.xlsx
-- SRC-1 Mã nguồn ứng dụng.docx
+- [S6-03 Hướng dẫn sử dụng.docx](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/LocalTour%20-%20T%C3%A0i%20li%E1%BB%87u%20d%E1%BB%B1%20%C3%A1n%20v%C3%A0%20minh%20ch%E1%BB%A9ng%20ki%E1%BB%83m%20th%E1%BB%AD/S6-03%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20s%E1%BB%AD%20d%E1%BB%A5ng.docx)
+- [S6-02 Hướng dẫn cài đặt.docx](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/LocalTour%20-%20T%C3%A0i%20li%E1%BB%87u%20d%E1%BB%B1%20%C3%A1n%20v%C3%A0%20minh%20ch%E1%BB%A9ng%20ki%E1%BB%83m%20th%E1%BB%AD/S6-02%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20c%C3%A0i%20%C4%91%E1%BA%B7t.docx)
+- [BaoCao_Sprint3_LocalTour.docx](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/Tu%E1%BA%A7n%203/BaoCao_Sprint3_LocalTour.docx)
+- [S6-04 Kế hoạch, checklist và kết quả UAT.xlsx](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/LocalTour%20-%20T%C3%A0i%20li%E1%BB%87u%20d%E1%BB%B1%20%C3%A1n%20v%C3%A0%20minh%20ch%E1%BB%A9ng%20ki%E1%BB%83m%20th%E1%BB%AD/S6-04%20K%E1%BA%BF%20ho%E1%BA%A1ch%2C%20checklist%20v%C3%A0%20k%E1%BA%BFt%20qu%E1%BA%A3%20UAT.xlsx)
+- [SRC-1 Mã nguồn ứng dụng.docx](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/Nh%C3%B3m01_Qu%E1%BA%A3n%20L%C3%AD%20D%E1%BB%B1%20%C3%81n%20CNTT/LocalTour%20-%20T%C3%A0i%20li%E1%BB%87u%20d%E1%BB%B1%20%C3%A1n%20v%C3%A0%20minh%20ch%E1%BB%A9ng%20ki%E1%BB%83m%20th%E1%BB%AD/SRC-1%20M%C3%A3%20ngu%E1%BB%93n%20%E1%BB%A9ng%20d%E1%BB%A5ng.docx)

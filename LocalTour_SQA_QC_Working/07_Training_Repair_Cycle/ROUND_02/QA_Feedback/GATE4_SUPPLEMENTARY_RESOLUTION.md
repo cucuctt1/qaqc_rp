@@ -20,7 +20,7 @@
 
 ### 2.1. Kết quả SonarQube SAST (`SonarQube 26.11.0.134175`)
 
-Thư mục bằng chứng thô: `D:\dan\qaqc\rp\LocalTour_SQA_QC_Working\05_Evidence\training\round_02_gate4_fix\sonarqube\`
+Thư mục bằng chứng thô: `D:\<thu-muc>\LocalTour_SQA_QC_Working\05_Evidence\training\round_02_gate4_fix\sonarqube\`
 
 | Chỉ số SonarQube | `localtour-legacy-train` (`b6e648c`) | `localtour-recovery-r2` (`5fb5ba6`) | Nhận xét |
 |---|---:|---:|---|
@@ -41,7 +41,7 @@ Thư mục bằng chứng thô: `D:\dan\qaqc\rp\LocalTour_SQA_QC_Working\05_Evid
 
 ### 2.2. Kết quả chạy lại `TC-38` & Smoke UI Microsoft Edge `158.0.4370.45`
 
-Tệp bằng chứng thô: `D:\dan\qaqc\rp\LocalTour_SQA_QC_Working\05_Evidence\training\round_02_gate4_fix\gate4_tc38_and_edge_results.json`
+Tệp bằng chứng thô: `D:\<thu-muc>\LocalTour_SQA_QC_Working\05_Evidence\training\round_02_gate4_fix\gate4_tc38_and_edge_results.json`
 
 - **Môi trường:** MariaDB `10.4.32` cô lập trên cổng `3309` (`db_localtour_gate4_retest`, 42 tệp SQL, `32` tour), PHP `8.4.0` (đã nạp `gd` + `fileinfo`) trên `http://127.0.0.1:8088` với router tĩnh độc lập; dọn sạch hoàn toàn sau khi chạy.
 - **`TC-38` (`PASS` — 6/6 bước):**
@@ -63,7 +63,7 @@ Tệp bằng chứng thô: `D:\dan\qaqc\rp\LocalTour_SQA_QC_Working\05_Evidence\
 
 ## 3. Các hạng mục vẫn nằm ngoài phạm vi cục bộ (Không tự ý giả lập)
 
-1. **Tích hợp ngoài (Staging/Sandbox):** VNPay sandbox, VietQR thật, SMTP/email ngoài, Google/Facebook OAuth thật (không có khóa/tài khoản staging trong phạm vi máy cục bộ).
+1. **Tích hợp ngoài (Staging/Sandbox):** VNPay sandbox, VietQR thật, SMTP/email ngoài và chức năng ngoài phạm vi chính thức (không có khóa/tài khoản staging trong phạm vi máy cục bộ).
 2. **Nghiệm thu UAT chính thức (`UAT-01`–`UAT-64`):** Cần biên bản ký duyệt của PCG / khách hàng đại diện trên môi trường staging.
 
 ## 4. Kết luận Cổng 4

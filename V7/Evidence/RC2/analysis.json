@@ -12,7 +12,7 @@
     "-Dsonar.sourceEncoding=UTF-8",
     "-Dsonar.scanner.skipJreProvisioning=true",
     "-Dsonar.scanner.skipNodeProvisioning=true",
-    "-Dsonar.coverageReportPaths=C:\\Users\\phong\\AppData\\Local\\Temp\\qaqcV3_1749\\coverage.xml"
+    "-Dsonar.coverageReportPaths=C:\\Users\\<user-2>\\AppData\\Local\\Temp\\qaqcV3_1749\\coverage.xml"
   ],
   "mode": {
     "mode": "STANDARD_EXPERIENCE",

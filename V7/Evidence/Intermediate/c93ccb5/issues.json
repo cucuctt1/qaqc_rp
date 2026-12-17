@@ -74,7 +74,7 @@
       "message": "\"tabindex\" should only be declared on interactive elements.",
       "effort": "5min",
       "debt": "5min",
-      "author": "nguyentuankhoiteleman@gmail.com",
+      "author": "<email-thanh-vien>",
       "tags": [
         "accessibility"
       ],

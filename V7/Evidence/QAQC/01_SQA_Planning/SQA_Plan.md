@@ -19,7 +19,7 @@ Thiết lập khung đảm bảo chất lượng (QA — định hướng quy tr
 ## 2. Tổng quan sản phẩm và kiến trúc đã kiểm chứng
 - **Ứng dụng:** PHP 8.2+ thuần, MVC tự xây, không dùng Composer/framework (`44` controller, `36` model, `12` service, `67` view, `152` route: `73 GET`, `79 POST`).
 - **Cơ sở dữ liệu:** MariaDB/MySQL (`utf8mb4`), `42` script đánh số (`01`–`42`) + `db_localtour.sql`, gồm **40 bảng** và **184 stored procedure**. 100% truy cập dữ liệu qua `Core\Database::call()` có tham số và whitelist tên procedure.
-- **Tích hợp:** VNPay sandbox (HMAC-SHA512), VietQR (đối chiếu thủ công), Leaflet/Overpass API, Google OAuth 2.0 (tùy chọn).
+- **Tích hợp:** VNPay sandbox (HMAC-SHA512), VietQR (đối chiếu thủ công).
 
 ## 3. Phân định QA vs QC và bản đồ hoạt động theo giai đoạn
 
@@ -38,7 +38,8 @@ Người phụ trách xác nhận kiểm tra kết quả và nguồn minh chứn
 
 ## 4. Tiêu chuẩn, Quản lý cấu hình và Quản lý lỗi
 - **Chuẩn tham chiếu:** ISO/IEC/IEEE 29119-2/3, ISO/IEC 25010 (chỉ áp dụng đặc tính đo được), ISTQB CTFL v4.0.1.
-- **Quản lý cấu hình.** Dùng c54de06 để đối chứng và ddfab9f để kiểm tra cuối. Lưu ba commit trong Evidence/RC2.bundle. RC-1 c54de06 là mốc so sánh. RC-2 ddfab9f gồm ba commit sau RC-1, lưu trong Evidence/RC2.bundle. [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7) ghi Lê Minh Anh duyệt ngày 13/11/2026. Cần đối chiếu thêm FR-31–36 của đợt 15/11. Sổ NC-01 chưa ghi nhận đóng.
+- **Quản lý cấu hình:** Không sửa trực tiếp nhánh `main` hay tệp baseline Drive; mọi bổ sung đi qua nhánh riêng (`qa/sqa-qc-completion`) và `03_Change_Log.xlsx`.
+  - *Cập nhật 17/12/2026:* dùng RC-1 c54de06 để đối chứng và RC-2 ddfab9f để kiểm tra cuối; ba commit sau RC-1 lưu trong Evidence/RC2.bundle. [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7): Lê Minh Anh (PCG) là người duyệt CR2; quyết định được ghi vào phiếu ngày 17/12/2026. NC-01 còn mở. Đóng khi có căn cứ duyệt CR2 lưu tại thời điểm và đã đối chiếu FR-31–36 của đợt 15/11.
 - **Quản lý lỗi & Nonconformance:** Phân biệt lỗi sản phẩm (`DEF-01`–`DEF-21` trong `Defect_Register.xlsx`) với điểm không phù hợp quy trình/hồ sơ (`NC-01`–`NC-04` trong `Nonconformance_Register.xlsx`).
 
 ## 5. Điều kiện vào / ra và giới hạn

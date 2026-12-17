@@ -2,7 +2,7 @@ LocalTour – cài database
 OK        mysql: C:\xampp\mysql\bin\mysql.exe
 OK        Kết nối MySQL 127.0.0.1:3309 (tài khoản root, 10.4.32-MariaDB)
 OK        Dùng database trống db_localtour_rc1_c54de06 (đặt bảng mã utf8mb4_unicode_ci)
-          Import 42 file từ D:\dan\LocalTour_Project\src\database:
+          Import 42 file từ D:\<thu-muc>\LocalTour_Project\src\database:
 OK        01_schema.sql (0,8 giây)
 OK        02_seed.sql (0,2 giây)
 OK        03_procedures_LTP.sql (0,1 giây)

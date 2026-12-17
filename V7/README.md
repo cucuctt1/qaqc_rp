@@ -1,16 +1,16 @@
 # LocalTour · V7 · 17/12/2026
 
-Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọc theo mốc đo ở cột A hoặc loại minh chứng ở cột G. Sau khi giải nén toàn bộ gói, mở Excel và chọn tên tệp ở cột B. Nếu xem trên Drive, tra đường dẫn ở cột J trong thư mục V7 đã giải nén. Dòng 45–107 giữ 63 nguồn lịch sử.
+Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọc theo mốc đo ở cột A hoặc loại minh chứng ở cột G. Sau khi giải nén toàn bộ gói, mở Excel và chọn tên tệp ở cột B. Nếu xem trên Drive, tra đường dẫn ở cột J trong thư mục V7 đã giải nén. Dòng 45–107 giữ 63 nguồn lịch sử. Cột C ghi SHA-256 của tệp đúng như GitHub trả về. Bản sao cùng tên trong Evidence/ có thể có mã băm khác; với tệp trong gói, dùng SHA256SUMS.txt.
 
-[Mở sổ Excel trong gói](LocalTour-MinhChung.xlsx) · [Mở trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit?usp=drivesdk&ouid=106078524946890317371&rtpof=true&sd=true)
+[Mở sổ Excel trong gói](LocalTour-MinhChung.xlsx) · [Mở trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit)
 
 Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** ghi kết quả PCG 19/11 ở cột C, kết quả nội bộ ở cột E–H và ngày thử RC-2 ở cột J. Chưa có lượt PCG mới. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
 
-Giải nén toàn bộ. Mở [giải trình](Response.pdf) và [ma trận 36 yêu cầu phản biện](Audit.md). Báo cáo trang 58–59 trình bày RC-2. [Dashboard](Dashboard.html) ghép dữ liệu tại ngày 17/12, các sổ gốc giữ lịch sử.
+Giải nén toàn bộ. Mở [giải trình](Response.pdf) và [ma trận 36 yêu cầu phản biện](Audit.md). Báo cáo trang 58–59 trình bày RC-2. [Sổ Excel](LocalTour-MinhChung.xlsx) và [Dashboard](Dashboard.html) (Dashboard chỉ có trong thư mục làm việc) ghép dữ liệu tại ngày 17/12, các sổ gốc giữ lịch sử.
 
-**Bản đánh giá cuối là RC-2 (ddfab9f).** RC-1 (c54de06) dùng để đối chứng. V7 giữ nguyên log kỹ thuật của V6. [Danh mục 43 minh chứng](Evidence-Index.md) dẫn đến các sổ, tài liệu và phụ lục đã đồng bộ với Drive. Tra theo mã trên các trang tính nghiệp vụ. Trong UAT_64_Reconciliation, cột G giữ kết quả PCG và cột M–O ghi phạm vi kiểm tra nội bộ, giới hạn và log. Không phát sinh lượt kiểm thử sản phẩm mới. G5 và NC-04 còn mở, nhóm chưa đề nghị phát hành.
+**Bản đánh giá cuối là RC-2 (ddfab9f).** RC-1 (c54de06) dùng để đối chứng. V7 giữ nguyên log kỹ thuật của V6. [Danh mục 43 minh chứng](Evidence-Index.md) dẫn đến các sổ, tài liệu và phụ lục của bản nộp. Tra theo mã trên các trang tính nghiệp vụ. Trong UAT_64_Reconciliation, cột G giữ kết quả PCG và cột M–O ghi phạm vi kiểm tra nội bộ, giới hạn và log. Không phát sinh lượt kiểm thử sản phẩm mới. G5 và NC-04 còn mở, nhóm chưa đề nghị phát hành.
 
-**Kết quả nghiệm thu.** Không thể tổ chức phiên PCG mới trong đồ án. Giữ 28/61 Must đạt ngày 19/11, QO-02 chưa đạt, NC-04 mở. [Hồi quy](Regression.html) ghi phạm vi nội bộ của từng mã. UAT-Retest.html chỉ là mẫu dự phòng chưa có kết quả. [Đối soát chi phí](Effort.md) giữ 11 giờ dưới dạng dự toán.
+**Kết quả nghiệm thu.** Không tổ chức lại UAT trong khuôn khổ đồ án. 36 ca chưa xác nhận giữ kết quả PCG ngày 19/11: 28/61 Must đạt, QO-02 chưa đạt, NC-04 mở. [Hồi quy](Regression.html) ghi phạm vi nội bộ của từng mã. [UAT-Retest.html](UAT-Retest.html) (chỉ có trong thư mục làm việc) là mẫu dự phòng chưa có kết quả. [Đối soát chi phí](Effort.md) giữ 11 giờ dưới dạng dự toán.
 
 ## Lượt kiểm thử bổ sung ngày 17/12
 
@@ -20,7 +20,7 @@ Với TC-11 và TC-28, mở [log CSDL](Evidence/RC2.txt) cho lượt đầu. T�
 
 Các tệp modules/*.log là 9 lượt độc lập, dùng CSDL mẫu riêng, có lặp các kiểm tra TC-11 và TC-28 của hàm hỗ trợ. Không cộng tổng dòng PASS. Bộ thử catalog điều chỉnh trạng thái hiển thị nên có 27 tour, khác 29 tour lúc chạy Postman. Phép thử TC-08 dùng hai phiên gửi nối tiếp. Thanh toán mô phỏng, không phát sinh giao dịch ở cổng ngoài. Trình khách Python trong modules6.py mô phỏng cách trình duyệt xử lý cookie trên loopback, không dùng để xác nhận chính sách HTTPS. Edge kiểm tra phiên bằng trình duyệt thật. Hai lần chạy đầu thiếu tệp hỗ trợ .mjs ở thư mục tạm. Các log cuối đã chạy lại với tệp đi kèm.
 
-Chạy từ gốc kho QA trên bản sao gói, mỗi lệnh nhận đường dẫn đến bản sao RC-2 sạch. Script ghi vào results6 cạnh mã thử. Lưu stdout của extra6.py và web6.py vào log riêng. Giữ trống các cổng 45231, 43319, 43461–43469 và 43485. Cần Python có selenium, Edge 159 và msedgedriver.exe tương ứng cạnh web6.py, Apache JMeter 5.6.3 trong apache-jmeter-5.6.3, JDK 25, Node và Newman 6 trong tool6/node_modules. Các bài Chrome sử dụng Playwright và Node của môi trường Codex tại đường dẫn trong bộ thử p0-followup. Các công cụ này không đóng gói trong ZIP.
+Chạy từ gốc kho QA trên bản sao gói, mỗi lệnh nhận đường dẫn đến bản sao RC-2 sạch. Script ghi vào results6 cạnh mã thử. Lưu stdout của extra6.py và web6.py vào log riêng. Giữ trống các cổng 45231, 43319, 43461–43469 và 43485. Cần Python có selenium, Edge 159 và msedgedriver.exe tương ứng cạnh web6.py, Apache JMeter 5.6.3 trong apache-jmeter-5.6.3, JDK 25, Node và Newman 6 trong tool6/node_modules. Các bài Chrome trong bộ thử p0-followup dùng Playwright và cần Node ≥ 18. Các script .py của bộ này đặt biến node_dir theo đường dẫn cố định của máy chạy gốc. Trước khi chạy modules6.py, sửa node_dir trong bản sao kho QA để thư mục đó có bin/node.exe và node_modules/playwright. Các công cụ này không đóng gói trong ZIP.
 
 ```powershell
 python V7/Evidence/Run6/web6.py V7/LocalTour-RC2
@@ -30,7 +30,7 @@ python V7/Evidence/Run6/extra6.py V7/LocalTour-RC2
 
 ## Mã nguồn
 
-[RC-1](https://github.com/kannar04/LocalTour_Project/commit/c54de0676dc8337fdce42628f0df734f793ef953) là mốc cha. RC-2 ddfab9febb55ca86e69b226f6c878b84aad8ea83 được tạo trong bản sao riêng. Evidence/RC2.bundle chứa ba commit sau RC-1, không chứa toàn bộ lịch sử. Evidence/RC2.patch là bản chênh lệch tương đương. Dùng bundle một lần theo hướng dẫn dưới đây từ thư mục V7, với quyền đọc kho mã nguồn. Cần Git hỗ trợ worktree và Python 3.10 trở lên.
+[RC-1](https://github.com/kannar04/LocalTour_Project/commit/c54de0676dc8337fdce42628f0df734f793ef953) là mốc cha. RC-2 ddfab9febb55ca86e69b226f6c878b84aad8ea83 được tạo trong bản sao riêng. Evidence/RC2.bundle chứa ba commit sau RC-1, không chứa toàn bộ lịch sử. Evidence/RC2.patch (chỉ có trong thư mục làm việc) là bản chênh lệch tương đương. Dùng bundle một lần theo hướng dẫn dưới đây từ thư mục V7, với quyền đọc kho mã nguồn. Cần Git hỗ trợ worktree và Python 3.10 trở lên.
 
 ```powershell
 git clone --no-checkout https://github.com/kannar04/LocalTour_Project.git LocalTour-RC2

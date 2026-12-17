@@ -28,7 +28,7 @@
       "message": "\"tabindex\" should only be declared on interactive elements.",
       "effort": "5min",
       "debt": "5min",
-      "author": "nguyentuankhoiteleman@gmail.com",
+      "author": "<email-thanh-vien>",
       "tags": [
         "accessibility"
       ],
@@ -76,7 +76,7 @@
       "message": "Make sure creating this cookie without the \"secure\" flag is safe here.",
       "effort": "5min",
       "debt": "5min",
-      "author": "manhle240406@gmail.com",
+      "author": "<email-thanh-vien>",
       "tags": [
         "cwe",
         "privacy",

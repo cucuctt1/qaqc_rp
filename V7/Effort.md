@@ -15,6 +15,6 @@
 
 ## Bằng chứng đối chiếu
 
-Báo cáo Sprint 4 ghi thử sớm 02/11, 42/42 ca đạt và demo ngày 04/11. Hồ sơ ghi hai lỗi nhẹ DEF-10 và DEF-11. [Commit 027ea78](https://github.com/kannar04/LocalTour_Project/commit/027ea78) ngày 03/11 sửa ba tệp giao diện. Ngày commit khác ngày kiểm lại ghi trong báo cáo. Chưa quy hai lỗi nhẹ cho dòng sửa lỗi ưu tiên cao. Không suy ra số giờ từ commit.
+Báo cáo Sprint 4 ghi thử sớm 02/11, 42/42 ca đạt và demo ngày 04/11. Hồ sơ ghi hai lỗi nhẹ DEF-10 và DEF-11. [Commit 3e2f333](https://github.com/kannar04/LocalTour_Project/commit/3e2f33321c83ba29d332d9b46136280371e2a554) ngày 02/11 trên nhánh test_2 là commit đầu tiên của bản sửa ba tệp giao diện, cùng ngày kiểm lại ghi trong Defect_Register. [Commit 027ea78](https://github.com/kannar04/LocalTour_Project/commit/027ea78) ngày 03/11 đưa cùng thay đổi vào nhánh dev. Chưa quy hai lỗi nhẹ cho dòng sửa lỗi ưu tiên cao. Không suy ra số giờ từ commit.
 
 **Kết luận V7.** Chưa có xác nhận thời lượng từng việc. Giữ trống cột giờ xác nhận. Giữ nguyên 190 giờ kế hoạch WBS, 179 giờ kế hoạch và 191,2 giờ ghi ở cột thực hiện trong Effort Log. Sổ có cả số ước tính. Tổng 202,2 giờ chỉ khớp theo giả định dùng đúng 11 giờ dự toán. Không cộng 11 giờ vào chi phí chất lượng thực tế. Không cần chờ xác nhận để hoàn tất đối chiếu hồ sơ.

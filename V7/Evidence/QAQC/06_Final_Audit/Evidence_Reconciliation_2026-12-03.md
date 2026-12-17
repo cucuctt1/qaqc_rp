@@ -115,7 +115,7 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 
 | Số lượng và vị trí | Hướng xử lý đề xuất | Điều kiện đóng |
 | --- | --- | --- |
-| 5 BUG về nhãn trường nhập, `account/partials/email_verify.php` và `account/settings.php` | Frontend bổ sung liên kết nhãn cho năm trường. | Kiểm tra tên truy cập của từng trường và quét lại đúng commit. |
+| 5 BUG về nhãn trường nhập, một tệp trong `account/partials/` (chức năng ngoài phạm vi chính thức) và `account/settings.php` | Frontend bổ sung liên kết nhãn cho năm trường. | Kiểm tra tên truy cập của từng trường và quét lại đúng commit. |
 | 2 CODE_SMELL về focus và thuộc tính hỗ trợ tiếp cận, `tours/compare.php` | Frontend rà thứ tự focus và trạng thái ẩn của phần tử ở trang so sánh. | Kiểm thử bàn phím và quét lại đúng commit. |
 | 1 VULNERABILITY cảnh báo cờ Secure của cookie phiên, `core/Auth.php` | Nhóm phụ trách xác thực rà chính sách cookie theo cấu hình HTTPS và xác nhận rủi ro còn lại. | Ghi quyết định xử lý và xác nhận thuộc tính cookie trong môi trường bàn giao. |
 

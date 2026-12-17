@@ -1,0 +1,20 @@
+{
+  "sha": "ddfab9febb55ca86e69b226f6c878b84aad8ea83",
+  "version": "26.11.0.134175",
+  "task": "28205a33-71c2-4303-b26a-fa16fe6cfaf0",
+  "time": "2026-12-17T01:39:39+0700",
+  "analysis": "7ef237ef-9eff-4d9a-aea7-a8940bb50df6",
+  "params": [
+    "-Dsonar.projectKey=localtour-rc2-v5",
+    "-Dsonar.projectVersion=RC-2",
+    "-Dsonar.scm.revision=ddfab9febb55ca86e69b226f6c878b84aad8ea83",
+    "-Dsonar.sources=.",
+    "-Dsonar.sourceEncoding=UTF-8",
+    "-Dsonar.scanner.skipJreProvisioning=true",
+    "-Dsonar.scanner.skipNodeProvisioning=true"
+  ],
+  "mode": {
+    "mode": "STANDARD_EXPERIENCE",
+    "modified": true
+  }
+}

@@ -1,0 +1,7 @@
+[PASS] SEL-01 - Home page loads without PHP fatal error (1497ms)
+[PASS] SEL-02 - Tours catalog page renders (124ms)
+[PASS] SEL-03 - Login page renders email/password form (204ms)
+[PASS] SEL-04 - Unauthenticated /admin redirects to login (87ms)
+
+Summary: 4 passed, 0 failed.
+

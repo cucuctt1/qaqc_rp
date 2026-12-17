@@ -1,0 +1,128 @@
+diff --git a/src/app/views/account/partials/email_verify.php b/src/app/views/account/partials/email_verify.php
+index cd86fbd..d2dc159 100644
+--- a/src/app/views/account/partials/email_verify.php
++++ b/src/app/views/account/partials/email_verify.php
+@@ -115,7 +115,8 @@ if ($evVerified && $evVerifyErrors !== [] && $evSuccess === '') {
+ <?php endif; ?>
+                                 <form action="<?= e(url('/tai-khoan/email/change')) ?>" method="post" novalidate>
+                                     <?= csrf_field() ?>
+-                                    <input class="sr-only" type="email" name="username" value="<?= e($account['email']) ?>" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
++                                    <label class="sr-only" for="email-change-username">Email tài khoản hiện tại</label>
++                                    <input class="sr-only" id="email-change-username" type="email" name="username" value="<?= e($account['email']) ?>" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
+ <?php $evError = (string) ($evChangeErrors['new_email'] ?? ''); ?>
+                                     <div class="lt-field">
+                                         <label class="lt-field__label" for="email-new">Email mới</label>
+diff --git a/src/app/views/account/settings.php b/src/app/views/account/settings.php
+index f7fef5d..d846a1b 100644
+--- a/src/app/views/account/settings.php
++++ b/src/app/views/account/settings.php
+@@ -152,7 +152,7 @@ $focusField = array_key_first(array_diff_key($profileErrors, ['form' => true]))
+     $describedBy = trim(($field['hint'] !== '' ? $id . '-hint ' : '') . ($hasCounter ? $id . '-count ' : '') . ($error !== '' ? $id . '-error' : ''));
+     $value = (string) ($old[$name] ?? '');
+     $remaining = $hasCounter ? (int) $field['maxlength'] - mb_strlen($value) : 0;
+-    $attributes = 'id="' . e($id) . '" name="' . e($name) . '" autocomplete="' . e($field['autocomplete']) . '"'
++    $attributes = 'name="' . e($name) . '" autocomplete="' . e($field['autocomplete']) . '"'
+         . ($field['required'] ? ' required' : '')
+         . ($error !== '' ? ' aria-invalid="true"' : '')
+         . ($describedBy !== '' ? ' aria-describedby="' . e($describedBy) . '"' : '')
+@@ -166,16 +166,16 @@ $focusField = array_key_first(array_diff_key($profileErrors, ['form' => true]))
+                                 <?= e($field['label']) ?><?php if ($field['optional']): ?> <span class="lt-field__optional">(không bắt buộc)</span><?php endif; ?>
+                             </label>
+ <?php if ($field['type'] === 'select'): ?>
+-                            <select class="lt-input lt-select<?= $error !== '' ? ' is-invalid' : '' ?>" <?= $attributes ?>>
++                            <select class="lt-input lt-select<?= $error !== '' ? ' is-invalid' : '' ?>" id="<?= e($id) ?>" <?= $attributes ?>>
+ <?php foreach ($field['options'] as $optionValue => $optionLabel): ?>
+                                 <option value="<?= e($optionValue) ?>"<?= (string) $optionValue === $value ? ' selected' : '' ?>><?= e($optionLabel) ?></option>
+ <?php endforeach; ?>
+                             </select>
+ <?php elseif ($field['type'] === 'date'): ?>
+-                            <input class="lt-input<?= $error !== '' ? ' is-invalid' : '' ?>" type="date" <?= $attributes ?>
++                            <input class="lt-input<?= $error !== '' ? ' is-invalid' : '' ?>" type="date" id="<?= e($id) ?>" <?= $attributes ?>
+                                    value="<?= e($value) ?>" min="<?= e($field['min']) ?>" max="<?= e($field['max']) ?>">
+ <?php else: ?>
+-                            <input class="lt-input<?= $error !== '' ? ' is-invalid' : '' ?><?= $hasCounter ? ' js-char-limit' : '' ?>" type="<?= e($field['type']) ?>" <?= $attributes ?>
++                            <input class="lt-input<?= $error !== '' ? ' is-invalid' : '' ?><?= $hasCounter ? ' js-char-limit' : '' ?>" type="<?= e($field['type']) ?>" id="<?= e($id) ?>" <?= $attributes ?>
+                                    value="<?= e($value) ?>" maxlength="<?= e($field['maxlength']) ?>"<?= isset($field['inputmode']) ? ' inputmode="' . e($field['inputmode']) . '"' : '' ?><?= $hasCounter ? ' data-count-id="' . e($id) . '-count"' : '' ?>>
+ <?php endif; ?>
+ <?php if ($hasCounter): ?>
+@@ -215,7 +215,8 @@ $focusField = array_key_first(array_diff_key($profileErrors, ['form' => true]))
+ 
+                     <form action="<?= e(url('/tai-khoan/password')) ?>" method="post" novalidate>
+                         <?= csrf_field() ?>
+-                        <input class="sr-only" type="email" name="username" value="<?= e($account['email']) ?>" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
++                        <label class="sr-only" for="password-username">Email tài khoản hiện tại</label>
++                        <input class="sr-only" id="password-username" type="email" name="username" value="<?= e($account['email']) ?>" autocomplete="username" tabindex="-1" aria-hidden="true" readonly>
+ <?php foreach ($passwordFields as $field): ?>
+ <?php
+     $name = $field['name'];
+diff --git a/src/app/views/tours/compare.php b/src/app/views/tours/compare.php
+index 8097c7c..ca06f18 100644
+--- a/src/app/views/tours/compare.php
++++ b/src/app/views/tours/compare.php
+@@ -69,7 +69,7 @@ $compareJson = json_encode($compareData, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_
+             </a>
+         </section>
+ <?php else: ?>
+-        <div class="lt-cmp-scroll" role="region" aria-label="Bảng so sánh tour, cuộn ngang trên màn hình nhỏ" tabindex="0">
++        <section class="lt-cmp-scroll" aria-label="Bảng so sánh tour, cuộn ngang trên màn hình nhỏ" tabindex="0">
+             <table class="lt-cmp-table lt-cmp-table--<?= e($count) ?>">
+                 <caption class="sr-only">So sánh <?= e($count) ?> tour: <?= e(implode(', ', array_column($headers, 'title'))) ?></caption>
+                 <thead>
+@@ -124,14 +124,14 @@ $compareJson = json_encode($compareData, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_
+                         </td>
+ <?php endforeach; ?>
+ <?php if ($emptySlots > 0): ?>
+-                        <td class="lt-cmp-cell lt-cmp-cell--empty" aria-hidden="true"></td>
++                        <td class="lt-cmp-cell lt-cmp-cell--empty"></td>
+ <?php endif; ?>
+                     </tr>
+ <?php endforeach; ?>
+                 </tbody>
+ <?php endforeach; ?>
+             </table>
+-        </div>
++        </section>
+         <p class="lt-field__hint lt-cmp-foot">Giá là giá thấp nhất của các lịch còn nhận đặt (tour chia gói: gói rẻ nhất). Giá đúng theo ngày, gói và số khách bạn chọn hiện ở trang đặt tour.</p>
+ <?php endif; ?>
+         <script type="application/json" id="compare-data"><?= $compareJson ?></script>
+diff --git a/src/core/Auth.php b/src/core/Auth.php
+index aea1847..66024e9 100644
+--- a/src/core/Auth.php
++++ b/src/core/Auth.php
+@@ -16,7 +16,7 @@ final class Auth
+     private const USER_KEY = 'auth_user';
+     private const CSRF_KEY = 'csrf_token';
+ 
+-    /** Mở session (nếu chưa mở) với cookie httponly, SameSite=Lax; secure khi chạy HTTPS. */
++    /** Mở session (nếu chưa mở) với cookie httponly, SameSite=Lax; luôn bật Secure. */
+     public static function start(): void
+     {
+         if (session_status() === PHP_SESSION_ACTIVE) {
+@@ -26,13 +26,8 @@ final class Auth
+         ini_set('session.use_strict_mode', '1');
+         ini_set('session.use_only_cookies', '1');
+         session_name('localtour_session');
+-        session_set_cookie_params([
+-            'lifetime' => 0,
+-            'path' => base_path_prefix() . '/',
+-            'secure' => self::isHttps(),
+-            'httponly' => true,
+-            'samesite' => 'Lax',
+-        ]);
++        ini_set('session.cookie_samesite', 'Lax');
++        session_set_cookie_params(0, base_path_prefix() . '/', '', true, true);
+         session_start();
+     }
+ 
+@@ -146,11 +141,4 @@ final class Auth
+     {
+         return is_string($value) && trim($value) !== '' ? $value : null;
+     }
+-
+-    private static function isHttps(): bool
+-    {
+-        $https = $_SERVER['HTTPS'] ?? '';
+-
+-        return ($https !== '' && strtolower((string) $https) !== 'off') || (int) ($_SERVER['SERVER_PORT'] ?? 0) === 443;
+-    }
+ }

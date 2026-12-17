@@ -1,0 +1,133 @@
+{
+  "total": 2,
+  "p": 1,
+  "ps": 500,
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 2
+  },
+  "effortTotal": 10,
+  "issues": [
+    {
+      "key": "44328712-c720-4661-a5f3-44869837180e",
+      "rule": "Web:S6845",
+      "severity": "MAJOR",
+      "component": "localtour-rc2-v5:app/views/tours/compare.php",
+      "project": "localtour-rc2-v5",
+      "line": 72,
+      "hash": "2799046dcb98248fd40ef1ddd2040582",
+      "textRange": {
+        "startLine": 72,
+        "endLine": 72,
+        "startOffset": 8,
+        "endOffset": 113
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "\"tabindex\" should only be declared on interactive elements.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "<email-thanh-vien>",
+      "tags": [
+        "accessibility"
+      ],
+      "creationDate": "2026-11-06T18:45:46+0700",
+      "updateDate": "2026-12-17T01:36:57+0700",
+      "type": "CODE_SMELL",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    },
+    {
+      "key": "0b24cf53-05d4-43f9-b088-ec7c18e4a5a7",
+      "rule": "php:S2092",
+      "severity": "MINOR",
+      "component": "localtour-rc2-v5:core/Auth.php",
+      "project": "localtour-rc2-v5",
+      "line": 29,
+      "hash": "11a78836becc431047bfe08ce8ab48dc",
+      "textRange": {
+        "startLine": 29,
+        "endLine": 29,
+        "startOffset": 8,
+        "endOffset": 33
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Make sure creating this cookie without the \"secure\" flag is safe here.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "<email-thanh-vien>",
+      "tags": [
+        "cwe",
+        "privacy",
+        "former-hotspot"
+      ],
+      "creationDate": "2026-10-25T17:04:41+0700",
+      "updateDate": "2026-12-17T01:38:21+0700",
+      "type": "VULNERABILITY",
+      "scope": "MAIN",
+      "quickFixAvailable": false,
+      "messageFormattings": [],
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "prioritizedRule": false,
+      "fromSonarQubeUpdate": false,
+      "internalTags": [],
+      "linkedTicketStatus": "NOT_LINKED"
+    }
+  ],
+  "components": [
+    {
+      "key": "localtour-rc2-v5",
+      "enabled": true,
+      "qualifier": "TRK",
+      "name": "LocalTour RC-2 V5",
+      "longName": "LocalTour RC-2 V5"
+    },
+    {
+      "key": "localtour-rc2-v5:core/Auth.php",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "Auth.php",
+      "longName": "core/Auth.php",
+      "path": "core/Auth.php"
+    },
+    {
+      "key": "localtour-rc2-v5:app/views/tours/compare.php",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "compare.php",
+      "longName": "app/views/tours/compare.php",
+      "path": "app/views/tours/compare.php"
+    }
+  ],
+  "facets": []
+}

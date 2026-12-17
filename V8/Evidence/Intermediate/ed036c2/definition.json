@@ -1,0 +1,98 @@
+{
+  "name": "LocalTour_SQA_Gate",
+  "conditions": [
+    {
+      "id": "e16c77c5-6040-43df-9103-6bcecbc91638",
+      "metric": "new_violations",
+      "op": "GT",
+      "error": "0",
+      "isCaycCondition": true
+    },
+    {
+      "id": "d2b92856-c9b4-4aed-8908-7e80ed48ad21",
+      "metric": "new_security_hotspots_reviewed",
+      "op": "LT",
+      "error": "100",
+      "isCaycCondition": true
+    },
+    {
+      "id": "eb6f383c-11d9-4111-acf6-c2fc3cd0c539",
+      "metric": "new_duplicated_lines_density",
+      "op": "GT",
+      "error": "3",
+      "isCaycCondition": true
+    },
+    {
+      "id": "116ac838-d81c-473f-a1c1-340349e72bb4",
+      "metric": "new_coverage",
+      "op": "LT",
+      "error": "80",
+      "isCaycCondition": true
+    },
+    {
+      "id": "c1aeef81-fc55-4905-a808-9ffb18b56e00",
+      "metric": "bugs",
+      "op": "GT",
+      "error": "0",
+      "isCaycCondition": false
+    },
+    {
+      "id": "3a7d9d96-b6e2-4a23-b169-1c0b8fea7b31",
+      "metric": "vulnerabilities",
+      "op": "GT",
+      "error": "0",
+      "isCaycCondition": false
+    },
+    {
+      "id": "26c81842-7df5-47c5-93d2-5b26dffbbe2d",
+      "metric": "security_hotspots_reviewed",
+      "op": "LT",
+      "error": "100",
+      "isCaycCondition": false
+    },
+    {
+      "id": "7e2d1027-4555-46a2-a82c-9a3bc903fede",
+      "metric": "duplicated_lines_density",
+      "op": "GT",
+      "error": "3.0",
+      "isCaycCondition": false
+    },
+    {
+      "id": "7f7fa308-c9e7-45d2-9fc3-ce70104d40ed",
+      "metric": "reliability_rating",
+      "op": "GT",
+      "error": "1",
+      "isCaycCondition": false
+    },
+    {
+      "id": "41aebb19-5b1b-4776-ab7b-2bf595e131c8",
+      "metric": "security_rating",
+      "op": "GT",
+      "error": "1",
+      "isCaycCondition": false
+    },
+    {
+      "id": "5330ca47-7001-4d6a-b3ba-38b89e15e066",
+      "metric": "sqale_rating",
+      "op": "GT",
+      "error": "1",
+      "isCaycCondition": false
+    }
+  ],
+  "isBuiltIn": false,
+  "actions": {
+    "rename": true,
+    "setAsDefault": true,
+    "copy": true,
+    "associateProjects": true,
+    "delete": true,
+    "manageConditions": true,
+    "delegate": true,
+    "manageAiCodeAssurance": false
+  },
+  "caycStatus": "over-compliant",
+  "isDefault": false,
+  "hasStandardConditions": true,
+  "hasMQRConditions": false,
+  "isAiCodeSupported": false
+}

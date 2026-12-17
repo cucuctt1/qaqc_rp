@@ -16,7 +16,7 @@
   1. **BLK-01.** Không tổ chức lại UAT trong khuôn khổ đồ án. 36 ca chưa xác nhận giữ kết quả PCG ngày 19/11 (64 ca: 28 đạt, 32 một phần, 2 không đạt, 2 bị chặn). QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở.
   2. `BLK-02` (High): S6-05 có hai máy độc lập (Máy 2, Máy 3) đủ B01–B19 và một lần kiểm tra trên máy QA (Máy 1, cùng hồ sơ người dùng với Máy 2). Máy 1: check_install 0 lỗi; bước create_admin lỗi; chưa có bảng B01–B19. QO-06 đạt nhờ Máy 2 và Máy 3.
   3. **BLK-03.** Regression.html đối chiếu 36 mã chưa đạt trọn vẹn. Có 25 ca một phần thiếu ghi chú chi tiết. Điểm thử đề nghị và log nội bộ không thay thế xác nhận của PCG.
-  4. **BLK-04.** Lê Minh Anh (PCG) là người duyệt CR2; quyết định được ghi vào [phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7) ngày 17/12/2026. NC-01 còn mở. Đóng khi có căn cứ duyệt CR2 lưu tại thời điểm và đã đối chiếu FR-31–36 của đợt 15/11.
+  4. **BLK-04.** Lê Minh Anh (PCG) là người duyệt CR2; quyết định được ghi vào [phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7) ngày 17/12/2026. NC-01 còn mở. Ngày 17/12, nhóm xác nhận FR-31–36 bổ sung ngày 15/11 thuộc CR2. CAPA-05 đề xuất đối chiếu phạm vi với hồ sơ lưu tại thời điểm duyệt trước khi đóng NC-01.
   5. **BLK-05.** JMeter 5.6.3 ghi 500/500 mẫu HTTP 200 với 20 người dùng ảo, 5 vòng, 5 tuyến. Trung bình 218,19 ms, p95 357 ms, tối đa 424 ms. Tốc độ 51,04 yêu cầu/giây theo khoảng 9,796 giây. Chưa đo lại trên hosting.
   6. **BLK-07.** Tám việc có tổng dự toán 11 giờ, chưa có giờ xác nhận. Giữ 190 giờ kế hoạch WBS, 179 giờ kế hoạch và 191,2 giờ ghi thực hiện trong Effort Log. 202,2 giờ là giả định. Không cộng 11 giờ vào CoQ thực tế.
 

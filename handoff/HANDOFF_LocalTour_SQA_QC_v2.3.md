@@ -2,7 +2,7 @@
 
 **17/12/2026 — Nhánh `qaqc-revision-v2-2026-12-17` — Mốc hồ sơ minh chứng `6d2a24f`**
 
-Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp tục trên V7 và một gói [LocalTour-V7.zip](../LocalTour-V7.zip). Sáu việc của [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md) giữ nguyên, trừ phần ghi rõ ở mục 3.
+Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp tục trên V7 và một gói [LocalTour-V7.zip](../LocalTour-V7.zip). **Đọc mục 6 để biết trạng thái mới nhất.** Mục 1–4 ghi nhận mốc trước khi đồng bộ, bao gồm mã băm cũ và những việc còn mở lúc đó.
 
 ## 1. Đã sửa
 
@@ -62,3 +62,18 @@ Nguồn là trao đổi với người dùng sau commit `b7e88a8`. Các thông t
 - **CR2.** Lê Minh Anh chấp thuận ngày 13/11/2026. Ngày 17/12, nhóm chuẩn hóa phiếu để phản ánh quyết định đã có. Nhóm xác nhận FR-31 đến FR-36 bổ sung ngày 15/11 thuộc phạm vi CR2 đã chấp thuận. Sau khi nộp, nhóm thông báo để PCG đọc. Phiếu hiện nêu FR-26 đến FR-30 và một số yêu cầu điều chỉnh. Khi giải trình, dẫn riêng xác nhận của nhóm về FR-31 đến FR-36 và giữ dấu vết hồ sơ 14/11 còn ghi chờ duyệt.
 - **Vòng 2.** Phong, Thức và Khôi cùng rà soát và chỉnh sửa hồ sơ sau phản biện, có sử dụng Codex và Claude để hỗ trợ. Khôi thực hiện các commit chỉnh sửa ngày 17/12. Chưa xác định được từng phần việc riêng từ lịch sử commit.
 - **Bảng 3.1.** Nhóm xác nhận Khôi rà soát mã nguồn ngày 02/12/2026 và Thức đối chiếu hồ sơ ngày 03/12/2026. Đây là hai hoạt động trước vòng chỉnh sửa sau phản biện.
+
+## 6. Sau đồng bộ ngày 17/12/2026
+
+Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md). Giữ một gói V7. SHA-256 hiện tại của ZIP là `e3446f48ef84d0b2debda59c89338c86e77680e58c1e4469a63952fced88f07a`.
+
+| Phần | Kết quả |
+|---|---|
+| Drive và phiên bản | Đã sao lưu theo mã băm, cập nhật tại chỗ 32 tệp, so lại 44/44 tệp có bản tương ứng trong V7. Giữ nguyên ID và quyền công khai. Các liên kết từ hai PDF tới hồ sơ vừa sửa dùng ID Drive. Giữ mốc Git cho nguồn lịch sử và log. |
+| Phân công | Trang 10–11 ghi việc chung của Phong, Thức, Khôi cùng công cụ hỗ trợ. Bảng 3.1 ghi nhận xác nhận bổ sung của nhóm ngày 17/12. |
+| CR2 | Đã phân biệt ngày duyệt, ngày chuẩn hóa và nguồn xác nhận FR-31–36. CAPA-05 tại dòng 9 sổ CAPA là đề xuất cho NC-01, chưa xác nhận hoàn thành hay đóng NC. |
+| Chỉ số và cấu hình | Bảng 2.8 trang 26 chỉ dùng 0,94 làm tham chiếu. Giải trình trang 4 đã sửa. Bổ sung 5 môi trường tại Environments dòng 9–13 theo Bảng 4.1. Bảng 4.11 giới hạn đến 16/12, các lượt 17/12 tra Bảng 4.14–4.16. |
+| Excel và liên kết | Tính lại và kiểm tra 179 ô công thức ở 3 sổ. Đã xử lý 85 cặp nguồn và đường dẫn ở 7 Markdown. Không còn đường dẫn tương đối thiếu đích trong Markdown của ZIP. Các liên kết GitHub và Drive cần mạng. |
+| Đóng gói | 100 trang báo cáo, 157 bookmark, 5 trang giải trình, 47 ý trả lời, 53 tham chiếu trang. Giải nén và kiểm tra 130 tệp, 129/129 mục băm trong ZIP, 135/135 mục trong thư mục V7. |
+
+**Còn theo dõi.** Chạy lại Turnitin bằng tài khoản môn học. Đối chiếu căn cứ duyệt lưu tại thời điểm và FR-31–36 trước khi đóng NC-01. Giữ nguyên phát hiện lịch sử D-14, D-16, D-19 và log kỹ thuật. Chưa sửa lịch sử Git hay tạo tag. Chủ sổ vẫn cần xem xét CAPA C6/C7 và RCA-04. Không có lượt chạy sản phẩm hay nghiệm thu PCG mới. Giữ phương án B cho UAT và 11 giờ dự toán.

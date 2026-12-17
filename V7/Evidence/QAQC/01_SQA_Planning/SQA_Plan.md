@@ -39,7 +39,7 @@ Người phụ trách xác nhận kiểm tra kết quả và nguồn minh chứn
 ## 4. Tiêu chuẩn, Quản lý cấu hình và Quản lý lỗi
 - **Chuẩn tham chiếu:** ISO/IEC/IEEE 29119-2/3, ISO/IEC 25010 (chỉ áp dụng đặc tính đo được), ISTQB CTFL v4.0.1.
 - **Quản lý cấu hình:** Không sửa trực tiếp nhánh `main` hay tệp baseline Drive; mọi bổ sung đi qua nhánh riêng (`qa/sqa-qc-completion`) và `03_Change_Log.xlsx`.
-  - *Cập nhật 17/12/2026:* dùng RC-1 c54de06 để đối chứng và RC-2 ddfab9f để kiểm tra cuối; ba commit sau RC-1 lưu trong Evidence/RC2.bundle. [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7): Lê Minh Anh (PCG) là người duyệt CR2; quyết định được ghi vào phiếu ngày 17/12/2026. NC-01 còn mở. Đóng khi có căn cứ duyệt CR2 lưu tại thời điểm và đã đối chiếu FR-31–36 của đợt 15/11.
+  - *Cập nhật 17/12/2026:* dùng RC-1 c54de06 để đối chứng và RC-2 ddfab9f để kiểm tra cuối; ba commit sau RC-1 lưu trong Evidence/RC2.bundle. [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7): Lê Minh Anh (PCG) duyệt CR2 ngày 13/11/2026. Nhóm chuẩn hóa phiếu ngày 17/12/2026. NC-01 còn mở. Ngày 17/12, nhóm xác nhận FR-31–36 bổ sung ngày 15/11 thuộc CR2. CAPA-05 đề xuất đối chiếu phạm vi với hồ sơ lưu tại thời điểm duyệt trước khi đóng NC-01.
 - **Quản lý lỗi & Nonconformance:** Phân biệt lỗi sản phẩm (`DEF-01`–`DEF-21` trong `Defect_Register.xlsx`) với điểm không phù hợp quy trình/hồ sơ (`NC-01`–`NC-04` trong `Nonconformance_Register.xlsx`).
 
 ## 5. Điều kiện vào / ra và giới hạn

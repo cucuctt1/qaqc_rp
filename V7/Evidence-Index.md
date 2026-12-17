@@ -23,20 +23,20 @@ RC-2 ddfab9f là bằng chứng nội bộ. Không tổ chức lại UAT trong k
 | [02_Cross_Document_Consistency_Register.xlsx](Evidence/QAQC/00_Project_Control/02_Cross_Document_Consistency_Register.xlsx) | Consistency_Register • A1:I24 |
 | [03_Change_Log.xlsx](Evidence/QAQC/00_Project_Control/03_Change_Log.xlsx) | Change_Log • A1:H11 |
 | [04_Decision_and_Assumption_Log.xlsx](Evidence/QAQC/00_Project_Control/04_Decision_and_Assumption_Log.xlsx) | Decisions_Assumptions • A1:G11 |
-| [Corrective_and_Preventive_Action_Register.xlsx](Evidence/Registers/Corrective_and_Preventive_Action_Register.xlsx) | CAPA_Register • C4:H8 • CAPA-01 đến CAPA-04 và ngoại lệ mã băm. |
+| [Corrective_and_Preventive_Action_Register.xlsx](Evidence/Registers/Corrective_and_Preventive_Action_Register.xlsx) | CAPA_Register • A4:I9 • CAPA-01 đến CAPA-04, ngoại lệ mã băm dòng 8 và đề xuất CAPA-05 cho NC-01 dòng 9. |
 | [Defect_Register.xlsx](Evidence/Registers/Defect_Register.xlsx) | Defect_Register • A1:O26 |
-| [Environment_and_Configuration_Register.xlsx](Evidence/QAQC/03_QC_Test_Management/Environment_and_Configuration_Register.xlsx) | Environments • A1:J8 |
-| [Nonconformance_Register.xlsx](Evidence/Registers/Nonconformance_Register.xlsx) | Nonconformances • A1:J7 |
+| [Environment_and_Configuration_Register.xlsx](Evidence/QAQC/03_QC_Test_Management/Environment_and_Configuration_Register.xlsx) | Environments • A1:J13 |
+| [Nonconformance_Register.xlsx](Evidence/Registers/Nonconformance_Register.xlsx) | Nonconformances • A1:K7 |
 | [Open_Gaps_and_Limitations.xlsx](Evidence/QAQC/06_Final_Audit/Open_Gaps_and_Limitations.xlsx) | Open_Gaps_Limitations • A1:F10 |
 | [Quality_Metrics_Dashboard.xlsx](Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dashboard.xlsx) | Quality_Dashboard • A17:F25 • chỉ số nghiệm thu, RC-2 và giờ xác nhận. |
 | [Quality_Metrics_Dictionary.xlsx](Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dictionary.xlsx) | Metrics_Dictionary • A1:G21 |
 | [Quality_Objectives_and_Acceptance_Criteria.xlsx](Evidence/QAQC/01_SQA_Planning/Quality_Objectives_and_Acceptance_Criteria.xlsx) | Quality_Objectives • A1:J10 |
 | [RTM_Master.xlsx](Evidence/Registers/RTM_Master.xlsx) | RTM_Master • A4:Q68 • 65 dòng, 46 yêu cầu. Cột Q ghi ca có bằng chứng RC-2. |
 | [Report_Readiness_Checklist.xlsx](Evidence/QAQC/06_Final_Audit/Report_Readiness_Checklist.xlsx) | 32_Item_Completion_Checklist • D37:D40 • 20 đạt, 4 có giới hạn, 2 một phần hoặc thiếu xác nhận, 6 chưa đạt. |
-| [Requirements_Baseline_and_Change_History.xlsx](Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Baseline_and_Change_History.xlsx) | Requirements_Baseline • I4:I68 • truy vết RC-2. CR_History • tình trạng CR2. |
+| [Requirements_Baseline_and_Change_History.xlsx](Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Baseline_and_Change_History.xlsx) | Requirements_Baseline • I4:I68 • truy vết RC-2. CR_History • E5:G6 • quyết định 13/11 và phạm vi bổ sung 15/11. |
 | [Retest_and_Regression_Matrix.xlsx](Evidence/QAQC/03_QC_Test_Management/Retest_and_Regression_Matrix.xlsx) | Retest_Regression • A1:H11 |
 | [Root_Cause_Analysis.xlsx](Evidence/Registers/Root_Cause_Analysis.xlsx) | RCA_5Whys • A1:F7 |
-| [SQA_Review_Checklists.xlsx](Evidence/QAQC/01_SQA_Planning/SQA_Checklists/SQA_Review_Checklists.xlsx) | SQA_Review_Findings • A1:L13 |
+| [SQA_Review_Checklists.xlsx](Evidence/QAQC/01_SQA_Planning/SQA_Checklists/SQA_Review_Checklists.xlsx) | SQA_Review_Findings • A1:M13 |
 | [SQA_Roles_and_Responsibilities.xlsx](Evidence/QAQC/01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx) | SQA_Roles_RACI • A1:F10 |
 | [Test_Case_Catalog.xlsx](Evidence/Registers/Test_Case_Catalog.xlsx) | Test_Case_Catalog • O4:P72 • 69 ca, tách lượt đầu và bổ sung. |
 | [Test_Data_Catalog.xlsx](Evidence/QAQC/03_QC_Test_Management/Test_Data_Catalog.xlsx) | Test_Data_Catalog • A1:H12 |

@@ -2,7 +2,7 @@
 
 Ngày 17/12/2026. Đối chiếu 7 nhóm trong feedback qaqc.docx theo 36 mã của ma trận dự án. Đây là đánh giá nội bộ về hồ sơ. Kết luận của giảng viên và nghiệm thu sản phẩm là hai quyết định riêng.
 
-**Kết luận.** Có vị trí giải trình cho cả bảy nhóm. Còn 25 ca một phần thiếu mô tả chi tiết, phạm vi CR2 đợt 15/11 cần đối chiếu và tám việc chưa xác nhận giờ thực tế. QO-02 chưa đạt. Không suy ra quyết định của giảng viên từ số mục có giải trình.
+**Kết luận.** Có vị trí giải trình cho cả bảy nhóm. Còn 25 ca một phần thiếu mô tả chi tiết, NC-01 cần đối chiếu hồ sơ gốc và tám việc chưa xác nhận giờ thực tế. QO-02 chưa đạt. Không suy ra quyết định của giảng viên từ số mục có giải trình.
 
 [Báo cáo](Report.pdf) · [Giải trình](Response.pdf) · [Hồi quy 36 mã](Regression.html) · [Đối soát giờ](Effort.md)
 
@@ -15,7 +15,7 @@ Mốc so sánh là `Đồ án QAQC.docx`. Phản biện nêu 7 nhóm. Nhóm tri�
 | 1. SQA qua các Sprint | Hình 2.1 và Bảng 2.4–2.5 nối cổng kiểm soát với hoạt động, người phụ trách và hồ sơ từng Sprint. | Kế hoạch lập ngày 02/12 là tài liệu hồi tố. G1–G5 được hệ thống hóa khi lập báo cáo (12/2026), không vận hành như thủ tục trong Sprint. Một số mốc thiếu biên bản chi tiết. |
 | 2. Kiểm thử và UAT | Bảng B.2 đối chiếu 64 ca. Sheet Hồi quy chỉ rõ phạm vi kiểm tra nội bộ của 36 mã. | Giữ 28/61 Must đạt. Có 25 ca một phần thiếu ghi chú chi tiết. Không tổ chức lại UAT trong khuôn khổ đồ án nên QO-02 chưa đạt. |
 | 3. Phiên bản đánh giá | Bảng 3.7, 4.1 và 4.15–4.16 tách RC-2 ddfab9f khỏi RC-1 c54de06. | 49/49 là tổng hợp lịch sử. Một số phép kiểm RC-2 chỉ bao phủ từng hành vi. |
-| 4. Quản lý cấu hình | Mục 3.2.6 và Bảng 3.8 trình bày bảy hoạt động SCM. | Lê Minh Anh (PCG) là người duyệt CR2; quyết định được ghi vào phiếu ngày 17/12/2026. NC-01 còn mở. Máy 1 thiếu B01–B19. G5 và NC-04 còn mở. |
+| 4. Quản lý cấu hình | Mục 3.2.6 và Bảng 3.8 trình bày bảy hoạt động SCM. | Lê Minh Anh (PCG) duyệt CR2 ngày 13/11/2026. Nhóm chuẩn hóa phiếu ngày 17/12/2026. NC-01 còn mở. Máy 1 thiếu B01–B19. G5 và NC-04 còn mở. |
 | 5. Minh chứng thực nghiệm | Bảng 4.15–4.16 tách số đo công cụ. Bảng 4.6 và C.1 tách 21 lỗi dự án khỏi 12 lỗi huấn luyện. | DEV-EV-R1-008 đã bị loại khỏi số liệu. Chưa xác định được nguyên nhân lệch mã băm. Tải chỉ đo cục bộ. |
 | 6. Đo lường và chi phí | Bảng 2.7–2.8 tách chỉ số quy trình và sản phẩm. Bảng 5.3–5.4 nêu bốn nhóm chi phí cùng giả định. | 11 giờ của tám việc là dự toán. Không ghi nhận là chi phí thực tế. |
 | 7. Tiêu chuẩn và cải tiến | Bảng 5.5–5.9 nối CMMI và hướng dẫn ISO với RCA, CAPA và tình huống DEF-16. | Chưa xác nhận hiệu lực phòng ngừa dài hạn. CAPA-04 còn mở, độ phủ dòng toàn dự án là 7,6%. |
@@ -49,7 +49,7 @@ Mục lục, danh mục hình và danh mục bảng có 46 dòng mới, đổi t
 | FB-003.5 | Bảng 4.8 tr. 50; mới; Bảng 5.2 tr. 55 | [Bảng 4.11 tr. 55](Report.pdf#page=55), [Bảng 4.16 tr. 60](Report.pdf#page=60), [Bảng 5.2 tr. 62](Report.pdf#page=62) | Không suy rộng 49/49 lịch sử hoặc tải máy cục bộ cho bản triển khai. |
 | FB-004.1 | mới | [Bảng 3.8 tr. 36](Report.pdf#page=36) | Kế hoạch kiểm soát cấu hình, phê duyệt và khôi phục được đánh dấu là đề xuất. |
 | FB-004.2 | mới; mới | [Bảng 3.8 tr. 36](Report.pdf#page=36), [Bảng 4.15 tr. 59](Report.pdf#page=59) | Định danh mã, SQL, tài liệu và bản thử bằng SHA. Gói nộp lưu ba commit trong Evidence/RC2.bundle. |
-| FB-004.3 | Bảng 3.4 tr. 29; mới | [Bảng 3.4 tr. 33](Report.pdf#page=33), [Bảng 3.8 tr. 36](Report.pdf#page=36) | [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7) ghi Lê Minh Anh (PCG) là người duyệt. Quyết định “Duyệt” và ngày 13/11/2026 được ghi vào phiếu ngày 17/12/2026; hồ sơ ngày 14/11 (SRS v1.1, rủi ro R36, vấn đề I16) vẫn ghi CR2 chờ duyệt. NC-01 còn mở. Đóng khi có căn cứ duyệt CR2 lưu tại thời điểm và đã đối chiếu FR-31–36 của đợt 15/11. |
+| FB-004.3 | Bảng 3.4 tr. 29; mới | [Bảng 3.4 tr. 33](Report.pdf#page=33), [Bảng 3.8 tr. 36](Report.pdf#page=36) | [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7) ghi Lê Minh Anh (PCG) là người duyệt. Ngày duyệt là 13/11/2026. Nhóm chuẩn hóa phiếu vào ngày 17/12/2026. Hồ sơ ngày 14/11 (SRS v1.1, rủi ro R36, vấn đề I16) vẫn ghi CR2 chờ duyệt. NC-01 còn mở. Ngày 17/12, nhóm xác nhận FR-31–36 bổ sung ngày 15/11 thuộc CR2. CAPA-05 đề xuất đối chiếu phạm vi với hồ sơ lưu tại thời điểm duyệt trước khi đóng NC-01. |
 | FB-004.4 | mới; mới | [Bảng 3.8 tr. 36](Report.pdf#page=36), [Bảng 4.15 tr. 59](Report.pdf#page=59) | Lưu mốc phiên bản cha và ba commit con. RC-2 chưa push lên kho mã nguồn. |
 | FB-004.5 | mới; Bảng C.2 tr. 71 | [Bảng 3.8 tr. 36](Report.pdf#page=36), [Bảng C.2 tr. 84](Report.pdf#page=84) | G5 và NC-04 còn mở. Chưa đề nghị phát hành. Máy 1 còn thiếu biên bản từng bước S6-05. |
 | FB-004.6 | Bảng 3.4 tr. 29; mới | [Bảng 3.4 tr. 33](Report.pdf#page=33), [Bảng 3.8 tr. 36](Report.pdf#page=36) | Theo dõi NC-01–04 và kiểm tra tính toàn vẹn gói. Chưa đủ căn cứ đóng mọi NC. |
@@ -59,7 +59,7 @@ Mục lục, danh mục hình và danh mục bảng có 46 dòng mới, đổi t
 | FB-005.3 | mới; mới | [Bảng 4.3 tr. 43](Report.pdf#page=43), [Bảng 4.16 tr. 60](Report.pdf#page=60) | Bổ sung log Postman và Selenium đúng RC-2. API-10 kiểm tra sức chứa thuộc FR-14. |
 | FB-005.4 | mới; Bảng 5.3 tr. 58 | [Mục 3.2.5 tr. 36](Report.pdf#page=36), [Bảng 5.7 tr. 67](Report.pdf#page=67) | Giữ ngoại lệ EXC-HASH-001 và loại DEV-EV-R1-008 khỏi số liệu. |
 | FB-005.5 | Bảng 4.5 tr. 43; Bảng C.1 tr. 70 | [Bảng 4.6 tr. 48](Report.pdf#page=48), [Bảng C.1 tr. 82](Report.pdf#page=82) | Phân biệt 21 lỗi dự án với 12 lỗi chủ động đưa vào bài tập. |
-| FB-006.1 | mới; mới | [Bảng 2.7 tr. 26](Report.pdf#page=26), [Bảng 2.8 tr. 26](Report.pdf#page=26) | Bảng 2.8 tách kết quả cổng và tải theo bản. Mật độ lỗi tích lũy giữ KLOC tham chiếu RC-1. |
+| FB-006.1 | mới; mới | [Bảng 2.7 tr. 26](Report.pdf#page=26), [Bảng 2.8 tr. 26](Report.pdf#page=26) | Bảng 2.8 tách kết quả cổng và tải theo bản. Tỷ số 0,94 dùng 21 lỗi qua nhiều phiên bản và 22,331 KLOC của RC-1. Chỉ dùng để tham chiếu. |
 | FB-006.2 | mới; mới | [Bảng 5.3 tr. 64](Report.pdf#page=64), [Bảng 5.4 tr. 64](Report.pdf#page=64) | Bốn nhóm CoQ. 202,2 giờ chỉ là kịch bản ước tính. Không cộng 11 giờ dự toán vào thực tế. |
 | FB-007.1 | mới | [Bảng 5.5 tr. 65](Report.pdf#page=65) | Ánh xạ thực hành CMMI và ISO, đánh giá mức thực hiện và khoảng trống, không tuyên bố chứng nhận. |
 | FB-007.2 | Bảng 2.3 tr. 21; mới | [Bảng 2.3 tr. 21](Report.pdf#page=21), [Bảng 2.5 tr. 23](Report.pdf#page=23) | Vai trò PM, Dev, QA, QC, PCG và giới hạn độc lập của nhóm nhỏ. |

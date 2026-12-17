@@ -1,5 +1,7 @@
 # BÁO CÁO KIỂM THỬ HIỆU NĂNG (PERFORMANCE TEST REPORT)
 
+> Bản V7 dùng đường dẫn tương đối cho tệp trong gói. Các liên kết GitHub dẫn tới tài liệu lịch sử và cần kết nối mạng.
+
 - **Yêu cầu tham chiếu:** `NFR-03` — Thời gian hiện nội dung chính của `/tours` và `/tours/{id}` ≤ **3.000 ms (3 giây)**.
 - **Nguồn số liệu lịch sử (trích `Test Documentation LocalTour.xlsx`, Sheet `C.4 Hiệu năng`):**
 
@@ -20,7 +22,7 @@ JMeter 5.6.3 chạy `LocalTour_LoadTest.jmx` trên `test_1` (`f323b62`), localho
 | `/api/categories` | 50 | 32 ms | 0 |
 | Tổng | 150 | 45 ms | 0 |
 
-JMeter báo trung bình 18 ms, tối đa 68 ms và 16,1 mẫu/giây. Xem [JTL gốc](../05_Evidence/supplementary/2026-12-02-test_1/qa-results.jtl) và [báo cáo HTML nén](../05_Evidence/supplementary/2026-12-02-test_1/jmeter-html-report.zip).
+JMeter báo trung bình 18 ms, tối đa 68 ms và 16,1 mẫu/giây. Xem [JTL gốc](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/LocalTour_SQA_QC_Working/05_Evidence/supplementary/2026-12-02-test_1/qa-results.jtl) và [báo cáo HTML nén](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/LocalTour_SQA_QC_Working/05_Evidence/supplementary/2026-12-02-test_1/jmeter-html-report.zip).
 
 Kết quả trên chỉ áp dụng cho 150 mẫu của test_1. Các lượt sau được tính độc lập.
 

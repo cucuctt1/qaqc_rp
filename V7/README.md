@@ -59,6 +59,13 @@ Dùng Community 26.11.0.134175, Standard Experience, cùng 11 ngưỡng trong RC
 
 Đã chạy lại các công cụ tích hợp trên RC-2. Việc phát hành vẫn cần quyết định của PM và bằng chứng nghiệm thu độc lập. Chưa phát hành RC-2.
 
+## Cách đọc hồ sơ ngày 17/12
+
+- CR_History G5–G6 phân biệt ngày duyệt 13/11 với ngày chuẩn hóa phiếu 17/12. Nhóm xác nhận FR-31–36 thuộc CR2. NC-01 còn mở. CAPA-05 ở dòng 9 là đề xuất.
+- Environments, dòng 9–13 bổ sung năm mã theo Bảng 4.1. Bảng 4.11 dừng ở 16/12. Các lượt 17/12 được trình bày tại Bảng 4.14–4.16.
+- Tên chức năng xuất hiện trong log, mã thử hoặc kết quả quét chỉ phản ánh nội dung tệp đầu vào. Xác định phạm vi đã kiểm tra theo ca thử, phiên bản và kết quả tương ứng.
+- Tỷ số 0,94 dùng 21 lỗi tích lũy qua nhiều phiên bản và 22,331 KLOC của RC-1. Chưa đủ căn cứ đánh giá mật độ lỗi riêng RC-1.
+
 ## Kiểm tra gói
 
 Từ V7, chạy đoạn sau để tìm tệp thiếu hoặc sai mã băm. Danh mục không tự băm chính nó.

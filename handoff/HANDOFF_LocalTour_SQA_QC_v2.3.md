@@ -32,7 +32,7 @@ Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp t�
 
 | Việc | Ghi chú |
 |---|---|
-| Turnitin | Chạy lại với tài khoản môn học; Phụ lục H chưa đổi. |
+| Turnitin | Đã thay ảnh tại Phụ lục H trang 100. Ảnh do nhóm cung cấp cho Report_qaqc ghi chỉ số tương đồng 3%, loại trừ trích dẫn và thư mục tham khảo, không lọc theo kích thước nguồn. |
 | Drive | Bản trên Drive (sổ Excel, Phụ lục A–F, các sổ đăng ký) chưa khớp V7. Gộp vào việc 01 của v2.2. |
 | Log công cụ có tên chức năng ngoài phạm vi | Kết quả SonarQube, coverage.xml, opcounts.json, RC2.patch, rc4tests.py, rc5tests.py, RC2.txt dòng 19, 01_install_database.log, 03_check_install.log. Sửa sẽ làm sai minh chứng; nhóm quyết định giữ hay rút khỏi gói. |
 | Lịch sử Git công khai | Tham số `ouid` vẫn còn trong các commit cũ. Gắn tag cho `fb477c6` và giữ các commit đang được dẫn. |
@@ -65,7 +65,7 @@ Nguồn là trao đổi với người dùng sau commit `b7e88a8`. Các thông t
 
 ## 6. Sau đồng bộ ngày 17/12/2026
 
-Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md). Giữ một gói V7. SHA-256 hiện tại của ZIP là `3192d0fd798afa3640e0bc326ed409012cc39dcdf07499220a7ef4f99746fead`.
+Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md). Giữ một gói V7. SHA-256 hiện tại của ZIP là `a771afa226c7d5d72e3ea18d10e6cd0b7a47eb71ee57e6d02d22ca8b1f47b764`.
 
 ### Đối chiếu cuối ngày 17/12 theo hồ sơ có sẵn
 
@@ -82,4 +82,4 @@ Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_Loc
 | Excel và liên kết | Tính lại và kiểm tra 179 ô công thức ở 3 sổ. Đã xử lý 85 cặp nguồn và đường dẫn ở 7 Markdown. Không còn đường dẫn tương đối thiếu đích trong Markdown của ZIP. Các liên kết GitHub và Drive cần mạng. |
 | Đóng gói | 100 trang báo cáo, 157 bookmark, 5 trang giải trình, 47 ý trả lời, 53 tham chiếu trang. Giải nén và kiểm tra 130 tệp, 129/129 mục băm trong ZIP, 135/135 mục trong thư mục V7. |
 
-**Còn theo dõi.** Chạy lại Turnitin bằng tài khoản môn học. Đối chiếu căn cứ duyệt lưu tại thời điểm và FR-31–36 trước khi đóng NC-01. Giữ nguyên phát hiện lịch sử D-14, D-16, D-19 và log kỹ thuật. Chưa sửa lịch sử Git hay tạo tag. Chủ sổ vẫn cần xem xét CAPA C6/C7 và RCA-04. Không có lượt chạy sản phẩm hay nghiệm thu PCG mới. Giữ phương án B cho UAT và 11 giờ dự toán.
+**Còn theo dõi.** Đối chiếu căn cứ duyệt lưu tại thời điểm và FR-31–36 trước khi đóng NC-01. Giữ nguyên phát hiện lịch sử D-14, D-16, D-19 và log kỹ thuật. Chưa sửa lịch sử Git hay tạo tag. Chủ sổ vẫn cần xem xét CAPA C6/C7 và RCA-04. Không có lượt chạy sản phẩm hay nghiệm thu PCG mới. Giữ phương án B cho UAT và 11 giờ dự toán.

@@ -18,6 +18,11 @@ RTM có 65 dòng cho 46 mã duy nhất. Trong 19 cặp lặp cùng TC và UAT, 1
 
 Có 39/46 mã liên kết với ít nhất một phép kiểm RC-2. Tại NFR-09, [log thanh toán](../Run6/modules/payment.log) dòng 48 và 58 ghi nhận TC12_HISTORY_RECORDED và TC12_VIETQR_HISTORY_RECORDED. TC-12 chỉ xác minh phần nhật ký đối soát. Chưa chạy lại TC-48. TC-064 kiểm tra đọc cấu hình tạm. Danh mục ca giữ nhãn thiết kế lịch sử, còn cột Q của [RTM](../Registers/RTM_Master.xlsx) và trang Thực thi trong sổ tra cứu phản ánh hành vi đã thử.
 
+Cột L của RTM ghi kết quả lịch sử của các ca thiết kế ở cột I. Cột M tổng hợp kết quả PCG ngày 19/11 cho các mã ở cột J, lấy từ cột G của UAT_64_Reconciliation. Một ca có thể liên kết với nhiều yêu cầu. Đếm theo mã UAT duy nhất khi tính QO-02. Với NFR, các ca UAT chỉ cho biết bối cảnh sử dụng.
+
+- [TC-40](../QAQC/06_Final_Audit/TC40_Observation_Sheet.md) được ghi Pass trong sổ ngày 03/12. Ghi chép của PCG chưa xác nhận bước đọc thời hạn hoặc phí hủy. Mức xác minh chỉ là một phần.
+- [RC1-08](../Registers/Test_Execution_Register.xlsx) ghi PASS ngày 16/12 nhưng thiếu tệp gốc `RC1_Verification_Summary.json`. Chưa thể kiểm chứng độc lập lượt đo này. [RC1.txt](../RC1.txt) và [RC2.txt](../RC2.txt) thuộc các lượt kiểm tra ngày 17/12.
+
 ## Lượt kiểm thử bổ sung ngày 17/12
 
 Evidence/Run6 chứa các tệp gốc. Xem postman.json cho 15 yêu cầu, selenium.json cho 21 bước và load.jtl cho 500 mẫu. Phân vị theo hạng gần nhất. 500 / 9,796 = 51,04 yêu cầu/giây tính theo ranh giới mẫu, khác số tổng kết 50,5 của bộ đếm JMeter do khoảng đo. Chỉ đo máy chủ PHP cục bộ. API-10 trong collection giữ nhãn gốc FR-05, bảng đối chiếu áp dụng FR-14 cho sức chứa.

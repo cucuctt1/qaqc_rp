@@ -113,7 +113,7 @@ Bằng chứng thô: [s605_machine1_check_install.log](https://github.com/cucuct
 
 ## 6. Danh sách Hạng mục Bắt buộc Chờ Con người / Bên ngoài (Không giả lập)
 
-1. **`TC-40` (NFR-01):** Đã đóng ngày 03/12 theo phiên UAT độc lập của PCG 19/11 ([TC40_Observation_Sheet.md](TC40_Observation_Sheet.md), Handoff v1.9).
+1. **`TC-40` (NFR-01):** Sổ ghi đóng ngày 03/12 theo phiên PCG 19/11. Chưa xác minh được bước đọc hạn hủy ([TC40_Observation_Sheet.md](TC40_Observation_Sheet.md), Handoff v1.9).
 2. **PCG UAT Rerun (36 ca chờ) & S6-04 §8–9:** Cần PCG độc lập chạy lại và ký quyết định nghiệm thu.
    - *Cập nhật 17/12/2026:* Không tổ chức lại UAT trong khuôn khổ đồ án. 36 ca chưa xác nhận giữ kết quả PCG ngày 19/11 (64 ca: 28 đạt, 32 một phần, 2 không đạt, 2 bị chặn); QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở. Regression.html đối chiếu 36 mã chưa đạt trọn vẹn; 25 ca một phần thiếu ghi chú chi tiết. Log nội bộ không thay thế xác nhận của PCG.
 3. **`BLK-06` (VNPAY IPN URL): đã đóng 03/12.** Khôi đã khai báo IPN URL trên merchant sandbox; VNPAY gửi IPN tới site lúc 18:19 ([PAY-L9](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/LocalTour_SQA_QC_Working/05_Evidence/supplementary/2026-12-03-payment-sandbox/RESULTS.md)).

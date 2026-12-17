@@ -63,7 +63,7 @@ RC-2 ddfab9f là bằng chứng nội bộ. Không tổ chức lại UAT trong k
 | [SQA_Review_and_Audit_Plan.md](../QAQC/01_SQA_Planning/SQA_Review_and_Audit_Plan.md) | Trách nhiệm · Quản lý cấu hình · EXC-HASH-001 · SonarQube · PCG • 19/11 |
 | [SUPPLEMENT_Code_and_DB_Review_2026-12-02.md](../QAQC/01_SQA_Planning/Review_Records/SUPPLEMENT_Code_and_DB_Review_2026-12-02.md) | Bảo mật · RCA-02 • DEF-16 · SonarQube |
 | [Security_Test_Report.md](../QAQC/03_QC_Test_Management/Security_Test_Report.md) | Bảo mật · SonarQube · Thanh toán |
-| [TC40_Observation_Sheet.md](../QAQC/06_Final_Audit/TC40_Observation_Sheet.md) | TC-40 • NFR-01 · PCG • 19/11 |
+| [TC40_Observation_Sheet.md](../QAQC/06_Final_Audit/TC40_Observation_Sheet.md) | TC-40 • NFR-01 · PCG 19/11 · Chưa xác minh bước đọc hạn hủy |
 | [V14_Closure_Triage_and_NFR_2026-12-03.md](../QAQC/06_Final_Audit/V14_Closure_Triage_and_NFR_2026-12-03.md) | PCG • 19/11 · Hồi quy nội bộ · Thanh toán · Tải cục bộ |
 
 ## Phụ lục

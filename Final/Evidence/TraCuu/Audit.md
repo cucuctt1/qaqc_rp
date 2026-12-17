@@ -14,7 +14,7 @@ Mốc so sánh là `Đồ án QAQC.docx`. Phản biện nêu 7 nhóm. Nhóm tri�
 |---|---|---|
 | 1. SQA qua các Sprint | Hình 2.1 và Bảng 2.4–2.5 nối cổng kiểm soát với hoạt động, người phụ trách và hồ sơ từng Sprint. | Kế hoạch lập ngày 02/12 là tài liệu hồi tố. G1–G5 được hệ thống hóa khi lập báo cáo (12/2026), không vận hành như thủ tục trong Sprint. Một số mốc thiếu biên bản chi tiết. |
 | 2. Kiểm thử và UAT | Bảng B.2 đối chiếu 64 ca. Sheet Hồi quy chỉ rõ phạm vi kiểm tra nội bộ của 36 mã. | Giữ 28/61 Must đạt. Có 25 ca một phần thiếu ghi chú chi tiết. Không tổ chức lại UAT trong khuôn khổ đồ án nên QO-02 chưa đạt. |
-| 3. Phiên bản đánh giá | Bảng 3.7, 4.1 và 4.15–4.16 tách RC-2 ddfab9f khỏi RC-1 c54de06. | 49/49 là tổng hợp lịch sử. Một số phép kiểm RC-2 chỉ bao phủ từng hành vi. |
+| 3. Phiên bản đánh giá | Bảng 3.7, 4.1 và 4.15–4.16 tách RC-2 ddfab9f khỏi RC-1 c54de06. | 49/49 là số liệu lịch sử. [TC-40](../QAQC/06_Final_Audit/TC40_Observation_Sheet.md) thiếu bằng chứng đọc hạn hủy. RC1-08 thiếu tệp JSON gốc. Một số phép kiểm RC-2 chỉ bao phủ từng hành vi. |
 | 4. Quản lý cấu hình | Mục 3.2.6 và Bảng 3.8 trình bày bảy hoạt động SCM. | Lê Minh Anh (PCG) duyệt CR2 ngày 13/11/2026. Nhóm chuẩn hóa phiếu ngày 17/12/2026. NC-01 còn mở. Máy 1 thiếu B01–B19. G5 và NC-04 còn mở. |
 | 5. Minh chứng thực nghiệm | Bảng 4.15–4.16 tách số đo công cụ. Bảng 4.6 và C.1 tách 21 lỗi dự án khỏi 12 lỗi huấn luyện. | DEV-EV-R1-008 đã bị loại khỏi số liệu. Chưa xác định được nguyên nhân lệch mã băm. Tải chỉ đo cục bộ. |
 | 6. Đo lường và chi phí | Bảng 2.7–2.8 tách chỉ số quy trình và sản phẩm. Bảng 5.3–5.4 nêu bốn nhóm chi phí cùng giả định. | 11 giờ của tám việc là dự toán. Không ghi nhận là chi phí thực tế. |

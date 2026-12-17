@@ -24,7 +24,7 @@ Mốc so sánh là `Đồ án QAQC.docx`. Phản biện nêu 7 nhóm. Nhóm tri�
 
 Báo cáo vòng 1 có 38 bảng, bản sửa có 57 bảng. Đã kiểm tra toàn bộ chữ trong 19 bảng bổ sung và Bảng 4.11 viết lại từ Bảng 4.8 cũ, gồm cả hàng tiêu đề và nội dung 954 ô có chữ. Bảng G.2 dùng lại danh mục cuối bản gốc nên chỉ tô tiêu đề mới và các ô thay đổi. Hình 2.1 và 3.2 có viền vàng để giữ rõ chi tiết hình.
 
-Mục lục, danh mục hình và danh mục bảng có 43 dòng mới hoặc đổi tên và 109 dòng chỉ đổi số trang. Dòng chỉ đổi trang được tô ở số trang. Đã đối chiếu 79 tham chiếu trong bảng dưới và 37 tham chiếu trong bản giải trình với PDF 99 trang.
+Mục lục, danh mục hình và danh mục bảng có 43 dòng mới hoặc đổi tên và 109 dòng chỉ đổi số trang. Trong danh mục hình, danh mục bảng và các dòng phụ lục ở mục lục, chỉ tô vàng cả tên lẫn số trang khi mục được thêm mới hoặc đổi tên. Ở các mục còn lại, số trang thay đổi vẫn được tô vàng. Đã đối chiếu 79 tham chiếu trong bảng dưới và 37 tham chiếu trong bản giải trình với PDF 99 trang.
 
 ## Chi tiết 36 mã
 

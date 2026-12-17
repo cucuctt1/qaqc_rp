@@ -26,7 +26,7 @@ Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp t�
 - Mười hai đoạn bị cắt để giữ trong 100 trang; phần cắt không tô được nên ghi ở đây (số trang theo bản trước sửa): đoạn sau Bảng 2.1 (tr. 19), câu cập nhật TC-09/10/12 (tr. 60), hai câu lặp Bảng 5.7–5.9 (tr. 68–69), câu lặp ở Kết luận (tr. 71–72), hai câu lặp ở Bảng 5.5–5.6 (tr. 64, 66), câu “Cổng SonarQube đạt trên RC-2” ở Bảng 5.2 (tr. 61), và hai tài liệu tham khảo không được trích: IEEE 828-2012, IEEE 730-2014 (tr. 73).
 - [Giải trình](../V7/Response.pdf): 5 trang (trước 4). Trả lời từng ý trong 47 ý phản biện, trích nguyên văn ý kiến; 53 tham chiếu trang theo PDF mới. Liên kết minh chứng trỏ commit `6d2a24f`.
 - [Ma trận](../V7/Audit.md), [README](../V7/README.md), [chỉ mục](../V7/Evidence-Index.md) và [sổ Excel](../V7/LocalTour-MinhChung.xlsx) cập nhật số trang theo bản PDF mới.
-- [LocalTour-V7.zip](../LocalTour-V7.zip): 130 tệp (thêm 5 log RC-1 ngày 16/12), 129 mục băm trong `Evidence/TraCuu/SHA256SUMS.txt`; `V7/SHA256SUMS.txt` 135 mục. SHA-256 của ZIP: `f76b49e0b8329f05f64cec7b44415c6f31a0395c4ca4b3b23b19473a3c28fe26`.
+- [LocalTour-V7.zip](../LocalTour-V7.zip): 130 tệp (thêm 5 log RC-1 ngày 16/12), 129 mục băm trong `Evidence/TraCuu/SHA256SUMS.txt`; `V7/SHA256SUMS.txt` 135 mục. SHA-256 của ZIP: `38aa62dd318b8c63a554b339e2d46121cc29373ed1d08021f379aadd1d3730d7`.
 
 ## 3. Còn lại cho nhóm
 
@@ -45,6 +45,7 @@ Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp t�
 | Đề xuất sổ đăng ký | CAPA C6/C7, RCA-04 (F-11): chủ sổ quyết định. |
 | Phụ lục G.2 | Mã 2026i–l bỏ trống; giữ nguyên ký hiệu, đã ghi chú. |
 | Lỗi/KLOC | Việc 03 của v2.2 chưa làm: Bảng 2.8 vẫn ghi “Đạt”. |
+| Giải trình | Chưa liệt kê các nhận định vòng 1 đã rút hoặc viết lại (giải trình đã 5 trang). |
 | Trang | Báo cáo đúng 100 trang; mọi bổ sung sau phải cắt tương ứng. |
 
 ## 4. Kiểm tra đã chạy

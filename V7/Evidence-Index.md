@@ -1,5 +1,9 @@
 # Minh chứng LocalTour V7 · 17/12/2026
 
+[Mở sổ Excel trong gói](LocalTour-MinhChung.xlsx) · [Mở trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit?usp=drivesdk&ouid=106078524946890317371&rtpof=true&sd=true)
+
+Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** là mẫu trống. Chỉ nhập kết quả độc lập mới trên bản sao. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
+
 [Dashboard](Dashboard.html) · [Báo cáo](Report.pdf) · [Đối chiếu phản biện](Audit.md) · [Mã băm](SHA256SUMS.txt)
 
 Bản đối chiếu gồm 24 sổ Excel, 18 tài liệu Markdown và phụ lục A–F. Khi đóng gói, cả 43 tệp khớp SHA-256 với tệp tương ứng trên Drive. Sau thời điểm này, dùng SHA256SUMS.txt để kiểm tra bản nộp. Các tệp trên Drive có thể tiếp tục thay đổi.

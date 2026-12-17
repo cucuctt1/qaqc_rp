@@ -36,10 +36,10 @@ Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp t�
 | Drive | Bản trên Drive (sổ Excel, Phụ lục A–F, các sổ đăng ký) chưa khớp V7. Gộp vào việc 01 của v2.2. |
 | Log công cụ có tên chức năng ngoài phạm vi | Kết quả SonarQube, coverage.xml, opcounts.json, RC2.patch, rc4tests.py, rc5tests.py, RC2.txt dòng 19, 01_install_database.log, 03_check_install.log. Sửa sẽ làm sai minh chứng; nhóm quyết định giữ hay rút khỏi gói. |
 | Lịch sử Git công khai | Tham số `ouid` vẫn còn trong các commit cũ. Gắn tag cho `fb477c6` và giữ các commit đang được dẫn. |
-| Bảng thành viên vòng 2 | Chưa ghi phần việc vòng 2. Các sửa ngày 17/12 do Khôi commit; Hải và Thành chưa có commit trên nhánh. Chỉ ghi công khi có hồ sơ có ngày. |
-| Bảng 3.1 | Dòng 02/12 mã cũ (Khôi) và dòng đối chiếu 03/12 (Thức) chưa có hồ sơ ghi tên. |
+| Bảng thành viên vòng 2 | Ghi phần việc chung của Phong, Thức và Khôi theo xác nhận tại mục 5. Chưa có căn cứ chia đầu việc, tỷ lệ đóng góp hoặc giờ công từng người. |
+| Bảng 3.1 | Nhóm đã xác nhận hai người rà soát tại mục 5. Giữ rõ nguồn xác nhận bổ sung khi mô tả các lượt ngày 02–03/12. |
 | Số liệu 02/12 | 152/73/79 và 78/78 giữ theo lượt kiểm tra 02/12 (D-14). RTM_Master còn dòng trùng (D-16). Chưa có danh sách baseline (D-19). |
-| NC-01 | Chưa có CAPA. |
+| NC-01 | Nhóm đã xác nhận phạm vi CR2. Còn đối chiếu hồ sơ lưu tại thời điểm duyệt, lập CAPA và ghi nhận kết quả kiểm tra trước khi đóng. |
 | Sổ môi trường | Thiếu ENV-LOCAL-QA, ENV-TEST-2V, ENV-S605-M2, ENV-S605-M3, ENV-RC1-VERIFY. |
 | Bảng 4.11 | Chưa thêm dòng cho các lượt mới (giới hạn trang). |
 | Đề xuất sổ đăng ký | CAPA C6/C7, RCA-04 (F-11): chủ sổ quyết định. |
@@ -54,3 +54,11 @@ Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp t�
 - Giải trình: 5 trang; 54 liên kết minh chứng mở được; 53 số trang lấy từ PDF báo cáo mới.
 - Gói: giải nén thử bằng Python, 129/129 mã băm khớp; `V7/SHA256SUMS.txt` 135/135 khớp; mọi mục trong ZIP trùng tệp nguồn trong V7 hoặc bản tra cứu.
 - Lượt kiểm tra dùng hồ sơ và log đã lưu, chưa chạy lại hệ thống.
+
+## 5. Xác nhận bổ sung của nhóm ngày 17/12/2026
+
+Nguồn là trao đổi với người dùng sau commit `b7e88a8`. Các thông tin dưới đây dùng cho lượt cập nhật V7 tiếp theo. Giữ nguyên các bản ghi lịch sử.
+
+- **CR2.** Lê Minh Anh chấp thuận ngày 13/11/2026. Ngày 17/12, nhóm chuẩn hóa phiếu để phản ánh quyết định đã có. Nhóm xác nhận FR-31 đến FR-36 bổ sung ngày 15/11 thuộc phạm vi CR2 đã chấp thuận. Sau khi nộp, nhóm thông báo để PCG đọc. Phiếu hiện nêu FR-26 đến FR-30 và một số yêu cầu điều chỉnh. Khi giải trình, dẫn riêng xác nhận của nhóm về FR-31 đến FR-36 và giữ dấu vết hồ sơ 14/11 còn ghi chờ duyệt.
+- **Vòng 2.** Phong, Thức và Khôi cùng rà soát và chỉnh sửa hồ sơ sau phản biện, có sử dụng Codex và Claude để hỗ trợ. Khôi thực hiện các commit chỉnh sửa ngày 17/12. Chưa xác định được từng phần việc riêng từ lịch sử commit.
+- **Bảng 3.1.** Nhóm xác nhận Khôi rà soát mã nguồn ngày 02/12/2026 và Thức đối chiếu hồ sơ ngày 03/12/2026. Đây là hai hoạt động trước vòng chỉnh sửa sau phản biện.

@@ -6,7 +6,7 @@ Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọ
 
 Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** ghi kết quả PCG 19/11 ở cột C, kết quả nội bộ ở cột E–H và ngày thử RC-2 ở cột J. Chưa có lượt PCG mới. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
 
-Giải nén toàn bộ. Mở [giải trình](Response.pdf) và [ma trận 36 yêu cầu phản biện](Audit.md). Báo cáo trang 58–59 trình bày RC-2. [Sổ Excel](LocalTour-MinhChung.xlsx) và [Dashboard](Dashboard.html) (Dashboard chỉ có trong thư mục làm việc) ghép dữ liệu tại ngày 17/12, các sổ gốc giữ lịch sử.
+Giải nén toàn bộ. Mở [giải trình](Response.pdf) và [ma trận 36 yêu cầu phản biện](Audit.md). Báo cáo trang 59–60 trình bày RC-2. [Sổ Excel](LocalTour-MinhChung.xlsx) và [Dashboard](Dashboard.html) (Dashboard chỉ có trong thư mục làm việc) ghép dữ liệu tại ngày 17/12, các sổ gốc giữ lịch sử.
 
 **Bản đánh giá cuối là RC-2 (ddfab9f).** RC-1 (c54de06) dùng để đối chứng. V7 giữ nguyên log kỹ thuật của V6. [Danh mục 43 minh chứng](Evidence-Index.md) dẫn đến các sổ, tài liệu và phụ lục của bản nộp. Tra theo mã trên các trang tính nghiệp vụ. Trong UAT_64_Reconciliation, cột G giữ kết quả PCG và cột M–O ghi phạm vi kiểm tra nội bộ, giới hạn và log. Không phát sinh lượt kiểm thử sản phẩm mới. G5 và NC-04 còn mở, nhóm chưa đề nghị phát hành.
 

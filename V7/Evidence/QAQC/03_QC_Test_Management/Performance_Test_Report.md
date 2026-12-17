@@ -26,7 +26,7 @@ Kết quả trên chỉ áp dụng cho 150 mẫu của test_1. Các lượt sau 
 
 | Phiên bản | Mẫu | p95 | Nguồn |
 |---|---:|---:|---|
-| RC-1 c54de06 | 500 | 712 ms | Bảng 5.2, tr. 62 |
+| RC-1 c54de06 | 500 | 712 ms | Bảng 5.2, tr. 63 |
 | RC-2 ddfab9f | 500 | 357 ms | Evidence/Run6/load.jtl |
 
 JMeter 5.6.3 ghi 500/500 mẫu HTTP 200 với 20 người dùng ảo, 5 vòng, 5 tuyến. Trung bình 218,19 ms, p95 357 ms, tối đa 424 ms. Tốc độ 51,04 yêu cầu/giây theo khoảng 9,796 giây. Chưa đo lại trên hosting. TC-42 đo hiển thị riêng, 20/20 mẫu dưới 3.000 ms. Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc.

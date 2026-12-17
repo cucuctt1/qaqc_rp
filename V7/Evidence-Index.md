@@ -70,7 +70,7 @@ RC-2 ddfab9f là bằng chứng nội bộ. Không tổ chức lại UAT trong k
 
 | Tệp | Nội dung đối chiếu |
 |---|---|
-| [PhuLuc_A-F.docx](Evidence/QAQC/PhuLuc_A-F.docx) (chỉ có trong thư mục làm việc; bản nộp: [Phụ lục A–F trong báo cáo](Report.pdf#page=75)) | 23 ảnh xếp dọc, kèm bảng A–C |
+| [PhuLuc_A-F.docx](Evidence/QAQC/PhuLuc_A-F.docx) (chỉ có trong thư mục làm việc; bản nộp: [Phụ lục A–F trong báo cáo](Report.pdf#page=76)) | 23 ảnh xếp dọc, kèm bảng A–C |
 
 ## Nguồn lịch sử
 

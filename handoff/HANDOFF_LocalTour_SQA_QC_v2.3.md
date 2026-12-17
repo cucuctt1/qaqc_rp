@@ -1,0 +1,55 @@
+# HANDOFF v2.3 — LocalTour SQA/QC — Sửa theo rà soát vòng 2
+
+**17/12/2026 — Nhánh `qaqc-revision-v2-2026-12-17` — Mốc hồ sơ minh chứng `6d2a24f`**
+
+Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp tục trên V7 và một gói [LocalTour-V7.zip](../LocalTour-V7.zip). Sáu việc của [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md) giữ nguyên, trừ phần ghi rõ ở mục 3.
+
+## 1. Đã sửa
+
+| Phần | Nội dung sửa |
+|---|---|
+| CR2 và NC-01 | Một cách ghi ở báo cáo, giải trình, ma trận và sổ: Lê Minh Anh (PCG) là người duyệt; quyết định “Duyệt” và ngày 13/11/2026 được ghi vào phiếu ngày 17/12/2026; hồ sơ 14/11 (SRS v1.1, R36, I16) vẫn ghi chờ duyệt. NC-01 còn mở, một tiêu chí đóng. |
+| Hồ sơ ngày 02–03/12 | Khôi phục nội dung gốc trong checklist, kế hoạch rà soát, triage 03/12, sổ NC và CAPA. Nội dung 17/12 ghi riêng, có ngày. Người rà soát 02–03/12 là Hải và Thành, báo cáo và sổ thống nhất. |
+| Hình 2.1, Bảng 2.4 | Ghi là bản ánh xạ lập 12/2026. Mỗi cổng tách hồ sơ tại thời điểm và phần đối chiếu sau. Sửa ngày, phiên bản SRS, G4 “53 Đạt và 11 Đạt*”, thêm RC-2. |
+| SonarQube | RC-2 xóa 7/8 cảnh báo RC-1; Web:S6845 ở compare.php:72 còn mở. Bảy chỗ sửa để đạt quy tắc công cụ, không tính là lỗi đã sửa. Hình 3.2 bỏ dòng kết luận cũ. |
+| Tải RC-1/RC-2 | Hai cấu hình khác nhau (máy, PHP, APP_DEBUG, CSDL), không so sánh p95. |
+| DEF-16, UAT, CAPA | Bước phòng ngừa DEF-16 ghi “[Đề xuất] … chưa thực hiện”. Không tổ chức lại UAT trong đồ án; CAPA-01 dời sang lần phát hành sau. |
+| CMMI | REQM, PPQA, VER, VAL, MA dẫn CMMI for Development v1.3 (2010), có trong tài liệu tham khảo. |
+| S6-05 Máy 1 | check_install 0 lỗi; bước create_admin lỗi; chưa có bảng B01–B19. Dòng hoàn thành của Phong ghi “Chưa đủ (NC-03)”. |
+| Log RC-1 ngày 16/12 | Năm log từ Change Log đưa vào `V7/Evidence/2026-12-16/` và vào ZIP. |
+| Thông tin cá nhân | Che tên người dùng máy và đường dẫn cục bộ trong log và sổ; bỏ hai địa chỉ Gmail trong kết quả SonarQube. |
+| Liên kết | Bỏ tham số `ouid` ở liên kết Drive. Liên kết tới hồ sơ đã sửa trỏ commit `6d2a24f`. Liên kết tới commit không thuộc nhánh nào chuyển sang commit cùng nội dung trên main: `a367e1f`→`77ac97d`, `19f63c8`→`cb237e3`, `a15876a`→`9ec7e52`. |
+
+## 2. Báo cáo, giải trình và gói
+
+- [Báo cáo](../V7/Report.pdf): 100/100 trang, 157 mục bookmark. 230 đoạn thêm hoặc sửa đều tô vàng. Mục lục, danh mục hình và bảng cập nhật, không in đậm; số trang của 155 dòng khớp nội dung.
+- Mười hai đoạn bị cắt để giữ trong 100 trang; phần cắt không tô được nên ghi ở đây (số trang theo bản trước sửa): đoạn sau Bảng 2.1 (tr. 19), câu cập nhật TC-09/10/12 (tr. 60), hai câu lặp Bảng 5.7–5.9 (tr. 68–69), câu lặp ở Kết luận (tr. 71–72), hai câu lặp ở Bảng 5.5–5.6 (tr. 64, 66), câu “Cổng SonarQube đạt trên RC-2” ở Bảng 5.2 (tr. 61), và hai tài liệu tham khảo không được trích: IEEE 828-2012, IEEE 730-2014 (tr. 73).
+- [Giải trình](../V7/Response.pdf): 5 trang (trước 4). Trả lời từng ý trong 47 ý phản biện, trích nguyên văn ý kiến; 53 tham chiếu trang theo PDF mới. Liên kết minh chứng trỏ commit `6d2a24f`.
+- [Ma trận](../V7/Audit.md), [README](../V7/README.md), [chỉ mục](../V7/Evidence-Index.md) và [sổ Excel](../V7/LocalTour-MinhChung.xlsx) cập nhật số trang theo bản PDF mới.
+- [LocalTour-V7.zip](../LocalTour-V7.zip): 130 tệp (thêm 5 log RC-1 ngày 16/12), 129 mục băm trong `Evidence/TraCuu/SHA256SUMS.txt`; `V7/SHA256SUMS.txt` 135 mục. SHA-256 của ZIP: `f76b49e0b8329f05f64cec7b44415c6f31a0395c4ca4b3b23b19473a3c28fe26`.
+
+## 3. Còn lại cho nhóm
+
+| Việc | Ghi chú |
+|---|---|
+| Turnitin | Chạy lại với tài khoản môn học; Phụ lục H chưa đổi. |
+| Drive | Bản trên Drive (sổ Excel, Phụ lục A–F, các sổ đăng ký) chưa khớp V7. Gộp vào việc 01 của v2.2. |
+| Log công cụ có tên chức năng ngoài phạm vi | Kết quả SonarQube, coverage.xml, opcounts.json, RC2.patch, rc4tests.py, rc5tests.py, RC2.txt dòng 19, 01_install_database.log, 03_check_install.log. Sửa sẽ làm sai minh chứng; nhóm quyết định giữ hay rút khỏi gói. |
+| Lịch sử Git công khai | Tham số `ouid` vẫn còn trong các commit cũ. Gắn tag cho `fb477c6` và giữ các commit đang được dẫn. |
+| Bảng thành viên vòng 2 | Hải, Thành, Khôi chưa có commit trên nhánh; chỉ ghi công khi có hồ sơ có ngày. |
+| Bảng 3.1 | Dòng 02/12 mã cũ (Khôi) và dòng đối chiếu 03/12 (Thức) chưa có hồ sơ ghi tên. |
+| Số liệu 02/12 | 152/73/79 và 78/78 giữ theo lượt kiểm tra 02/12 (D-14). RTM_Master còn dòng trùng (D-16). Chưa có danh sách baseline (D-19). |
+| NC-01 | Chưa có CAPA. |
+| Sổ môi trường | Thiếu ENV-LOCAL-QA, ENV-TEST-2V, ENV-S605-M2, ENV-S605-M3, ENV-RC1-VERIFY. |
+| Bảng 4.11 | Chưa thêm dòng cho các lượt mới (giới hạn trang). |
+| Đề xuất sổ đăng ký | CAPA C6/C7, RCA-04 (F-11): chủ sổ quyết định. |
+| Phụ lục G.2 | Mã 2026i–l bỏ trống; giữ nguyên ký hiệu, đã ghi chú. |
+| Lỗi/KLOC | Việc 03 của v2.2 chưa làm: Bảng 2.8 vẫn ghi “Đạt”. |
+| Trang | Báo cáo đúng 100 trang; mọi bổ sung sau phải cắt tương ứng. |
+
+## 4. Kiểm tra đã chạy
+
+- Báo cáo: 100 trang; mọi đoạn thêm hoặc sửa có tô vàng; 155 dòng mục lục và danh mục khớp trang; không in đậm; 0 liên kết có `ouid`; mọi liên kết GitHub mở được đúng tệp; không có thuật ngữ ngoài phạm vi.
+- Giải trình: 5 trang; 54 liên kết minh chứng mở được; 53 số trang lấy từ PDF báo cáo mới.
+- Gói: giải nén thử bằng Python, 129/129 mã băm khớp; `V7/SHA256SUMS.txt` 135/135 khớp; mọi mục trong ZIP trùng tệp nguồn trong V7 hoặc bản tra cứu.
+- Lượt kiểm tra dùng hồ sơ và log đã lưu, chưa chạy lại hệ thống.

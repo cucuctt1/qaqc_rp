@@ -36,7 +36,7 @@ Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp t�
 | Drive | Bản trên Drive (sổ Excel, Phụ lục A–F, các sổ đăng ký) chưa khớp V7. Gộp vào việc 01 của v2.2. |
 | Log công cụ có tên chức năng ngoài phạm vi | Kết quả SonarQube, coverage.xml, opcounts.json, RC2.patch, rc4tests.py, rc5tests.py, RC2.txt dòng 19, 01_install_database.log, 03_check_install.log. Sửa sẽ làm sai minh chứng; nhóm quyết định giữ hay rút khỏi gói. |
 | Lịch sử Git công khai | Tham số `ouid` vẫn còn trong các commit cũ. Gắn tag cho `fb477c6` và giữ các commit đang được dẫn. |
-| Bảng thành viên vòng 2 | Hải, Thành, Khôi chưa có commit trên nhánh; chỉ ghi công khi có hồ sơ có ngày. |
+| Bảng thành viên vòng 2 | Chưa ghi phần việc vòng 2. Các sửa ngày 17/12 do Khôi commit; Hải và Thành chưa có commit trên nhánh. Chỉ ghi công khi có hồ sơ có ngày. |
 | Bảng 3.1 | Dòng 02/12 mã cũ (Khôi) và dòng đối chiếu 03/12 (Thức) chưa có hồ sơ ghi tên. |
 | Số liệu 02/12 | 152/73/79 và 78/78 giữ theo lượt kiểm tra 02/12 (D-14). RTM_Master còn dòng trùng (D-16). Chưa có danh sách baseline (D-19). |
 | NC-01 | Chưa có CAPA. |

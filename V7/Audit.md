@@ -2,7 +2,7 @@
 
 Ngày 17/12/2026. Đối chiếu 7 nhóm trong feedback qaqc.docx theo 36 mã của ma trận dự án. Đây là đánh giá nội bộ về hồ sơ. Kết luận của giảng viên và nghiệm thu sản phẩm là hai quyết định riêng.
 
-**Kết luận.** Có vị trí giải trình cho cả bảy nhóm. Còn 25 ca một phần thiếu mô tả chi tiết, CR2 thiếu bằng chứng phê duyệt và tám việc chưa xác nhận giờ thực tế. QO-02 chưa đạt. Không suy ra quyết định của giảng viên từ số mục có giải trình.
+**Kết luận.** Có vị trí giải trình cho cả bảy nhóm. Còn 25 ca một phần thiếu mô tả chi tiết, phiếu CR2 thiếu quyết định và ngày duyệt và tám việc chưa xác nhận giờ thực tế. QO-02 chưa đạt. Không suy ra quyết định của giảng viên từ số mục có giải trình.
 
 [Báo cáo](Report.pdf) · [Giải trình](Response.pdf) · [Hồi quy 36 mã](Regression.html) · [Đối soát giờ](Effort.md)
 
@@ -15,7 +15,7 @@ Mốc so sánh là `Đồ án QAQC.docx`. Phản biện nêu 7 nhóm. Nhóm tri�
 | 1. SQA qua các Sprint | Hình 2.1 và Bảng 2.4–2.5 nối cổng kiểm soát với hoạt động, người phụ trách và hồ sơ từng Sprint. | Kế hoạch lập ngày 02/12 là tài liệu hồi tố. Một số mốc thiếu biên bản chi tiết. |
 | 2. Kiểm thử và UAT | Bảng B.2 đối chiếu 64 ca. Sheet Hồi quy chỉ rõ phạm vi kiểm tra nội bộ của 36 mã. | Giữ 28/61 Must đạt. Có 25 ca một phần thiếu ghi chú chi tiết. PCG không thể tổ chức phiên mới nên QO-02 chưa đạt. |
 | 3. Phiên bản đánh giá | Bảng 3.7, 4.1 và 4.15–4.16 tách RC-2 ddfab9f khỏi RC-1 c54de06. | 49/49 là tổng hợp lịch sử. Một số phép kiểm RC-2 chỉ bao phủ từng hành vi. |
-| 4. Quản lý cấu hình | Mục 3.2.6 và Bảng 3.8 trình bày bảy hoạt động SCM. | CR2 thiếu phê duyệt chính thức. Máy 1 thiếu B01–B19. G5 và NC-04 còn mở. |
+| 4. Quản lý cấu hình | Mục 3.2.6 và Bảng 3.8 trình bày bảy hoạt động SCM. | Nhóm xác nhận Lê Minh Anh đã duyệt CR2. Phiếu thiếu quyết định và ngày duyệt. Máy 1 thiếu B01–B19. G5 và NC-04 còn mở. |
 | 5. Minh chứng thực nghiệm | Bảng 4.15–4.16 tách số đo công cụ. Bảng 4.6 và C.1 tách 21 lỗi dự án khỏi 12 lỗi huấn luyện. | DEV-EV-R1-008 đã bị loại khỏi số liệu. Chưa xác định được nguyên nhân lệch mã băm. Tải chỉ đo cục bộ. |
 | 6. Đo lường và chi phí | Bảng 2.7–2.8 tách chỉ số quy trình và sản phẩm. Bảng 5.3–5.4 nêu bốn nhóm chi phí cùng giả định. | 11 giờ của tám việc là dự toán. Không ghi nhận là chi phí thực tế. |
 | 7. Tiêu chuẩn và cải tiến | Bảng 5.5–5.9 nối CMMI và hướng dẫn ISO với RCA, CAPA và tình huống DEF-16. | Chưa xác nhận hiệu lực phòng ngừa dài hạn. CAPA-04 còn mở, độ phủ dòng toàn dự án là 7,6%. |
@@ -49,7 +49,7 @@ Mục lục, danh mục hình và danh mục bảng có 43 dòng mới hoặc đ
 | FB-003.5 | 55, 60 | [Bảng 4.11 tr. 54](Report.pdf#page=54), [Bảng 4.16 tr. 59](Report.pdf#page=59), [Bảng 5.2 tr. 61](Report.pdf#page=61) | Không suy rộng 49/49 lịch sử hoặc tải máy cục bộ cho bản triển khai. |
 | FB-004.1 | 35 | [Bảng 3.8 tr. 35](Report.pdf#page=35) | Kế hoạch kiểm soát cấu hình, phê duyệt và khôi phục được đánh dấu là đề xuất. |
 | FB-004.2 | 35, 59 | [Bảng 3.8 tr. 35](Report.pdf#page=35), [Bảng 4.15 tr. 58](Report.pdf#page=58) | Định danh mã, SQL, tài liệu và bản thử bằng SHA. Gói nộp lưu ba commit trong Evidence/RC2.bundle. |
-| FB-004.3 | 32, 35 | [Bảng 3.4 tr. 32](Report.pdf#page=32), [Bảng 3.8 tr. 35](Report.pdf#page=35) | CR2 chưa đủ bằng chứng phê duyệt chính thức, NC-01 chưa thể xác nhận đóng. CR2 khác RC-2. |
+| FB-004.3 | 32, 35 | [Bảng 3.4 tr. 32](Report.pdf#page=32), [Bảng 3.8 tr. 35](Report.pdf#page=35) | Nhóm xác nhận Lê Minh Anh đã duyệt CR2. Sau khi nộp, nhóm báo PCG đọc. [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7) ghi người duyệt nhưng vẫn tô “Đang đề xuất”, chưa điền quyết định và ngày duyệt. NC-01 còn mở. |
 | FB-004.4 | 35, 59 | [Bảng 3.8 tr. 35](Report.pdf#page=35), [Bảng 4.15 tr. 58](Report.pdf#page=58) | Lưu mốc phiên bản cha và ba commit con. RC-2 chưa push lên kho mã nguồn. |
 | FB-004.5 | 35, 84 | [Bảng 3.8 tr. 35](Report.pdf#page=35), [Bảng C.2 tr. 83](Report.pdf#page=83) | G5 và NC-04 còn mở. Chưa đề nghị phát hành. Máy 1 còn thiếu biên bản từng bước S6-05. |
 | FB-004.6 | 32, 35 | [Bảng 3.4 tr. 32](Report.pdf#page=32), [Bảng 3.8 tr. 35](Report.pdf#page=35) | Theo dõi NC-01–04 và kiểm tra tính toàn vẹn gói. Chưa đủ căn cứ đóng mọi NC. |

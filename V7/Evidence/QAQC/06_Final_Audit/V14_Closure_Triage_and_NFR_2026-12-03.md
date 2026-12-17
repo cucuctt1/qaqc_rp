@@ -46,7 +46,7 @@ Căn cứ: [localtour-recovery-r2_issues.json](../05_Evidence/training/round_02_
 
 ### 3.1. Trạng thái CR2 (`NC-01`)
 - **Triển khai kỹ thuật:** Đã triển khai đầy đủ trong `src/database/33_migration_cr2_NTK.sql` → `42_map_tours_NTK.sql` và kiểm chứng chức năng đạt (`TC-30`–`TC-39` đều **Pass** trong đối soát ngày 03/12).
-- **Minh chứng phê duyệt:** Trong repo và thư mục `Nhóm01_Quản Lí Dự Án CNTT` **chưa lưu biên bản/chữ ký phê duyệt CR2 chính thức**. Do đó giữ nguyên lưu ý `NC-01`: tách biệt giữa *kết quả triển khai/kiểm thử (Đạt)* và *trạng thái phê duyệt quản trị thay đổi (Chờ đính kèm biên bản ký)*. RC-1 c54de06 là mốc so sánh. RC-2 ddfab9f gồm ba commit sau RC-1, lưu trong Evidence/RC2.bundle. Chưa đủ hồ sơ phê duyệt yêu cầu thay đổi CR2. NC-01 chưa thể đóng.
+- **Minh chứng phê duyệt:** Trong repo và thư mục `Nhóm01_Quản Lí Dự Án CNTT` **chưa lưu biên bản/chữ ký phê duyệt CR2 chính thức**. Do đó giữ nguyên lưu ý `NC-01`: tách biệt giữa *kết quả triển khai/kiểm thử (Đạt)* và *trạng thái phê duyệt quản trị thay đổi (Chờ đính kèm biên bản ký)*. RC-1 c54de06 là mốc so sánh. RC-2 ddfab9f gồm ba commit sau RC-1, lưu trong Evidence/RC2.bundle. Theo nhóm, Lê Minh Anh đã duyệt CR2. Phiếu lưu chưa ghi quyết định và ngày duyệt. NC-01 chưa thể đóng.
 
 ### 3.2. Ma trận Phạm vi Tích hợp Ngoài (Cập nhật theo v1.5)
 

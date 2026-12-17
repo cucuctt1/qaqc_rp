@@ -65,7 +65,7 @@ Nguồn là trao đổi với người dùng sau commit `b7e88a8`. Các thông t
 
 ## 6. Sau đồng bộ ngày 17/12/2026
 
-Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md). Giữ một gói V7. SHA-256 hiện tại của ZIP là `a771afa226c7d5d72e3ea18d10e6cd0b7a47eb71ee57e6d02d22ca8b1f47b764`.
+Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md). Giữ một gói V7. SHA-256 hiện tại của ZIP là `245aa7ec68cce701444aa3930d5953e5c56f66f174b13226ef3dd27c670bf476`.
 
 ### Đối chiếu cuối ngày 17/12 theo hồ sơ có sẵn
 

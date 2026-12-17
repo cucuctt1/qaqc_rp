@@ -122,3 +122,35 @@ Cột tham chiếu ưu tiên kết quả có mã QA và trạng thái rõ trong 
 | 1 VULNERABILITY cảnh báo cờ Secure của cookie phiên, `core/Auth.php` | Nhóm phụ trách xác thực rà chính sách cookie theo cấu hình HTTPS và xác nhận rủi ro còn lại. | Ghi quyết định xử lý và xác nhận thuộc tính cookie trong môi trường bàn giao. |
 
 Tám phát hiện trên thuộc lượt quét cũ. Cấu hình 11 ngưỡng. RC-1 đạt 2/6 điều kiện trả về, RC-2 đạt 9/9. Độ phủ toàn dự án là 413/5.433 dòng (7,6%). Chỉ có 2/2 dòng mới cần đo. CAPA-04 còn mở cho mở rộng kiểm thử và tích hợp CI. Tra Evidence/RC2/gate.json. Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc.
+
+## Đối chiếu bổ sung ngày 17/12/2026
+
+### Phạm vi của 49 ca chuẩn
+
+Danh mục Test_Case_Catalog dòng 4–52 và trang Baseline_Reconciliation của Test_Execution_Register dòng 2–50 cùng liệt kê TC-01 đến TC-49. Mã, trạng thái và nguồn ở cột A–C của sổ thực thi khớp cả 49 dòng trong bảng đối soát ngày 03/12. Nhiều ca có thể dùng cùng một lượt chạy. Kết quả Pass tổng hợp từ nhiều phiên bản. Chưa tìm thấy bản danh sách riêng được chốt trước khi chạy. Không dùng kết quả này để kết luận RC-2 đạt 49/49 hoặc PCG đã nghiệm thu.
+
+### Cách đếm yêu cầu trong RTM_Master
+
+65 dòng dữ liệu có 46 mã duy nhất, gồm 36 FR và 10 NFR. Mỗi mã chỉ được tính một lần khi đo bao phủ thiết kế. Các cặp dưới đây cùng mã và trùng liên kết tới ca kiểm thử, UAT và minh chứng RC-2 ở cột I, J và Q. Cả 19 cặp có mô tả khác nhau ở cột B. Trong đó 13 cặp còn khác nhãn phiên bản ở cột E. Giữ cả hai dòng để tra cứu. Khi cần xác định thời điểm thay đổi, đối chiếu SRS và CR_History vì nhãn ở cột E chưa đủ căn cứ.
+
+| Mã | Dòng thứ nhất | Dòng thứ hai | Cột E ở dòng thứ nhất | Cột E ở dòng thứ hai |
+|---|---:|---:|---|---|
+| FR-01 | 4 | 40 | MVP Ban đầu (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-03 | 6 | 41 | MVP Ban đầu (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-05 | 8 | 42 | MVP Ban đầu (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-07 | 10 | 43 | MVP Ban đầu (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-09 | 12 | 44 | MVP Ban đầu (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-11 | 14 | 45 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-13 | 16 | 46 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-15 | 18 | 47 | MVP Ban đầu (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-17 | 20 | 48 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-18 | 21 | 58 | CR1 (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-19 | 22 | 49 | CR1 (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-21 | 24 | 50 | CR1 (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-23 | 26 | 51 | CR1 (SRS v1.0) | MVP Ban đầu (SRS v1.0) |
+| FR-25 | 28 | 52 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-27 | 30 | 53 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-29 | 32 | 54 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-31 | 34 | 55 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-33 | 36 | 56 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |
+| FR-35 | 38 | 57 | CR2 (SRS v1.2) | MVP Ban đầu (SRS v1.0) |

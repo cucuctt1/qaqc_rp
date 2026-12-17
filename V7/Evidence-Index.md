@@ -49,7 +49,7 @@ RC-2 ddfab9f là bằng chứng nội bộ. Không tổ chức lại UAT trong k
 |---|---|
 | [Architecture_and_Data_Consistency_Audit.md](Evidence/QAQC/02_Requirements_and_Design_Quality/Architecture_and_Data_Consistency_Audit.md) | RCA-02 • DEF-16 · Dữ liệu thử · Thanh toán |
 | [Design_Review_Record.md](Evidence/QAQC/02_Requirements_and_Design_Quality/Design_Review_Record.md) | Truy vết · Dữ liệu thử · RCA-02 • DEF-16 |
-| [Evidence_Reconciliation_2026-12-03.md](Evidence/QAQC/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md) | EXC-HASH-001 · Kiểm thử tích hợp · Thanh toán · Hồi quy nội bộ |
+| [Evidence_Reconciliation_2026-12-03.md](Evidence/QAQC/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md) | Đối chiếu TC-01 đến TC-49, bảng 19 cặp RTM, EXC-HASH-001, kiểm thử tích hợp, thanh toán và hồi quy nội bộ |
 | [Final_Documentation_Audit.md](Evidence/QAQC/06_Final_Audit/Final_Documentation_Audit.md) | Quản lý cấu hình · PCG • 19/11 · Hồi quy nội bộ · SonarQube · Sprint 4 · EXC-HASH-001 · Cài đặt |
 | [Installation_and_Compatibility_Report.md](Evidence/QAQC/03_QC_Test_Management/Installation_and_Compatibility_Report.md) | Cài đặt · Kiểm thử tích hợp |
 | [LocalTour_QA_QC_Completion_Master_Plan.md](Evidence/QAQC/LocalTour_QA_QC_Completion_Master_Plan.md) | Quản lý cấu hình · Trách nhiệm · PCG • 19/11 · Hồi quy nội bộ · Cài đặt · SonarQube · Sprint 4 |

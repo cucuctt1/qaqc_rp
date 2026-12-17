@@ -36,7 +36,7 @@ Mục lục, danh mục hình và danh mục bảng có 46 dòng mới, đổi t
 | FB-001.4 | mới; Bảng 3.10 tr. 35 | [Hình 2.1 tr. 22](Report.pdf#page=22), [Bảng 3.11 tr. 40](Report.pdf#page=40) | Điều kiện chuyển giai đoạn và cổng nghiệm thu còn mở. |
 | FB-001.5 | mới; Bảng 3.7 tr. 31 | [Bảng 2.4 tr. 22](Report.pdf#page=22), [Bảng 3.7 tr. 35](Report.pdf#page=35) | Tách hồ sơ trong Sprint, kiểm tra tháng 12 và kế hoạch về sau. |
 | FB-001.6 | Bảng 3.8 tr. 32; Bảng 3.10 tr. 35 | [Bảng 3.9 tr. 37](Report.pdf#page=37), [Bảng 3.11 tr. 40](Report.pdf#page=40) | Không quy kế hoạch SQA ngày 02/12 thành kiểm soát đã vận hành ở Sprint 1–6. |
-| FB-002.1 | mới; Bảng A.1 tr. 68; mới; mới | [Bảng 4.10 tr. 54](Report.pdf#page=54), [Bảng A.1 tr. 76](Report.pdf#page=76), [Bảng B.2 tr. 78](Report.pdf#page=78), [Bảng B.3 tr. 82](Report.pdf#page=82) | Truy từ 49 TC sang yêu cầu và 64 UAT. Quan hệ nhiều chiều, không cộng hai mẫu. |
+| FB-002.1 | mới; Bảng A.1 tr. 68; mới; mới | [Bảng 4.10 tr. 54](Report.pdf#page=54), [Bảng A.1 tr. 76](Report.pdf#page=76), [Bảng B.2 tr. 78](Report.pdf#page=78), [Bảng B.3 tr. 82](Report.pdf#page=82) | TC-01 đến TC-49 khớp danh mục và sổ đối soát đến 03/12. Chưa thấy bản chốt trước khi chạy. Giữ riêng 64 ca UAT. |
 | FB-002.2 | Bảng B.1 tr. 69; mới | [Bảng B.1 tr. 77](Report.pdf#page=77), [Bảng B.2 tr. 78](Report.pdf#page=78) | 25 ca một phần thiếu ghi chú chi tiết. Điểm thử đề nghị không chứng minh nguyên nhân PCG. |
 | FB-002.3 | mới; mới; mới | [Bảng 4.14 tr. 58](Report.pdf#page=58), [Bảng 4.15 tr. 59](Report.pdf#page=59), [Bảng 4.16 tr. 60](Report.pdf#page=60) | RC-2 có kiểm chứng hành vi liên quan 36 mã. Một số chỉ ở mức giao diện, CSDL hoặc mô phỏng. |
 | FB-002.4 | mới; mới | [Bảng 4.7 tr. 49](Report.pdf#page=49), [Bảng 4.13 tr. 57](Report.pdf#page=57) | Phân biệt kiểm tra lỗi đã sửa, hồi quy và xác nhận của người dùng. |
@@ -45,7 +45,7 @@ Mục lục, danh mục hình và danh mục bảng có 46 dòng mới, đổi t
 | FB-003.1 | Bảng 3.7 tr. 31; mới | [Bảng 3.7 tr. 35](Report.pdf#page=35), [Bảng 4.15 tr. 59](Report.pdf#page=59) | Bảng 3.7 ghi RC-2 ddfab9f là bản đánh giá cuối. RC-1 c54de06 là mốc đối chứng. |
 | FB-003.2 | Bảng 4.1 tr. 36; mới; mới | [Bảng 4.1 tr. 41](Report.pdf#page=41), [Bảng 4.15 tr. 59](Report.pdf#page=59), [Bảng 4.16 tr. 60](Report.pdf#page=60) | Phân biệt PHP 8.4.0 trên RC-1 ngày 16/12 với PHP 8.2.12 trên RC-2 và CSDL tạm. |
 | FB-003.3 | mới; mới | [Bảng 4.15 tr. 59](Report.pdf#page=59), [Bảng 4.16 tr. 60](Report.pdf#page=60) | Có log Newman, Selenium và JMeter trên RC-2. Không thay số liệu lịch sử RC-1. |
-| FB-003.4 | Bảng 3.5 tr. 30; mới; mới; Bảng 5.1 tr. 53 | [Bảng 3.5 tr. 34](Report.pdf#page=34), [Bảng 4.16 tr. 60](Report.pdf#page=60), [Bảng 2.8 tr. 26](Report.pdf#page=26), [Bảng 5.1 tr. 61](Report.pdf#page=61) | Sheet Thực thi trong LocalTour-MinhChung.xlsx tách log CSDL và HTTP của TC-11, TC-28 theo từng lượt. |
+| FB-003.4 | Bảng 3.5 tr. 30; mới; mới; Bảng 5.1 tr. 53 | [Bảng 3.5 tr. 34](Report.pdf#page=34), [Bảng 4.16 tr. 60](Report.pdf#page=60), [Bảng 2.8 tr. 26](Report.pdf#page=26), [Bảng 5.1 tr. 61](Report.pdf#page=61) | RTM đếm 46 mã duy nhất trên 65 dòng. 19 cặp cùng liên kết TC và UAT, 13 cặp khác nhãn baseline. Trang Thực thi tách log CSDL và HTTP của TC-11, TC-28. |
 | FB-003.5 | Bảng 4.8 tr. 50; mới; Bảng 5.2 tr. 55 | [Bảng 4.11 tr. 55](Report.pdf#page=55), [Bảng 4.16 tr. 60](Report.pdf#page=60), [Bảng 5.2 tr. 62](Report.pdf#page=62) | Không suy rộng 49/49 lịch sử hoặc tải máy cục bộ cho bản triển khai. |
 | FB-004.1 | mới | [Bảng 3.8 tr. 36](Report.pdf#page=36) | Kế hoạch kiểm soát cấu hình, phê duyệt và khôi phục được đánh dấu là đề xuất. |
 | FB-004.2 | mới; mới | [Bảng 3.8 tr. 36](Report.pdf#page=36), [Bảng 4.15 tr. 59](Report.pdf#page=59) | Định danh mã, SQL, tài liệu và bản thử bằng SHA. Gói nộp lưu ba commit trong Evidence/RC2.bundle. |
@@ -66,3 +66,9 @@ Mục lục, danh mục hình và danh mục bảng có 46 dòng mới, đổi t
 | FB-007.3 | mới; Bảng 5.3 tr. 58 | [Bảng 5.6 tr. 66](Report.pdf#page=66), [Bảng 5.7 tr. 67](Report.pdf#page=67) | RCA-02 và CAPA-02 liên kết DEF-16. Phân tích 5 Why ở sổ Root_Cause_Analysis. |
 | FB-007.4 | mới; mới | [Bảng 4.14 tr. 58](Report.pdf#page=58), [Bảng 5.6 tr. 66](Report.pdf#page=66) | Giữ chỗ trả đúng hai chỗ một lần, giữ nguyên đơn chờ đối soát. Chưa kiểm chứng dài hạn trên hosting. |
 | FB-007.5 | Bảng 5.3 tr. 58; Bảng 5.5 tr. 62; Bảng 5.4 tr. 60 | [Bảng 5.7 tr. 67](Report.pdf#page=67), [Bảng 5.9 tr. 70](Report.pdf#page=70), [Bảng 5.8 tr. 69](Report.pdf#page=69) | CAPA-04 đã đo độ phủ dòng trên RC-2, còn mở cho việc mở rộng kiểm thử và tích hợp CI. |
+
+## Giới hạn xác minh ngày 17/12/2026
+
+- **NC-01 và CAPA-05.** Phiếu ghi Lê Minh Anh duyệt CR2 ngày 13/11. Nhóm chuẩn hóa phiếu ngày 17/12 và xác nhận FR-31–36 bổ sung ngày 15/11 thuộc CR2. Hồ sơ ngày 14/11 vẫn ghi chờ duyệt. Chưa tìm thấy căn cứ lưu tại thời điểm duyệt để đối chiếu toàn bộ phần bổ sung. Giữ NC-01 mở, CAPA-05 ở mức đề xuất. Việc đối chiếu hồ sơ không yêu cầu PCG duyệt lại.
+- **CAPA-03.** Máy 2 và Máy 3 có đủ bảng kết quả. Máy 1 còn thiếu B01–B19. Việc cập nhật chỉ mục V7 chưa chứng minh bản README trong mã nguồn tại các commit đã kiểm tra đã được sửa.
+- **RCA-04 và CAPA-04.** Ngày 20/11, hồi quy tự động dừng ở UAT-57 do hết bộ nhớ. Nhóm kiểm tra thủ công UAT-57–64 ngày 21/11. Phiên chạy quá dài là giả thuyết. Kết quả PHP CLI và độ phủ 7,6% không xác minh được sự cố đã hết. Muốn xác nhận hiệu quả phòng ngừa cần chạy lại cùng kịch bản, lưu mức dùng bộ nhớ và kết quả đủ tám ca cuối. Giữ hành động ở trạng thái mở.

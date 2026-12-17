@@ -25,3 +25,9 @@
 - **0** số liệu lịch sử bị bịa đặt, hồi tố hoặc gộp kết quả nội bộ vào UAT của PCG.
   - Cập nhật 17/12/2026: kết luận trên là của lượt 02/12. Quyết định “Duyệt” và ngày 13/11/2026 được ghi vào phiếu CR2 ngày 17/12/2026, không có hồ sơ tháng 11 (NC-01 còn mở).
 - Mọi kiểm chứng thực hiện ngày 2026-12-02 đều gắn nhãn **Supplementary verification** kèm commit `cd46c1f` và tệp kết quả thô (`results.json`, `junit.xml`, `console.log`).
+
+## Giới hạn xác minh ngày 17/12/2026
+
+- **NC-01 và CAPA-05.** Phiếu ghi Lê Minh Anh duyệt CR2 ngày 13/11. Nhóm chuẩn hóa phiếu ngày 17/12 và xác nhận FR-31–36 bổ sung ngày 15/11 thuộc CR2. Hồ sơ ngày 14/11 vẫn ghi chờ duyệt. Chưa tìm thấy căn cứ lưu tại thời điểm duyệt để đối chiếu toàn bộ phần bổ sung. Giữ NC-01 mở, CAPA-05 ở mức đề xuất. Việc đối chiếu hồ sơ không yêu cầu PCG duyệt lại.
+- **CAPA-03.** Máy 2 và Máy 3 có đủ bảng kết quả. Máy 1 còn thiếu B01–B19. Việc cập nhật chỉ mục V7 chưa chứng minh bản README trong mã nguồn tại các commit đã kiểm tra đã được sửa.
+- **RCA-04 và CAPA-04.** Ngày 20/11, hồi quy tự động dừng ở UAT-57 do hết bộ nhớ. Nhóm kiểm tra thủ công UAT-57–64 ngày 21/11. Phiên chạy quá dài là giả thuyết. Kết quả PHP CLI và độ phủ 7,6% không xác minh được sự cố đã hết. Muốn xác nhận hiệu quả phòng ngừa cần chạy lại cùng kịch bản, lưu mức dùng bộ nhớ và kết quả đủ tám ca cuối. Giữ hành động ở trạng thái mở.

@@ -65,7 +65,13 @@ Nguồn là trao đổi với người dùng sau commit `b7e88a8`. Các thông t
 
 ## 6. Sau đồng bộ ngày 17/12/2026
 
-Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md). Giữ một gói V7. SHA-256 hiện tại của ZIP là `e3446f48ef84d0b2debda59c89338c86e77680e58c1e4469a63952fced88f07a`.
+Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_LocalTour_SQA_QC_v2.2.md). Giữ một gói V7. SHA-256 hiện tại của ZIP là `3192d0fd798afa3640e0bc326ed409012cc39dcdf07499220a7ef4f99746fead`.
+
+### Đối chiếu cuối ngày 17/12 theo hồ sơ có sẵn
+
+- [Bảng đối chiếu](../V7/Evidence/QAQC/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md) liệt kê 19 cặp RTM, có 13 cặp khác nhãn baseline. Giữ nguyên sổ gốc và đếm theo 46 mã duy nhất. TC-01 đến TC-49 khớp danh mục và bảng đối soát. Chưa tìm thấy bản chốt trước khi chạy.
+- [Biên bản kiểm toán](../V7/Evidence/QAQC/06_Final_Audit/Final_Documentation_Audit.md) ghi giới hạn NC-01, CAPA-03, RCA-04 và CAPA-04. Giữ NC-01 mở và CAPA-05 ở mức đề xuất. Tám ca thử thủ công chưa chứng minh đã xử lý sự cố bộ nhớ.
+- D-14 dùng mẫu 78 POST từ trình duyệt trong 79 POST. Một webhook dùng HMAC nằm ngoài mẫu CSRF. Đã đồng bộ và kiểm tra lại bốn tệp Markdown thay đổi trên Drive. Không sửa trạng thái lịch sử trong Excel.
 
 | Phần | Kết quả |
 |---|---|

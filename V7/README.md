@@ -2,7 +2,7 @@
 
 [Mở sổ Excel trong gói](LocalTour-MinhChung.xlsx) · [Mở trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit?usp=drivesdk&ouid=106078524946890317371&rtpof=true&sd=true)
 
-Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** là mẫu trống. Chỉ nhập kết quả độc lập mới trên bản sao. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
+Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** ghi kết quả PCG 19/11 ở cột C, kết quả nội bộ ở cột E–H và ngày thử RC-2 ở cột J. Chưa có lượt PCG mới. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
 
 Giải nén toàn bộ. Mở [giải trình](Response.pdf) và [ma trận 36 yêu cầu phản biện](Audit.md). Báo cáo trang 58–59 trình bày RC-2. [Dashboard](Dashboard.html) ghép dữ liệu tại ngày 17/12, các sổ gốc giữ lịch sử.
 

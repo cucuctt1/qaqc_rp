@@ -48,6 +48,7 @@ Mục lục chính lấy Heading 1–3. Danh mục hình lấy Heading 4, danh m
 - Ghim hàng tiêu đề bằng **Pin header row(s)** trong Google Docs hoặc **Repeat Header Rows** trong Word. Thông thường ghim hàng đầu tiên. Hàng tiêu đề đậm, căn giữa và đi cùng ít nhất một hàng dữ liệu.
 - Giữ tổng chiều rộng bảng trong lề. Chia cột theo độ dài nội dung, dành ít chỗ cho số thứ tự và đủ chỗ cho tên, công việc hoặc link. Kiểm tra cột cuối trên trang tiếp theo. Đặt thụt bảng về sát lề nội dung nếu bị lệch sang phải.
 - Trong ô, căn trái cho văn bản, căn phải cho số liệu cùng đơn vị và căn trên theo chiều dọc. Mặc định giãn dòng 1,0–1,05, trước và sau 0 pt. Không thêm Tab đầu ô.
+- Định dạng bạng chỉ cần có viền đơn giản không cần bôi màu ô (hãy làm bản đơn giản nhất có thể)
 
 Trong `X.n`, X là chương, n bắt đầu từ 1 mỗi chương. Hình và bảng đếm riêng. Dùng dấu chấm ngay sau số hiệu, ví dụ `Bảng 5.1. Kết quả kiểm thử` và `Hình 5.1. Luồng thanh toán`. Khi đổi số, sửa các chỗ gọi hình hoặc bảng trong thân bài và trong phụ lục liên quan.
 

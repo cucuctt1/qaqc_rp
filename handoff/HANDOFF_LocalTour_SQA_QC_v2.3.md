@@ -2,7 +2,7 @@
 
 **17/12/2026 — Nhánh `qaqc-revision-v2-2026-12-17` — Mốc hồ sơ minh chứng `6d2a24f`**
 
-Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp tục trên V7 và một gói [LocalTour-V7.zip](../LocalTour-V7.zip). **Đọc mục 6 để biết trạng thái mới nhất.** Mục 1–4 ghi nhận mốc trước khi đồng bộ, bao gồm mã băm cũ và những việc còn mở lúc đó.
+Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp tục trên V7 và một gói [LocalTour-V7.zip](../Change%20Log/Archive%20V7/LocalTour-V7.zip). **Đọc mục 6 để biết trạng thái mới nhất.** Mục 1–4 ghi nhận mốc trước khi đồng bộ, bao gồm mã băm cũ và những việc còn mở lúc đó.
 
 ## 1. Đã sửa
 
@@ -22,11 +22,11 @@ Bản này ghi các sửa sau lượt rà soát vòng 2 của nhánh. Tiếp t�
 
 ## 2. Báo cáo, giải trình và gói
 
-- [Báo cáo](../V7/Report.pdf): 100/100 trang, 157 mục bookmark. 230 đoạn thêm hoặc sửa đều tô vàng. Mục lục, danh mục hình và bảng cập nhật, không in đậm; số trang của 155 dòng khớp nội dung.
+- [Báo cáo](../Change%20Log/Archive%20V7/V7/Report.pdf): 100/100 trang, 157 mục bookmark. 230 đoạn thêm hoặc sửa đều tô vàng. Mục lục, danh mục hình và bảng cập nhật, không in đậm; số trang của 155 dòng khớp nội dung.
 - Mười hai đoạn bị cắt để giữ trong 100 trang; phần cắt không tô được nên ghi ở đây (số trang theo bản trước sửa): đoạn sau Bảng 2.1 (tr. 19), câu cập nhật TC-09/10/12 (tr. 60), hai câu lặp Bảng 5.7–5.9 (tr. 68–69), câu lặp ở Kết luận (tr. 71–72), hai câu lặp ở Bảng 5.5–5.6 (tr. 64, 66), câu “Cổng SonarQube đạt trên RC-2” ở Bảng 5.2 (tr. 61), và hai tài liệu tham khảo không được trích: IEEE 828-2012, IEEE 730-2014 (tr. 73).
-- [Giải trình](../V7/Response.pdf): 5 trang (trước 4). Trả lời từng ý trong 47 ý phản biện, trích nguyên văn ý kiến; 53 tham chiếu trang theo PDF mới. Liên kết minh chứng trỏ commit `6d2a24f`.
-- [Ma trận](../V7/Audit.md), [README](../V7/README.md), [chỉ mục](../V7/Evidence-Index.md) và [sổ Excel](../V7/LocalTour-MinhChung.xlsx) cập nhật số trang theo bản PDF mới.
-- [LocalTour-V7.zip](../LocalTour-V7.zip): 130 tệp (thêm 5 log RC-1 ngày 16/12), 129 mục băm trong `Evidence/TraCuu/SHA256SUMS.txt`; `V7/SHA256SUMS.txt` 135 mục. SHA-256 của ZIP: `38aa62dd318b8c63a554b339e2d46121cc29373ed1d08021f379aadd1d3730d7`.
+- [Giải trình](../Change%20Log/Archive%20V7/V7/Response.pdf): 5 trang (trước 4). Trả lời từng ý trong 47 ý phản biện, trích nguyên văn ý kiến; 53 tham chiếu trang theo PDF mới. Liên kết minh chứng trỏ commit `6d2a24f`.
+- [Ma trận](../Change%20Log/Archive%20V7/V7/Audit.md), [README](../Change%20Log/Archive%20V7/V7/README.md), [chỉ mục](../Change%20Log/Archive%20V7/V7/Evidence-Index.md) và [sổ Excel](../Change%20Log/Archive%20V7/V7/LocalTour-MinhChung.xlsx) cập nhật số trang theo bản PDF mới.
+- [LocalTour-V7.zip](../Change%20Log/Archive%20V7/LocalTour-V7.zip): 130 tệp (thêm 5 log RC-1 ngày 16/12), 129 mục băm trong `Evidence/TraCuu/SHA256SUMS.txt`; `V7/SHA256SUMS.txt` 135 mục. SHA-256 của ZIP: `38aa62dd318b8c63a554b339e2d46121cc29373ed1d08021f379aadd1d3730d7`.
 
 ## 3. Còn lại cho nhóm
 
@@ -69,8 +69,8 @@ Mốc này thay trạng thái tương ứng trong mục 3 và [v2.2](HANDOFF_Loc
 
 ### Đối chiếu cuối ngày 17/12 theo hồ sơ có sẵn
 
-- [Bảng đối chiếu](../V7/Evidence/QAQC/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md) liệt kê 19 cặp RTM, có 13 cặp khác nhãn baseline. Giữ nguyên sổ gốc và đếm theo 46 mã duy nhất. TC-01 đến TC-49 khớp danh mục và bảng đối soát. Chưa tìm thấy bản chốt trước khi chạy.
-- [Biên bản kiểm toán](../V7/Evidence/QAQC/06_Final_Audit/Final_Documentation_Audit.md) ghi giới hạn NC-01, CAPA-03, RCA-04 và CAPA-04. Giữ NC-01 mở và CAPA-05 ở mức đề xuất. Tám ca thử thủ công chưa chứng minh đã xử lý sự cố bộ nhớ.
+- [Bảng đối chiếu](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md) liệt kê 19 cặp RTM, có 13 cặp khác nhãn baseline. Giữ nguyên sổ gốc và đếm theo 46 mã duy nhất. TC-01 đến TC-49 khớp danh mục và bảng đối soát. Chưa tìm thấy bản chốt trước khi chạy.
+- [Biên bản kiểm toán](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/Final_Documentation_Audit.md) ghi giới hạn NC-01, CAPA-03, RCA-04 và CAPA-04. Giữ NC-01 mở và CAPA-05 ở mức đề xuất. Tám ca thử thủ công chưa chứng minh đã xử lý sự cố bộ nhớ.
 - D-14 dùng mẫu 78 POST từ trình duyệt trong 79 POST. Một webhook dùng HMAC nằm ngoài mẫu CSRF. Đã đồng bộ và kiểm tra lại bốn tệp Markdown thay đổi trên Drive. Không sửa trạng thái lịch sử trong Excel.
 
 | Phần | Kết quả |

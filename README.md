@@ -1,11 +1,19 @@
 # LocalTour — SQA/QC Report & Repository (`qaqc_rp`)
 
-Workspace and deliverables repository for the **Software Quality Assurance & Quality Control (SQA/QC)** course project (**UEH — Nhóm 01**), evaluating and verifying the **LocalTour** local tour discovery, comparison, and booking web application.
+Workspace and deliverables for the **Software Quality Assurance & Quality Control (SQA/QC)** course project (**UEH — Nhóm 03**). The team evaluated the **LocalTour** application for tour discovery, comparison, and booking.
+
+## Final submission
+
+Download [LocalTour-Final.zip](LocalTour-Final.zip) and extract the entire archive to keep the evidence links working. Start with the [report](Final/Report.pdf), [response to the reviewer](Final/Response_to_Reviewer.pdf), or [evidence workbook](Final/LocalTour-MinhChung.xlsx). The [evidence guide](Final/Evidence/TraCuu/README.md) explains how to follow a test case from the workbook to its log.
+
+The [Final folder](Final/) also contains both editable Word sources. The [handoff](handoff/HANDOFF_LocalTour_SQA_QC_Final.md) lists the integrity checks and the acceptance status of the evaluated build.
 
 ## Repository Structure
 
 ```text
 qaqc_rp/
+├── LocalTour-Final.zip              # Submission package
+├── Final/                           # Final documents, sources, and evidence
 ├── LocalTour_SQA_QC_Working/        # Core SQA/QC documentation, registers, metrics, and evidence
 │   ├── 00_Project_Control/          # Baseline inventory, gap analysis, consistency & decision logs
 │   ├── 01_SQA_Planning/             # SQA Plan, quality objectives, checklists, review records, NCR
@@ -21,7 +29,7 @@ qaqc_rp/
 ├── localtour_qa_instructor/         # Defect catalog, seed manifest, fix patches, verification tests
 ├── Nhóm01_Quản Lí Dự Án CNTT/       # Original QLDA course archive (Sprints 1–7, UAT, ProjectLibre, reports)
 ├── QAQC_Document/                   # Course lecture slides and SQA/QC reference materials
-├── handoff/                         # Versioned handoff notes (v1.0–v1.10) and execution plans
+├── handoff/                         # Handoff notes and execution plans
 ├── outputs/                         # Generated WBS and report outputs
 ├── MAU_DO_AN_HOC_PHAN_SQA_QC_UEH.docx  # UEH SQA/QC final report Word template
 ├── QUY_CHUAN_FORMAT_BAO_CAO_DOCX.md # Formatting standards for the Word report
@@ -36,7 +44,7 @@ qaqc_rp/
 - **Metrics & Quality Evaluation** (`LocalTour_SQA_QC_Working/04_Metrics_and_Quality_Evaluation/`): Quality Metrics Dictionary & Dashboard, Root Cause Analysis (RCA), CAPA register, and Quality Evaluation Report.
 - **Baseline vs. Fix Verification** (`localtour_project_base/`, `localtour_project_fix/`, `localtour_qa_instructor/`): Controlled comparison between baseline and remediated builds, including defect catalog, patches, and verification tests.
 
-## Team — Nhóm 01
+## Team — Nhóm 03
 
 | Member | Role |
 | :--- | :--- |

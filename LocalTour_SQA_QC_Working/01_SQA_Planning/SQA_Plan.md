@@ -19,7 +19,7 @@ Thiết lập khung đảm bảo chất lượng (QA — định hướng quy tr
 ## 2. Tổng quan sản phẩm và kiến trúc đã kiểm chứng
 - **Ứng dụng:** PHP 8.2+ thuần, MVC tự xây, không dùng Composer/framework (`44` controller, `36` model, `12` service, `67` view, `152` route: `73 GET`, `79 POST`).
 - **Cơ sở dữ liệu:** MariaDB/MySQL (`utf8mb4`), `42` script đánh số (`01`–`42`) + `db_localtour.sql`, gồm **40 bảng** và **184 stored procedure**. 100% truy cập dữ liệu qua `Core\Database::call()` có tham số và whitelist tên procedure.
-- **Tích hợp:** VNPay sandbox (HMAC-SHA512), VietQR (đối chiếu thủ công), Leaflet/Overpass API, Google OAuth 2.0 (tùy chọn).
+- **Tích hợp:** VNPay sandbox (HMAC-SHA512), VietQR (đối chiếu thủ công).
 
 ## 3. Phân định QA vs QC và bản đồ hoạt động theo giai đoạn
 
@@ -32,13 +32,14 @@ Thiết lập khung đảm bảo chất lượng (QA — định hướng quy tr
 | Chạy thử nội bộ trước UAT (13–15/11) | QC (Pre-UAT) | Đã thực hiện lịch sử | Nhóm LocalTour | `UAT-01`–`UAT-64` / Bảng C.2 | 64/64 (53 Đạt + 11 Đạt*); repo thiếu bảng từng ca |
 | UAT độc lập | Nghiệm thu | Giữ kết quả 19/11 | PCG | S6-04 và UAT_Reconciliation.xlsx | 28 đạt, 32 một phần, 2 không đạt, 2 bị chặn. Không thể tổ chức phiên mới. |
 | Kiểm toán cấu hình & nhất quán tài liệu | QA (Audit) | Có kết quả bổ sung 2026-12-02 | Đỗ Sơn Thành phụ trách xác nhận | 64 tệp Drive + 399 tệp Repo / `Consistency_Register.xlsx` | 21 dòng đối chiếu trong 02_Cross_Document_Consistency_Register.xlsx, 4 NC. |
-| Kiểm tra công cụ | QC | RC-2, 17/12 | Khôi và Thức phụ trách đối chiếu | Bảng 4.15–4.16, tr. 58–59 | Newman đạt 15/15 yêu cầu và 29/29 xác nhận. Selenium trên Edge 159 đạt 21 bước. Các phép thử dùng PHP 8.2.12 và MariaDB 10.4.32 tạm trên máy cục bộ. Không cộng số bước vào số ca UAT. Cấu hình 11 ngưỡng. RC-1 đạt 2/6 điều kiện trả về, RC-2 đạt 9/9. Độ phủ toàn dự án là 413/5.433 dòng (7,6%). Chỉ có 2/2 dòng mới cần đo. CAPA-04 còn mở cho mở rộng kiểm thử và tích hợp CI. |
+| Kiểm tra công cụ | QC | RC-2, 17/12 | Khôi và Thức phụ trách đối chiếu | Bảng 4.15–4.16, tr. 59–60 | Newman đạt 15/15 yêu cầu và 29/29 xác nhận. Selenium trên Edge 159 đạt 21 bước. Các phép thử dùng PHP 8.2.12 và MariaDB 10.4.32 tạm trên máy cục bộ. Không cộng số bước vào số ca UAT. Cấu hình 11 ngưỡng. RC-1 đạt 2/6 điều kiện trả về, RC-2 đạt 9/9. Độ phủ toàn dự án là 413/5.433 dòng (7,6%). Chỉ có 2/2 dòng mới cần đo. CAPA-04 còn mở cho mở rộng kiểm thử và tích hợp CI. |
 
 Người phụ trách xác nhận kiểm tra kết quả và nguồn minh chứng của lượt đã lưu. Nhóm ghi riêng tên người trực tiếp thực hiện khi biên bản hoặc nhật ký xác nhận được.
 
 ## 4. Tiêu chuẩn, Quản lý cấu hình và Quản lý lỗi
 - **Chuẩn tham chiếu:** ISO/IEC/IEEE 29119-2/3, ISO/IEC 25010 (chỉ áp dụng đặc tính đo được), ISTQB CTFL v4.0.1.
-- **Quản lý cấu hình.** Dùng c54de06 để đối chứng và ddfab9f để kiểm tra cuối. Lưu ba commit trong Evidence/RC2.bundle. RC-1 c54de06 là mốc so sánh. RC-2 ddfab9f gồm ba commit sau RC-1, lưu trong Evidence/RC2.bundle. Chưa đủ hồ sơ phê duyệt yêu cầu thay đổi CR2. NC-01 chưa thể đóng.
+- **Quản lý cấu hình:** Không sửa trực tiếp nhánh `main` hay tệp baseline Drive; mọi bổ sung đi qua nhánh riêng (`qa/sqa-qc-completion`) và `03_Change_Log.xlsx`.
+  - *Cập nhật 17/12/2026:* dùng RC-1 c54de06 để đối chứng và RC-2 ddfab9f để kiểm tra cuối; ba commit sau RC-1 lưu trong Evidence/RC2.bundle. [Phiếu CR2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7): Lê Minh Anh (PCG) duyệt CR2 ngày 13/11/2026. Nhóm chuẩn hóa phiếu ngày 17/12/2026. NC-01 còn mở. Ngày 17/12, nhóm xác nhận FR-31–36 bổ sung ngày 15/11 thuộc CR2. CAPA-05 đề xuất đối chiếu phạm vi với hồ sơ lưu tại thời điểm duyệt trước khi đóng NC-01.
 - **Quản lý lỗi & Nonconformance:** Phân biệt lỗi sản phẩm (`DEF-01`–`DEF-21` trong `Defect_Register.xlsx`) với điểm không phù hợp quy trình/hồ sơ (`NC-01`–`NC-04` trong `Nonconformance_Register.xlsx`).
 
 ## 5. Điều kiện vào / ra và giới hạn

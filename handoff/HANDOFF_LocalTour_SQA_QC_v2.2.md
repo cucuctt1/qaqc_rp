@@ -2,7 +2,7 @@
 
 **17/12/2026 — Nhánh `qaqc-revision-v2-2026-12-17` — Mốc kiểm tra `693b76d`**
 
-Tiếp tục trên **V7**. Giữ một gói [LocalTour-V7.zip](../LocalTour-V7.zip). Bản bàn giao này thay mốc V5 trong [v2.1](HANDOFF_LocalTour_SQA_QC_v2.1.md) và giữ nguyên hai quyết định phương án B. Sáu việc dưới đây còn mở. Bản bàn giao chỉ ghi nhận kết quả rà soát.
+Tiếp tục trên **V7**. Giữ một gói [LocalTour-V7.zip](../Change%20Log/Archive%20V7/LocalTour-V7.zip). Bản bàn giao này thay mốc V5 trong [v2.1](HANDOFF_LocalTour_SQA_QC_v2.1.md) và giữ nguyên hai quyết định phương án B. Sáu việc dưới đây còn mở. Bản bàn giao chỉ ghi nhận kết quả rà soát.
 
 **Giữ nguyên quyền công khai trên Drive theo quy định của nhóm.** Phạm vi đồng bộ chỉ gồm nội dung và liên kết. Không thay quyền ở tệp hay thư mục cha.
 
@@ -19,7 +19,7 @@ Tiếp tục trên **V7**. Giữ một gói [LocalTour-V7.zip](../LocalTour-V7.z
 
 ### 03. Chỉ số lỗi/KLOC — phản biện 3 và 6
 
-[Báo cáo, Bảng 2.8 trang 26](../V7/Report.pdf#page=26) ghi “Lỗi/KLOC RC-1”, ngưỡng ≤ 2,0 và kết luận “Đạt”. [Trang 55](../V7/Report.pdf#page=55) và [giải trình trang 3](../V7/Response.pdf#page=3) nêu 21 lỗi tích lũy qua nhiều phiên bản, loại 12 lỗi diễn tập. Mẫu số 22,331 KLOC chỉ thuộc RC-1. Phép chia đúng nhưng chưa đủ căn cứ để chấm riêng RC-1.
+[Báo cáo, Bảng 2.8 trang 26](../Change%20Log/Archive%20V7/V7/Report.pdf#page=26) ghi “Lỗi/KLOC RC-1”, ngưỡng ≤ 2,0 và kết luận “Đạt”. [Trang 55](../Change%20Log/Archive%20V7/V7/Report.pdf#page=55) và [giải trình trang 3](../Change%20Log/Archive%20V7/V7/Response.pdf#page=3) nêu 21 lỗi tích lũy qua nhiều phiên bản, loại 12 lỗi diễn tập. Mẫu số 22,331 KLOC chỉ thuộc RC-1. Phép chia đúng nhưng chưa đủ căn cứ để chấm riêng RC-1.
 
 Đề xuất ghi **0,94 lỗi tích lũy/KLOC tham chiếu RC-1** và **Chưa đánh giá riêng RC-1**. Chỉ áp ngưỡng cho RC-1 khi có danh sách lỗi cùng phiên bản và cách đếm kiểm chứng được. Rà cả sổ chỉ số và các kết luận có sử dụng tỷ số này.
 
@@ -28,16 +28,16 @@ Tiếp tục trên **V7**. Giữ một gói [LocalTour-V7.zip](../LocalTour-V7.z
 [Phiếu CR2, tab ChangeRequest_2](https://docs.google.com/document/d/1BaEAPOBBYPKMj1WuvmLrMsXymTrxh38V2tRfvbOdsdA/edit?tab=t.6iwlee8zmsg7) đánh dấu **Đã phê duyệt**, quyết định **Duyệt**, người duyệt **Lê Minh Anh**. Ngày đề xuất và ngày cập nhật đều là **13/11/2026**. Sau khi nộp, nhóm thông báo để PCG đọc. Đây không phải một vòng xin PCG duyệt lại.
 
 - Phiếu nêu FR-26–30 và một số yêu cầu được điều chỉnh. Sổ `CR_History` dòng 5–6 ghi thêm FR-31–36 ngày 15/11. Tìm tài liệu liên kết đợt bổ sung với quyết định đã có. Nếu chưa tìm được, ghi rõ phạm vi chưa đối chiếu. Tránh kết luận phần bổ sung đã được duyệt hoặc bị từ chối.
-- [Sổ khoảng trống](../V7/Evidence/QAQC/06_Final_Audit/Open_Gaps_and_Limitations.xlsx), trang tính `Open_Gaps_Limitations`, D7 đã ghi duyệt nhưng E7–F7 còn yêu cầu đính kèm xác nhận. Chỉnh phần hành động hiện tại. Giữ phát hiện gốc ngày 02/12 và ghi riêng diễn biến sau đó.
-- Đối chiếu [sổ NC](../V7/Evidence/Registers/Nonconformance_Register.xlsx) dòng 4, checklist, bảng 3.4, 3.8, 5.5, các bảng CAPA, mục 4 giải trình và FB-004.3. NC-01 vẫn mở theo sổ. Chỉ cập nhật trạng thái đóng khi có căn cứ và ghi nhận đóng. Phân biệt CR2 với bản phần mềm RC-2.
+- [Sổ khoảng trống](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/Open_Gaps_and_Limitations.xlsx), trang tính `Open_Gaps_Limitations`, D7 đã ghi duyệt nhưng E7–F7 còn yêu cầu đính kèm xác nhận. Chỉnh phần hành động hiện tại. Giữ phát hiện gốc ngày 02/12 và ghi riêng diễn biến sau đó.
+- Đối chiếu [sổ NC](../Change%20Log/Archive%20V7/V7/Evidence/Registers/Nonconformance_Register.xlsx) dòng 4, checklist, bảng 3.4, 3.8, 5.5, các bảng CAPA, mục 4 giải trình và FB-004.3. NC-01 vẫn mở theo sổ. Chỉ cập nhật trạng thái đóng khi có căn cứ và ghi nhận đóng. Phân biệt CR2 với bản phần mềm RC-2.
 
 ### 06. Giá trị tính sẵn trong Excel
 
 | Sổ | Trang tính và số ô chưa có giá trị lưu sẵn |
 |---|---|
-| [RTM_Master](../V7/Evidence/Registers/RTM_Master.xlsx) | RTM_Master 130, Coverage_Summary 9 |
-| [Quality_Metrics_Dashboard](../V7/Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dashboard.xlsx) | Quality_Dashboard 22 |
-| [UAT_Reconciliation](../V7/Evidence/Registers/UAT_Reconciliation.xlsx) | UAT_Summary_Formulas 18 |
+| [RTM_Master](../Change%20Log/Archive%20V7/V7/Evidence/Registers/RTM_Master.xlsx) | RTM_Master 130, Coverage_Summary 9 |
+| [Quality_Metrics_Dashboard](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/04_Metrics_and_Quality_Evaluation/Quality_Metrics_Dashboard.xlsx) | Quality_Dashboard 22 |
+| [UAT_Reconciliation](../Change%20Log/Archive%20V7/V7/Evidence/Registers/UAT_Reconciliation.xlsx) | UAT_Summary_Formulas 18 |
 
 Cả ba sổ bật tính lại khi mở. Rủi ro là trình xem trước có thể hiển thị ô trống. Tính lại trên bản sao, lưu, mở lại cả ở chế độ xem công thức và chế độ chỉ đọc giá trị. Kiểm tra 36 FR, 10 NFR, 64 UAT và 28/61 Must đạt. Nếu tệp thay đổi, đưa vào đợt so khớp Drive cuối cùng ngoài danh sách 15 tệp đã phát hiện.
 
@@ -51,25 +51,25 @@ Dùng đúng ID bên dưới. Sao lưu bản trực tuyến, kiểm tra mã băm
 
 | Bản trong V7 | Tệp Drive |
 |---|---|
-| [01_Document_Evidence_Gap_Analysis.xlsx](../V7/Evidence/QAQC/00_Project_Control/01_Document_Evidence_Gap_Analysis.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1XbCbyXzfcLWfF-K9I0U2xWwzS7FGi4-a) |
-| [02_Cross_Document_Consistency_Register.xlsx](../V7/Evidence/QAQC/00_Project_Control/02_Cross_Document_Consistency_Register.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1SSNTRUDjQU9F9mrxTerzRfIDRiS8Ums3) |
-| [04_Decision_and_Assumption_Log.xlsx](../V7/Evidence/QAQC/00_Project_Control/04_Decision_and_Assumption_Log.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1a6ohMx3QeGG_V6DhZkRWWN6QMjmFndxv) |
-| [Final_Documentation_Audit.md](../V7/Evidence/QAQC/06_Final_Audit/Final_Documentation_Audit.md) | [Mở trên Drive](https://drive.google.com/open?id=1qF3hZy2Sl14euhlifHoLdQ8Y0K5eIaO9) |
-| [LocalTour_QA_QC_Completion_Master_Plan.md](../V7/Evidence/QAQC/LocalTour_QA_QC_Completion_Master_Plan.md) | [Mở trên Drive](https://drive.google.com/open?id=1EAZaBsu8fH5NK3aAWubyrl52uie7Mimv) |
-| [Nonconformance_Register.xlsx](../V7/Evidence/Registers/Nonconformance_Register.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1YoKRp7uY198CisbzNPsS5sozMfurw4HL) |
-| [Open_Gaps_and_Limitations.xlsx](../V7/Evidence/QAQC/06_Final_Audit/Open_Gaps_and_Limitations.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=18XwytEKNm3lwq5e8nWJhp92mIuVY-iP6) |
-| [Report_Readiness_Checklist.xlsx](../V7/Evidence/QAQC/06_Final_Audit/Report_Readiness_Checklist.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1hm5cTQ_QvcaHEE1rXfGziwngQmaZFwYg) |
-| [Requirements_Baseline_and_Change_History.xlsx](../V7/Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Baseline_and_Change_History.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1s5qFgbmvxrSpGUT4uc2w6oF06T5wSyjG) |
-| [Requirements_Review_Record.md](../V7/Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Review_Record.md) | [Mở trên Drive](https://drive.google.com/open?id=1S9_cvXMNgSJrFxfEDg9t4DX9oiOVJOG_) |
-| [SQA_Plan.md](../V7/Evidence/QAQC/01_SQA_Planning/SQA_Plan.md) | [Mở trên Drive](https://drive.google.com/open?id=1CT7KvArfo2m9VGpBy1ZPyywZIBxalimH) |
-| [SQA_Review_Checklists.xlsx](../V7/Evidence/QAQC/01_SQA_Planning/SQA_Checklists/SQA_Review_Checklists.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=18LxQFx3x69s8WuCB9l4l__hHXJMuhC1t) |
-| [SQA_Review_and_Audit_Plan.md](../V7/Evidence/QAQC/01_SQA_Planning/SQA_Review_and_Audit_Plan.md) | [Mở trên Drive](https://drive.google.com/open?id=1A4d2ea74ge5TiGB-aFBZ53dNcNNaeBgI) |
-| [SQA_Roles_and_Responsibilities.xlsx](../V7/Evidence/QAQC/01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=14pQGTdivFzk4H8HIt6a9DDboNiE7daL0) |
-| [V14_Closure_Triage_and_NFR_2026-12-03.md](../V7/Evidence/QAQC/06_Final_Audit/V14_Closure_Triage_and_NFR_2026-12-03.md) | [Mở trên Drive](https://drive.google.com/open?id=1QPh7Py234Hy-YAtLtNOM4ABuH8oPz3bS) |
+| [01_Document_Evidence_Gap_Analysis.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/00_Project_Control/01_Document_Evidence_Gap_Analysis.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1XbCbyXzfcLWfF-K9I0U2xWwzS7FGi4-a) |
+| [02_Cross_Document_Consistency_Register.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/00_Project_Control/02_Cross_Document_Consistency_Register.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1SSNTRUDjQU9F9mrxTerzRfIDRiS8Ums3) |
+| [04_Decision_and_Assumption_Log.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/00_Project_Control/04_Decision_and_Assumption_Log.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1a6ohMx3QeGG_V6DhZkRWWN6QMjmFndxv) |
+| [Final_Documentation_Audit.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/Final_Documentation_Audit.md) | [Mở trên Drive](https://drive.google.com/open?id=1qF3hZy2Sl14euhlifHoLdQ8Y0K5eIaO9) |
+| [LocalTour_QA_QC_Completion_Master_Plan.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/LocalTour_QA_QC_Completion_Master_Plan.md) | [Mở trên Drive](https://drive.google.com/open?id=1EAZaBsu8fH5NK3aAWubyrl52uie7Mimv) |
+| [Nonconformance_Register.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/Registers/Nonconformance_Register.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1YoKRp7uY198CisbzNPsS5sozMfurw4HL) |
+| [Open_Gaps_and_Limitations.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/Open_Gaps_and_Limitations.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=18XwytEKNm3lwq5e8nWJhp92mIuVY-iP6) |
+| [Report_Readiness_Checklist.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/Report_Readiness_Checklist.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1hm5cTQ_QvcaHEE1rXfGziwngQmaZFwYg) |
+| [Requirements_Baseline_and_Change_History.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Baseline_and_Change_History.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=1s5qFgbmvxrSpGUT4uc2w6oF06T5wSyjG) |
+| [Requirements_Review_Record.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/02_Requirements_and_Design_Quality/Requirements_Review_Record.md) | [Mở trên Drive](https://drive.google.com/open?id=1S9_cvXMNgSJrFxfEDg9t4DX9oiOVJOG_) |
+| [SQA_Plan.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/01_SQA_Planning/SQA_Plan.md) | [Mở trên Drive](https://drive.google.com/open?id=1CT7KvArfo2m9VGpBy1ZPyywZIBxalimH) |
+| [SQA_Review_Checklists.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/01_SQA_Planning/SQA_Checklists/SQA_Review_Checklists.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=18LxQFx3x69s8WuCB9l4l__hHXJMuhC1t) |
+| [SQA_Review_and_Audit_Plan.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/01_SQA_Planning/SQA_Review_and_Audit_Plan.md) | [Mở trên Drive](https://drive.google.com/open?id=1A4d2ea74ge5TiGB-aFBZ53dNcNNaeBgI) |
+| [SQA_Roles_and_Responsibilities.xlsx](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx) | [Mở trên Drive](https://drive.google.com/open?id=14pQGTdivFzk4H8HIt6a9DDboNiE7daL0) |
+| [V14_Closure_Triage_and_NFR_2026-12-03.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/V14_Closure_Triage_and_NFR_2026-12-03.md) | [Mở trên Drive](https://drive.google.com/open?id=1QPh7Py234Hy-YAtLtNOM4ABuH8oPz3bS) |
 
 ### 02. Nguồn GitHub và hồ sơ hiện hành
 
-Ví dụ ở [trang 35](../V7/Report.pdf#page=35), liên kết tới CR_History F5 tại commit `fb477c6` vẫn dẫn đến ghi chú thiếu minh chứng phê duyệt. Trong V7, F5 đã ghi ngày duyệt và F6 tách phần bổ sung. Sổ NC ở nguồn cũ cũng còn yêu cầu thu thập xác nhận từ PM/PCG.
+Ví dụ ở [trang 35](../Change%20Log/Archive%20V7/V7/Report.pdf#page=35), liên kết tới CR_History F5 tại commit `fb477c6` vẫn dẫn đến ghi chú thiếu minh chứng phê duyệt. Trong V7, F5 đã ghi ngày duyệt và F6 tách phần bổ sung. Sổ NC ở nguồn cũ cũng còn yêu cầu thu thập xác nhận từ PM/PCG.
 
 Kiểm tra đích theo nội dung trích dẫn trong Word, PDF, Excel và tài liệu tra cứu. Giữ liên kết cố định cho hồ sơ lịch sử, ghi rõ mốc. Với kết luận hiện hành, dẫn đúng phiếu hoặc phiên bản đã đồng bộ. Mở thử liên kết sau khi xuất PDF, kiểm tra đúng trang tính và dòng. Không thay hàng loạt mọi liên kết lịch sử bằng phiên bản mới nhất.
 
@@ -86,8 +86,8 @@ Có 85 cặp tài liệu nguồn và đường dẫn khác nhau không trỏ t�
 
 ## 4. Kiểm tra trước khi bàn giao lại
 
-1. Giữ tên V7. So [Word](../V7/Report.docx) với [bản vòng 1](../Đồ%20án%20QAQC.docx). Tô vàng nội dung thêm hoặc sửa, toàn bộ chữ của bảng mới kể cả tiêu đề và phụ lục. Mục lục bỏ in đậm các dòng. Mục lục, danh mục hình và bảng chỉ tô cả tên và trang với dòng mới hoặc đổi tên. Dòng chỉ lệch số trang giữ nguyên. Ảnh xếp dọc, trích dẫn phân cách bằng dấu gạch ngang.
-2. Xuất lại [báo cáo](../V7/Report.pdf) và [giải trình](../V7/Response.pdf) khi thay đổi nguồn. Kiểm tra bố cục và cập nhật trang thực tế trong [ma trận](../V7/Audit.md), [Excel](../V7/LocalTour-MinhChung.xlsx) và bản tra cứu trong ZIP. Mốc trước sửa là 99 và 4 trang, 79 tham chiếu V7 trong ma trận, 37 trong giải trình, 7 nhóm phản biện và 36 mã truy vết.
+1. Giữ tên V7. So [Word](../Change%20Log/Archive%20V7/V7/Report.docx) với [bản vòng 1](../Đồ%20án%20QAQC.docx). Tô vàng nội dung thêm hoặc sửa, toàn bộ chữ của bảng mới kể cả tiêu đề và phụ lục. Mục lục bỏ in đậm các dòng. Mục lục, danh mục hình và bảng chỉ tô cả tên và trang với dòng mới hoặc đổi tên. Dòng chỉ lệch số trang giữ nguyên. Ảnh xếp dọc, trích dẫn phân cách bằng dấu gạch ngang.
+2. Xuất lại [báo cáo](../Change%20Log/Archive%20V7/V7/Report.pdf) và [giải trình](../Change%20Log/Archive%20V7/V7/Response.pdf) khi thay đổi nguồn. Kiểm tra bố cục và cập nhật trang thực tế trong [ma trận](../Change%20Log/Archive%20V7/V7/Audit.md), [Excel](../Change%20Log/Archive%20V7/V7/LocalTour-MinhChung.xlsx) và bản tra cứu trong ZIP. Mốc trước sửa là 99 và 4 trang, 79 tham chiếu V7 trong ma trận, 37 trong giải trình, 7 nhóm phản biện và 36 mã truy vết.
 3. Đối chiếu lại 64 ca, 36 mã với log, 37 JSON và các đường dẫn. Kiểm tra phiên bản Drive sau mọi lần sửa. Ghi lại các ngoại lệ còn mở.
 4. Đóng gói theo danh sách tệp của ZIP hiện có. Giữ riêng `V7/SHA256SUMS.txt` trong thư mục làm việc và `V7/Evidence/TraCuu/SHA256SUMS.txt` trong ZIP. Cập nhật cả hai theo đúng phạm vi. Giải nén thử và kiểm tra từng mã băm. Mốc ban đầu có 125 tệp, 124 mục băm hợp lệ. Không đưa handoff vào ZIP.
 
@@ -100,7 +100,7 @@ Các nhóm dưới đây liệt kê nguyên đường dẫn trong từng tài li
 <details>
 <summary>Evidence_Reconciliation_2026-12-03.md — 25 đường dẫn</summary>
 
-Nguồn [Evidence_Reconciliation_2026-12-03.md](../V7/Evidence/QAQC/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md)
+Nguồn [Evidence_Reconciliation_2026-12-03.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/Evidence_Reconciliation_2026-12-03.md)
 
 - `../../HANDOFF_LocalTour_SQA_QC_v1.3.md`
 - `../02_Requirements_and_Design_Quality/RTM_Master.xlsx`
@@ -133,7 +133,7 @@ Nguồn [Evidence_Reconciliation_2026-12-03.md](../V7/Evidence/QAQC/06_Final_Aud
 <details>
 <summary>Installation_and_Compatibility_Report.md — 1 đường dẫn</summary>
 
-Nguồn [Installation_and_Compatibility_Report.md](../V7/Evidence/QAQC/03_QC_Test_Management/Installation_and_Compatibility_Report.md)
+Nguồn [Installation_and_Compatibility_Report.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/03_QC_Test_Management/Installation_and_Compatibility_Report.md)
 
 - `../05_Evidence/supplementary/2026-12-02-test_1/README.md`
 
@@ -142,7 +142,7 @@ Nguồn [Installation_and_Compatibility_Report.md](../V7/Evidence/QAQC/03_QC_Tes
 <details>
 <summary>LocalTour_QA_QC_Completion_Master_Plan.md — 38 đường dẫn</summary>
 
-Nguồn [LocalTour_QA_QC_Completion_Master_Plan.md](../V7/Evidence/QAQC/LocalTour_QA_QC_Completion_Master_Plan.md)
+Nguồn [LocalTour_QA_QC_Completion_Master_Plan.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/LocalTour_QA_QC_Completion_Master_Plan.md)
 
 - `Bao_cao_QAQC_LocalTour_UEH.docx`
 - `HANDOFF_LocalTour_SQA_QC_v1.10.md`
@@ -188,7 +188,7 @@ Nguồn [LocalTour_QA_QC_Completion_Master_Plan.md](../V7/Evidence/QAQC/LocalTou
 <details>
 <summary>P0_Followup_2026-12-03.md — 6 đường dẫn</summary>
 
-Nguồn [P0_Followup_2026-12-03.md](../V7/Evidence/QAQC/06_Final_Audit/P0_Followup_2026-12-03.md)
+Nguồn [P0_Followup_2026-12-03.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/P0_Followup_2026-12-03.md)
 
 - `../../LocalTour_Project/tests/test_cases.md`
 - `../05_Evidence/supplementary/2026-12-03-p0-followup/RESULTS.md`
@@ -202,7 +202,7 @@ Nguồn [P0_Followup_2026-12-03.md](../V7/Evidence/QAQC/06_Final_Audit/P0_Follow
 <details>
 <summary>Performance_Test_Report.md — 2 đường dẫn</summary>
 
-Nguồn [Performance_Test_Report.md](../V7/Evidence/QAQC/03_QC_Test_Management/Performance_Test_Report.md)
+Nguồn [Performance_Test_Report.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/03_QC_Test_Management/Performance_Test_Report.md)
 
 - `../05_Evidence/supplementary/2026-12-02-test_1/jmeter-html-report.zip`
 - `../05_Evidence/supplementary/2026-12-02-test_1/qa-results.jtl`
@@ -212,7 +212,7 @@ Nguồn [Performance_Test_Report.md](../V7/Evidence/QAQC/03_QC_Test_Management/P
 <details>
 <summary>TC40_Observation_Sheet.md — 2 đường dẫn</summary>
 
-Nguồn [TC40_Observation_Sheet.md](../V7/Evidence/QAQC/06_Final_Audit/TC40_Observation_Sheet.md)
+Nguồn [TC40_Observation_Sheet.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/TC40_Observation_Sheet.md)
 
 - `../../HANDOFF_LocalTour_SQA_QC_v1.9.md`
 - `../03_QC_Test_Management/UAT_Reconciliation.xlsx`
@@ -222,7 +222,7 @@ Nguồn [TC40_Observation_Sheet.md](../V7/Evidence/QAQC/06_Final_Audit/TC40_Obse
 <details>
 <summary>V14_Closure_Triage_and_NFR_2026-12-03.md — 11 đường dẫn</summary>
 
-Nguồn [V14_Closure_Triage_and_NFR_2026-12-03.md](../V7/Evidence/QAQC/06_Final_Audit/V14_Closure_Triage_and_NFR_2026-12-03.md)
+Nguồn [V14_Closure_Triage_and_NFR_2026-12-03.md](../Change%20Log/Archive%20V7/V7/Evidence/QAQC/06_Final_Audit/V14_Closure_Triage_and_NFR_2026-12-03.md)
 
 - `../../HANDOFF_LocalTour_SQA_QC_v1.4.md`
 - `../../HANDOFF_LocalTour_SQA_QC_v1.5.md`

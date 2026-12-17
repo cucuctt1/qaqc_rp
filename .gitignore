@@ -31,6 +31,7 @@ __pycache__/
 .coverage.*
 
 # Local analysis state.
+/outputs/local-snapshots/
 .scannerwork/
 .phpunit.cache/
 .phpunit.result.cache

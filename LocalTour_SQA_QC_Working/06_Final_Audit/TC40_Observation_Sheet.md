@@ -1,8 +1,10 @@
 # Phiếu quan sát kiểm thử khả dụng TC-40
 
+> Bộ hồ sơ dùng đường dẫn tương đối cho tệp trong gói. Các liên kết GitHub dẫn tới tài liệu lịch sử và cần kết nối mạng.
+
 Ca đánh giá NFR-01 của LocalTour. Người dùng mục tiêu thực hiện các tác vụ trên bản chạy do QA chuẩn bị. Dùng tài khoản và dữ liệu tổng hợp. Ghi nhận nơi người dùng tìm thấy thông tin, điểm vướng và mức hỗ trợ cần thiết.
 
-**Lượt ghi nhận: phiên UAT độc lập của nhóm PCG ngày 19/11/2026.** Từ ngày 03/12/2026, phiên này được dùng làm lượt quan sát người dùng mục tiêu cho TC-40, thay cho một phiên quan sát riêng (cập nhật của Khôi, [Handoff v1.9](../../HANDOFF_LocalTour_SQA_QC_v1.9.md)). Dữ liệu dưới đây lấy từ báo cáo UAT do PCG viết (gửi ngày 20/11) và [đối soát UAT](../03_QC_Test_Management/UAT_Reconciliation.xlsx).
+**Lượt ghi nhận: phiên UAT độc lập của nhóm PCG ngày 19/11/2026.** Từ ngày 03/12/2026, phiên này được dùng làm lượt quan sát người dùng mục tiêu cho TC-40, thay cho một phiên quan sát riêng (cập nhật của Khôi, [Handoff v1.9](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/handoff/HANDOFF_LocalTour_SQA_QC_v1.9.md)). Dữ liệu dưới đây lấy từ báo cáo UAT do PCG viết (gửi ngày 20/11) và [đối soát UAT](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/LocalTour_SQA_QC_Working/03_QC_Test_Management/UAT_Reconciliation.xlsx).
 
 | Trường | Giá trị ghi tại lượt kiểm thử |
 | --- | --- |

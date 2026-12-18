@@ -2,11 +2,11 @@
 
 Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọc theo mốc đo ở cột A hoặc loại minh chứng ở cột G. Sau khi giải nén toàn bộ gói, mở Excel và chọn tên tệp ở cột B. Cột J ghi đường dẫn tính từ thư mục Final sau khi giải nén. Dòng 45–107 giữ 63 nguồn lịch sử. Cột C ghi SHA-256 của tệp đúng như GitHub trả về. Bản sao cùng tên trong Evidence/ có thể có mã băm khác; để kiểm tra gói nộp, dùng [danh mục SHA-256](SHA256SUMS.txt).
 
-[Mở sổ Excel trong gói](../../LocalTour-MinhChung.xlsx) · [Mở sổ minh chứng trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit)
+[Mở sổ Excel trong gói](../../Nhóm03_SupportingEvidence.xlsx) · [Mở sổ minh chứng trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit)
 
 Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** ghi kết quả PCG 19/11 ở cột C, kết quả nội bộ ở cột E–H và ngày thử RC-2 ở cột J. Chưa có lượt PCG mới. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
 
-[Sổ Excel](../../LocalTour-MinhChung.xlsx) · [Dashboard](Dashboard.html) · [Báo cáo](../../Report.pdf) · [Đối chiếu phản biện](Audit.md) · [Mã băm](SHA256SUMS.txt)
+[Sổ Excel](../../Nhóm03_SupportingEvidence.xlsx) · [Dashboard](Dashboard.html) · [Báo cáo](../../Nhóm03_RevisedReport.pdf) · [Đối chiếu phản biện](Audit.md) · [Mã băm](SHA256SUMS.txt)
 
 Bản đối chiếu gồm 24 sổ Excel, 18 tài liệu Markdown và phụ lục A–F. Dùng SHA256SUMS.txt để kiểm tra bản nộp. Dùng bản đã giải nén để mở các liên kết tệp cục bộ.
 
@@ -70,7 +70,7 @@ RC-2 ddfab9f là bằng chứng nội bộ. Không tổ chức lại UAT trong k
 
 | Tệp | Nội dung đối chiếu |
 |---|---|
-| [Phụ lục A–F](../../Report.pdf#page=76) | Đối soát baseline, UAT, cài đặt và minh chứng thực nghiệm trong báo cáo. |
+| [Phụ lục A–F](../../Nhóm03_RevisedReport.pdf#page=76) | Đối soát baseline, UAT, cài đặt và minh chứng thực nghiệm trong báo cáo. |
 
 ## Nguồn lịch sử
 

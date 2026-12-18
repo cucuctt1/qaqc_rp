@@ -4,7 +4,7 @@ Workspace and deliverables for the **Software Quality Assurance & Quality Contro
 
 ## Final submission
 
-Download [LocalTour-Final.zip](LocalTour-Final.zip) and extract the entire archive to keep the evidence links working. Start with the [report](Final/Report.pdf), [response to the reviewer](Final/Response_to_Reviewer.pdf), or [evidence workbook](Final/LocalTour-MinhChung.xlsx). The [evidence guide](Final/Evidence/TraCuu/README.md) explains how to follow a test case from the workbook to its log.
+Download [Nhóm03.zip](Nhóm03.zip) and extract the entire archive to keep the evidence links working. Start with the [report](Final/Nhóm03_RevisedReport.pdf), [response to the reviewer](Final/Nhóm03_ResponseToReviewer.pdf), or [evidence workbook](Final/Nhóm03_SupportingEvidence.xlsx). The [evidence guide](Final/Evidence/TraCuu/README.md) explains how to follow a test case from the workbook to its log.
 
 The [Final folder](Final/) also contains both editable Word sources. The [handoff](handoff/HANDOFF_LocalTour_SQA_QC_Final.md) lists the integrity checks and the acceptance status of the evaluated build.
 
@@ -12,7 +12,7 @@ The [Final folder](Final/) also contains both editable Word sources. The [handof
 
 ```text
 qaqc_rp/
-├── LocalTour-Final.zip              # Submission package
+├── Nhóm03.zip                       # Submission package
 ├── Final/                           # Final documents, sources, and evidence
 ├── LocalTour_SQA_QC_Working/        # Core SQA/QC documentation, registers, metrics, and evidence
 │   ├── 00_Project_Control/          # Baseline inventory, gap analysis, consistency & decision logs

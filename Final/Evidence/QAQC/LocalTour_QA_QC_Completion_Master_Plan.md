@@ -9,7 +9,7 @@ Mốc chốt hồ sơ 17/12/2026. Bản thử RC-2 ddfab9f, bản đối chứng
 | Thành quả cần chốt | Hiện trạng | Điều kiện hoàn thành |
 | --- | --- | --- |
 | Hồ sơ QA/QC | Số liệu theo RC và thời điểm kiểm tra, đối chiếu tại Evidence-Index.md | Tiếp tục loại DEV-EV-R1-008 khỏi số liệu do lệch mã băm. Chưa rõ nguyên nhân. Dùng log đo lại theo đúng phiên bản và giữ riêng hồ sơ gốc. |
-| Gói nộp | [Report.pdf](../../Report.pdf) 100 trang, [Response_to_Reviewer.pdf](../../Response_to_Reviewer.pdf) 11 trang, [Audit.md](../TraCuu/Audit.md) đối chiếu 36 mã | Kiểm tra [danh mục mã băm](../TraCuu/SHA256SUMS.txt) trước khi nộp. |
+| Gói nộp | [Nhóm03_RevisedReport.pdf](../../Nhóm03_RevisedReport.pdf) 100 trang, [Nhóm03_ResponseToReviewer.pdf](../../Nhóm03_ResponseToReviewer.pdf) 7 trang, [Audit.md](../TraCuu/Audit.md) đối chiếu 36 mã | Kiểm tra [danh mục mã băm](../TraCuu/SHA256SUMS.txt) trước khi nộp. |
 | Nghiệm thu | Không tổ chức lại UAT trong khuôn khổ đồ án. 36 ca chưa xác nhận giữ kết quả PCG ngày 19/11 (64 ca: 28 đạt, 32 một phần, 2 không đạt, 2 bị chặn). QO-02 chưa đạt với 28/61 Must. G5 và NC-04 còn mở. | Không có xác nhận mới, chưa đề nghị phát hành. |
 
 Mục tiêu hiện hành là bản demo LocalTour theo SRS v1.2 và CR1/CR2. Giao dịch tiền thật, hoàn tiền hoặc chi trả tự động và triển khai vận hành chỉ được đưa vào nếu phạm vi được phê duyệt. Khi đến hạn nộp mà nghiệm thu còn thiếu, báo cáo chốt kết quả thực tế với kết luận **Chưa đủ điều kiện nghiệm thu**. [Đối soát hiện hành](06_Final_Audit/Evidence_Reconciliation_2026-12-03.md) · [Điều kiện chốt](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/qa-qc-test-completion.md)
@@ -65,7 +65,7 @@ Người rà soát đầu ra ghi **Đủ bằng chứng / Một phần / Bị ch
 | **4. Kiểm soát chất lượng và quản lý lỗi** | Trình bày ca đại diện, dữ liệu và kết quả mong đợi. Ghi vòng thực thi, kết quả theo build, lỗi, sửa, retest và hồi quy. Nêu 12 lỗi huấn luyện theo phạm vi đã xác minh, kết quả PCG theo biên bản riêng và căn cứ quyết định dừng. |
 | **5. Giải pháp cải tiến và kế hoạch triển khai** | Ưu tiên cải tiến theo RCA/CAPA. Mỗi việc có phụ trách, phụ thuộc, ước lượng, tiêu chí đo và điều kiện xác nhận. Đặt công sức và chi phí chất lượng theo dữ liệu hoặc ước lượng có nhãn. |
 
-Báo cáo nộp là Report.pdf trong thư mục Final. Bản Word cùng tên là tài liệu nguồn. Sổ phân vai ghi trách nhiệm QA/QC của từng thành viên. [Mẫu UEH](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/MAU_DO_AN_HOC_PHAN_SQA_QC_UEH.docx) · [Báo cáo cuối kỳ](../../Report.pdf) · [Sổ phân vai SQA/QC](01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx)
+Báo cáo nộp là Nhóm03_RevisedReport.pdf trong thư mục Final. Bản Word cùng tên là tài liệu nguồn. Sổ phân vai ghi trách nhiệm QA/QC của từng thành viên. [Mẫu UEH](https://github.com/cucuctt1/qaqc_rp/blob/fb477c6bc99b01771bd0ae94a1f3ff4086ff777f/MAU_DO_AN_HOC_PHAN_SQA_QC_UEH.docx) · [Báo cáo cuối kỳ](../../Nhóm03_RevisedReport.pdf) · [Sổ phân vai SQA/QC](01_SQA_Planning/SQA_Roles_and_Responsibilities.xlsx)
 
 ## 5. Quyết định khóa và bàn giao
 
@@ -77,7 +77,7 @@ Báo cáo nộp là Report.pdf trong thư mục Final. Bản Word cùng tên là
 
 ### Kiểm tra trước khi nộp học phần
 
-- [ ] Đối chiếu danh mục nguồn và các Phụ lục A–F trong Report.pdf. Dùng một hệ mã nguồn nhất quán trong bản giao.
+- [ ] Đối chiếu danh mục nguồn và các Phụ lục A–F trong Nhóm03_RevisedReport.pdf. Dùng một hệ mã nguồn nhất quán trong bản giao.
 - [ ] Xác nhận số nhóm, thông tin năm thành viên, trách nhiệm, đóng góp thực tế và người duyệt gói nộp.
 - [ ] Kiểm tra từng dẫn chiếu có đích ngay trong báo cáo hoặc có tệp đính kèm truy cập được. Làm mới mục lục, số trang và danh mục hình, bảng. Rà viền, hàng tiêu đề lặp và bảng bị cắt trên bản xuất.
 - [ ] Xác nhận với yêu cầu học phần về hạn nộp, nơi nộp, định dạng báo cáo, WBS, slide và minh chứng. Mở thử từng tệp và liên kết bằng quyền tương đương người chấm.

@@ -2,11 +2,11 @@
 
 Trong sheet **Hồ sơ**, dòng 5–41 hướng dẫn đọc 37 tệp JSON. Lọc theo mốc đo ở cột A hoặc loại minh chứng ở cột G. Sau khi giải nén toàn bộ gói, mở Excel và chọn tên tệp ở cột B. Cột J ghi đường dẫn tính từ thư mục Final sau khi giải nén. Dòng 45–107 giữ 63 nguồn lịch sử. Cột C ghi SHA-256 của tệp đúng như GitHub trả về. Bản sao cùng tên trong Evidence/ có thể có mã băm khác; để kiểm tra gói nộp, dùng [danh mục SHA-256](SHA256SUMS.txt).
 
-[Mở sổ Excel trong gói](../../LocalTour-MinhChung.xlsx) · [Mở sổ minh chứng trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit)
+[Mở sổ Excel trong gói](../../Nhóm03_SupportingEvidence.xlsx) · [Mở sổ minh chứng trên Drive](https://docs.google.com/spreadsheets/d/1lzBVktzO883pOT2_JfWWkVQlJXl9n5PU/edit)
 
 Từ **Tổng quan**, chọn **Thực thi** để tra mã TC, **Hồi quy** để xem 36 mã UAT hoặc **Giờ công** để xem tám việc Sprint 4. **Phiếu UAT** ghi kết quả PCG 19/11 ở cột C, kết quả nội bộ ở cột E–H và ngày thử RC-2 ở cột J. Chưa có lượt PCG mới. Các tệp HTML vẫn dùng được khi xem ngoại tuyến.
 
-Giải nén toàn bộ. Xem [báo cáo](../../Report.pdf), [giải trình](../../Response_to_Reviewer.pdf) và [ma trận 36 mục đối chiếu](Audit.md). Báo cáo trang 59–60 trình bày RC-2. [Sổ Excel](../../LocalTour-MinhChung.xlsx) và [Dashboard](Dashboard.html) ghép dữ liệu tại ngày 17/12, các sổ gốc giữ lịch sử.
+Giải nén toàn bộ. Xem [báo cáo](../../Nhóm03_RevisedReport.pdf), [giải trình](../../Nhóm03_ResponseToReviewer.pdf) và [ma trận 36 mục đối chiếu](Audit.md). Báo cáo trang 59–60 trình bày RC-2. [Sổ Excel](../../Nhóm03_SupportingEvidence.xlsx) và [Dashboard](Dashboard.html) ghép dữ liệu tại ngày 17/12, các sổ gốc giữ lịch sử.
 
 **Bản đánh giá cuối là RC-2 (ddfab9f).** RC-1 (c54de06) dùng để đối chứng. [Danh mục 43 minh chứng](Evidence-Index.md) dẫn đến các sổ, tài liệu và phụ lục của bản nộp. Tra theo mã trên các trang tính nghiệp vụ. Trong UAT_64_Reconciliation, cột G giữ kết quả PCG và cột M–O ghi phạm vi kiểm tra nội bộ, giới hạn và log. Không phát sinh lượt kiểm thử sản phẩm mới. G5 và NC-04 còn mở, nhóm chưa đề nghị phát hành.
 

@@ -2,15 +2,15 @@
 
 Nhóm 03 · UEH · 17/12/2026
 
-Giải nén [LocalTour-Final.zip](../LocalTour-Final.zip) rồi mở [báo cáo](../Final/Report.pdf) hoặc [giải trình](../Final/Response_to_Reviewer.pdf). Giữ nguyên cấu trúc thư mục để tra cứu từ [sổ minh chứng](../Final/LocalTour-MinhChung.xlsx) và [bảng tổng hợp](../Final/Evidence/TraCuu/Dashboard.html).
+Giải nén [Nhóm03.zip](../Nhóm03.zip) rồi mở [báo cáo](../Final/Nhóm03_RevisedReport.pdf) hoặc [giải trình](../Final/Nhóm03_ResponseToReviewer.pdf). Giữ nguyên cấu trúc thư mục để tra cứu từ [sổ minh chứng](../Final/Nhóm03_SupportingEvidence.xlsx) và [bảng tổng hợp](../Final/Evidence/TraCuu/Dashboard.html).
 
 ## Kiểm tra hồ sơ
 
-- Báo cáo có 100 trang. Giải trình có 11 trang với 35 tiểu mục. [Ma trận đối chiếu](../Final/Evidence/TraCuu/Audit.md) liệt kê 36 mã phản hồi.
+- Báo cáo có 100 trang. Giải trình có 7 trang, mỗi trang trả lời một nội dung phản biện. [Ma trận đối chiếu](../Final/Evidence/TraCuu/Audit.md) liệt kê 36 mã phản hồi.
 - Gói ZIP có 133 tệp, gồm 132 tệp nội dung và [danh mục SHA-256](../Final/Evidence/TraCuu/SHA256SUMS.txt). Tất cả đường dẫn trong danh mục tính từ thư mục `Final` sau khi giải nén.
-- Thư mục [Final](../Final/) có thêm [báo cáo Word](../Final/Report.docx), [giải trình Word](../Final/Response_to_Reviewer.docx) và [danh mục SHA-256](../Final/SHA256SUMS.txt) cho 135 tệp còn lại.
+- Thư mục [Final](../Final/) có thêm [báo cáo Word](../Final/Nhóm03_RevisedReport.docx), [giải trình Word](../Final/Nhóm03_ResponseToReviewer.docx) và [danh mục SHA-256](../Final/SHA256SUMS.txt) cho 135 tệp còn lại.
 
-Mã SHA-256 của `LocalTour-Final.zip` là `78453d6e5d483b472b045d0e9c3ebed574ca7a9c5567b83b6fa6bf8948e5c8b7`.
+Mã SHA-256 của `Nhóm03.zip` là `87af056dffbdc837bb4be31e7f50a45d3ddd632d7879f7a1ad039c630a3a1b9b`.
 
 ## Phạm vi kết quả
 

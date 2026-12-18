@@ -10,7 +10,7 @@ Giải nén [LocalTour-Final.zip](../LocalTour-Final.zip) rồi mở [báo cáo]
 - Gói ZIP có 133 tệp, gồm 132 tệp nội dung và [danh mục SHA-256](../Final/Evidence/TraCuu/SHA256SUMS.txt). Tất cả đường dẫn trong danh mục tính từ thư mục `Final` sau khi giải nén.
 - Thư mục [Final](../Final/) có thêm [báo cáo Word](../Final/Report.docx), [giải trình Word](../Final/Response_to_Reviewer.docx) và [danh mục SHA-256](../Final/SHA256SUMS.txt) cho 135 tệp còn lại.
 
-Mã SHA-256 của `LocalTour-Final.zip` là `b09a5cb488f8b5dc08d04aa9eda9fb94941bc22d8248323c477fcf4dc0f3b397`.
+Mã SHA-256 của `LocalTour-Final.zip` là `78453d6e5d483b472b045d0e9c3ebed574ca7a9c5567b83b6fa6bf8948e5c8b7`.
 
 ## Phạm vi kết quả
 

@@ -1,0 +1,134 @@
+[INFO]  Bootstrapper: Unable to read "package.json" file: Error: ENOENT: no such file or directory, open 'D:\dan\LocalTour_Project\src\package.json'
+[INFO]  Bootstrapper: Platform: win32 x64
+[INFO]  Bootstrapper: Server URL: http://127.0.0.1:9000
+[INFO]  Bootstrapper: Version: 4.4.0
+[INFO]  Bootstrapper: SonarQube server version: 26.11.0
+[INFO]  Bootstrapper: JRE provisioning is supported
+[INFO]  Bootstrapper: Using JRE from the cache
+[INFO]  ScannerEngine: Starting SonarScanner Engine...
+[INFO]  ScannerEngine: Java 21.0.13 Eclipse Adoptium (64-bit)
+[INFO]  ScannerEngine: Load global settings
+[INFO]  ScannerEngine: Load global settings (done) | time=251ms
+[INFO]  ScannerEngine: Server id: 147B411E-AaI32phRRLyCGvTRzidN
+[INFO]  ScannerEngine: Loading required plugins
+[INFO]  ScannerEngine: Load plugins index
+[INFO]  ScannerEngine: Load plugins index (done) | time=83ms
+[INFO]  ScannerEngine: Load/download plugins
+[INFO]  ScannerEngine: Load/download plugins (done) | time=38ms
+[INFO]  ScannerEngine: Load project settings for component key: 'localtour-rc1-c54de06'
+[INFO]  ScannerEngine: Load project settings for component key: 'localtour-rc1-c54de06' (done) | time=36ms
+[INFO]  ScannerEngine: Process project properties
+[INFO]  ScannerEngine: Process project properties (done) | time=23ms
+[INFO]  ScannerEngine: Project key: localtour-rc1-c54de06
+[INFO]  ScannerEngine: Base dir: D:\dan\LocalTour_Project\src
+[INFO]  ScannerEngine: Working dir: D:\dan\LocalTour_Project\src\.scannerwork
+[INFO]  ScannerEngine: Load quality profiles
+[INFO]  ScannerEngine: Load quality profiles (done) | time=256ms
+[INFO]  ScannerEngine: Load active rules
+[INFO]  ScannerEngine: Load active rules (done) | time=556ms
+[INFO]  ScannerEngine: Load analysis cache
+[INFO]  ScannerEngine: Load analysis cache (404) | time=28ms
+[INFO]  ScannerEngine: Preprocessing files...
+[INFO]  ScannerEngine: 3 languages detected in 299 preprocessed files (done) | time=520ms
+[INFO]  ScannerEngine: 0 files ignored because of inclusion/exclusion patterns
+[INFO]  ScannerEngine: 1 directory skipped because of exclusion patterns (content not counted)
+[INFO]  ScannerEngine: 1 file ignored because of scm ignore settings
+[INFO]  ScannerEngine: Loading plugins for detected languages
+[INFO]  ScannerEngine: Load/download plugins
+[INFO]  ScannerEngine: Load/download plugins (done) | time=71ms
+[INFO]  ScannerEngine: Load project repositories
+[INFO]  ScannerEngine: Load project repositories (done) | time=157ms
+[INFO]  ScannerEngine: Indexing files...
+[INFO]  ScannerEngine: Project configuration:
+[INFO]  ScannerEngine:   Excluded sources: **/*.min.js, **/*.min.css, public/uploads/**, storage/**
+[INFO]  ScannerEngine: 299 files indexed (done) | time=483ms
+[INFO]  ScannerEngine: Quality profile for css: Sonar way core
+[INFO]  ScannerEngine: Quality profile for js: Sonar way core
+[INFO]  ScannerEngine: Quality profile for php: Sonar way core
+[INFO]  ScannerEngine: ------------- Run sensors on module LocalTour RC-1 (c54de06)
+[INFO]  ScannerEngine: Load metrics repository
+[INFO]  ScannerEngine: Load metrics repository (done) | time=38ms
+[INFO]  ScannerEngine: Reflections took 118 ms to scan 1 urls, producing 30 keys and 313 values
+[INFO]  ScannerEngine: Sensor IaC YAML File Type Classification Sensor [iac]
+[INFO]  ScannerEngine: Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=7ms
+[INFO]  ScannerEngine: Sensor PHP sensor [php]
+[INFO]  ScannerEngine: Starting PHP symbol indexer
+[INFO]  ScannerEngine: 182 source files to be analyzed
+[INFO]  ScannerEngine: 182/182 source files have been analyzed
+[INFO]  ScannerEngine: Cached information of global symbols will be used for 0 out of 182 files. Global symbols were recomputed for the remaining files.
+[INFO]  ScannerEngine: Starting PHP rules
+[INFO]  ScannerEngine: 182 source files to be analyzed
+[INFO]  ScannerEngine: 166/182 files analyzed, current file: app/controllers/ChangeRequestController.php
+[INFO]  ScannerEngine: 182/182 source files have been analyzed
+[INFO]  ScannerEngine: The PHP analyzer was able to leverage cached data from previous analyses for 0 out of 182 files. These files were not parsed.
+[INFO]  ScannerEngine: Sensor PHP sensor [php] (done) | time=15683ms
+[INFO]  ScannerEngine: Sensor Analyzer for "php.ini" files [php]
+[INFO]  ScannerEngine: Sensor Analyzer for "php.ini" files [php] (done) | time=5ms
+[INFO]  ScannerEngine: Sensor PHPUnit report sensor [php]
+[INFO]  ScannerEngine: No PHPUnit tests reports provided (see 'sonar.php.tests.reportPath' property)
+[INFO]  ScannerEngine: No PHPUnit coverage reports provided (see 'sonar.php.coverage.reportPaths' property)
+[INFO]  ScannerEngine: Sensor PHPUnit report sensor [php] (done) | time=46ms
+[INFO]  ScannerEngine: Sensor IaC hadolint report Sensor [iac]
+[INFO]  ScannerEngine: Sensor IaC hadolint report Sensor [iac] (done) | time=2ms
+[INFO]  ScannerEngine: Sensor Java Config Sensor [iac]
+[INFO]  ScannerEngine: There are no files to be analyzed for the Java language
+[INFO]  ScannerEngine: Sensor Java Config Sensor [iac] (done) | time=0ms
+[INFO]  ScannerEngine: Sensor IaC Docker Sensor [iac]
+[INFO]  ScannerEngine: There are no files to be analyzed for the Docker language
+[INFO]  ScannerEngine: Sensor IaC Docker Sensor [iac] (done) | time=13ms
+[INFO]  ScannerEngine: Sensor HTML [web]
+[INFO]  ScannerEngine: Sensor HTML [web] (done) | time=1159ms
+[INFO]  ScannerEngine: Sensor TextAndSecretsSensor [text]
+[INFO]  ScannerEngine: Available processors: 12
+[INFO]  ScannerEngine: Using 12 threads for analysis.
+[INFO]  ScannerEngine: The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+[INFO]  ScannerEngine: Start fetching files for the text and secrets analysis
+[INFO]  ScannerEngine: Using Git CLI to retrieve dirty files
+[INFO]  ScannerEngine: Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+[INFO]  ScannerEngine: Starting the text and secrets analysis
+[INFO]  ScannerEngine: 209 source files to be analyzed for the text and secrets analysis
+[INFO]  ScannerEngine: 209/209 source files have been analyzed for the text and secrets analysis
+[INFO]  ScannerEngine: Sensor TextAndSecretsSensor [text] (done) | time=1652ms
+[INFO]  ScannerEngine: ------------- Run sensors on project
+[INFO]  ScannerEngine: Sensor JavaScript/TypeScript/CSS analysis [javascript]
+[INFO]  ScannerEngine: Detected os: Windows 11 arch: amd64 alpine: false. Platform: WIN_X64
+[INFO]  ScannerEngine: Deploy location C:\Users\Minht\.sonar\js\node-runtime, tagetRuntime: C:\Users\Minht\.sonar\js\node-runtime\node.exe,  version: C:\Users\Minht\.sonar\js\node-runtime\version.txt
+[INFO]  ScannerEngine: Using embedded Node.js runtime.
+[INFO]  ScannerEngine: Using Node.js executable: 'C:\Users\Minht\.sonar\js\node-runtime\node.exe'.
+[INFO]  ScannerEngine: Memory configuration: OS (16087 MB), Node.js (4288 MB).
+[INFO]  ScannerEngine: gRPC analyze-project server listening on 127.0.0.1:49671
+[INFO]  ScannerEngine: Plugin version: [14.3.0.46350]
+[INFO]  ScannerEngine: Some of the project files were automatically excluded because they looked like generated code. Enable debug logging to see which files were excluded. You can disable bundle detection by setting sonar.javascript.detectBundles=false
+[INFO]  ScannerEngine: Found 0 tsconfig.json file(s): []
+[INFO]  ScannerEngine: 14 source files to be analyzed
+[INFO]  ScannerEngine: 14/14 source files have been analyzed
+[INFO]  ScannerEngine: Hit the cache for 0 out of 13
+[INFO]  ScannerEngine: Miss the cache for 13 out of 13: ANALYSIS_MODE_INELIGIBLE [13/13]
+[INFO]  ScannerEngine: Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=24059ms
+[INFO]  ScannerEngine: Sensor IaC Project Sensor [iac]
+[INFO]  ScannerEngine: Sensor IaC Project Sensor [iac] (done) | time=2ms
+[INFO]  ScannerEngine: Sensor Zero Coverage Sensor
+[INFO]  ScannerEngine: Sensor Zero Coverage Sensor (done) | time=100ms
+[INFO]  ScannerEngine: ------------- Gather SCA dependencies on project
+[INFO]  ScannerEngine: Dependency analysis skipped
+[INFO]  ScannerEngine: SCM Publisher SCM provider for this project is: git
+[INFO]  ScannerEngine: SCM Publisher 209 source files to be analyzed
+[INFO]  ScannerEngine: SCM Publisher 209/209 source files have been analyzed (done) | time=8471ms
+[INFO]  ScannerEngine: CPD Executor 27 files had no CPD blocks
+[INFO]  ScannerEngine: CPD Executor Calculating CPD for 169 files
+[INFO]  ScannerEngine: CPD Executor CPD calculation finished (done) | time=143ms
+[INFO]  ScannerEngine: SCM revision ID 'c54de0676dc8337fdce42628f0df734f793ef953'
+[INFO]  ScannerEngine: Analysis report generated in 399ms, dir size=3.4 MB
+[INFO]  ScannerEngine: Analysis report compressed in 29379ms, zip size=1.8 MB
+[INFO]  ScannerEngine: Analysis report uploaded in 207ms
+[INFO]  ScannerEngine: ANALYSIS SUCCESSFUL, you can find the results at: http://127.0.0.1:9000/dashboard?id=localtour-rc1-c54de06
+[INFO]  ScannerEngine: Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+[INFO]  ScannerEngine: More about the report processing at http://127.0.0.1:9000/api/ce/task?id=98952833-48f3-4aa4-91f1-3dda5c450f39
+[INFO]  ScannerEngine: Analysis total time: 1:28.951 min
+[INFO]  ScannerEngine: SonarScanner Engine completed successfully
+

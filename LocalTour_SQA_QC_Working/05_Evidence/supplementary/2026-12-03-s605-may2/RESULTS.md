@@ -7,7 +7,7 @@ Người thử: Nguyễn Minh Thức. Làm đúng theo [02 – Hướng dẫn c�
 | Mục | Giá trị |
 | --- | --- |
 | Máy | Laptop (MSI Thin 15 B12UC), Windows 11 Pro 24H2 (build 26100) |
-| XAMPP / PHP / MariaDB | XAMPP 8.0.30 (`C:\xampp`, Apache 2.4.58 / MariaDB 10.4.32); PHP CLI/server **8.4.0** (`C:\Users\Minht\.config\herd-lite\bin\php.exe`, đặt qua `PHP_BIN` cho script `install_database.bat`) |
+| XAMPP / PHP / MariaDB | XAMPP 8.0.30 (`C:\xampp`, Apache 2.4.58 / MariaDB 10.4.32); PHP CLI/server **8.4.0** (`C:\Users\<user-1>\.config\herd-lite\bin\php.exe`, đặt qua `PHP_BIN` cho script `install_database.bat`) |
 | Mã nguồn | `git clone https://github.com/kannar04/LocalTour_Project.git`, nhánh `main`, commit `c54de06`, clone lúc 22:04 ngày 03/12/2026, đặt ở `C:\xampp\htdocs\LocalTour_Project` |
 | Database thử | `db_localtour_s605_m2` trên phiên bản MariaDB 10.4.32 cô lập cổng `3306` (không đụng MySQL cổng `3308` đang có sẵn trên máy) |
 | Cách chạy web | Apache của XAMPP, cổng 80 (B10–B11); PHP 8.4.0 built-in server `127.0.0.1:8088` (B12–B16, đổi từ cổng 8080 vì `tomcat8` đang dùng cổng 8080) |

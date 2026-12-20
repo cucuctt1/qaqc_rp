@@ -1,0 +1,13 @@
+# Preserve the exact bytes used by the SHA-256 manifests and release ZIPs.
+/Final/** -text
+"/Change Log/Archive V7/**" -text
+"/Change Log/Archive V1-V6/**" -text
+# Keep working Markdown consistent across checkouts.
+/LocalTour_SQA_QC_Working/README.md text eol=lf
+/LocalTour_SQA_QC_Working/0[1-46]_*/*.md text eol=lf
+# Preserve the original CRLF bytes in these three evidence documents.
+/LocalTour_SQA_QC_Working/01_SQA_Planning/SQA_Plan.md -text
+/LocalTour_SQA_QC_Working/01_SQA_Planning/SQA_Review_and_Audit_Plan.md -text
+/LocalTour_SQA_QC_Working/02_Requirements_and_Design_Quality/Requirements_Review_Record.md -text
+/LocalTour_SQA_QC_Working/01_SQA_Planning/Review_Records/SUPPLEMENT_Code_and_DB_Review_2026-12-02.md text eol=lf
+/handoff/LocalTour_QA_QC_Completion_Master_Plan.md text eol=lf

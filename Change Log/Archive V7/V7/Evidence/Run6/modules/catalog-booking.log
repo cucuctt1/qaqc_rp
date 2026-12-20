@@ -1,0 +1,47 @@
+ddfab9febb55ca86e69b226f6c878b84aad8ea83 2026-12-17T03:28:24.918795+07:00
+MariaDB: 10.4.32-MariaDB loopback port 43461
+Schema input SHA-256: 25ba20c84caabb0002386b4a125fd7e5a53c2b0aec7ce09dcae4877059858e18
+OK        PHP 8.2.12 (C:\xampp\php\php.exe)
+OK        Extension PHP: pdo_mysql, mbstring, curl, openssl, json, fileinfo
+OK        Có file src\.env
+OK        APP_DEBUG=false
+CẢNH BÁO  APP_URL=http://127.0.0.1:53898: mọi link và ảnh dùng địa chỉ này. Link hoặc ảnh trỏ sai thì để trống APP_URL.
+CẢNH BÁO  VNPay sandbox chưa có VNPAY_TMN_CODE / VNPAY_HASH_SECRET (tùy chọn): trang thanh toán hiện "VNPay đang tạm ngưng".
+CẢNH BÁO  VietQR chưa có PAYMENT_BANK_ID / PAYMENT_ACCOUNT_NO hợp lệ (tùy chọn): trang thanh toán hiện "VietQR đang tạm ngưng".
+OK        Kết nối database db_localtour tại 127.0.0.1:43461 (tài khoản root), 10.4.32-MariaDB
+OK        Bảng mã database: utf8mb4_unicode_ci
+OK        Đủ 40 bảng của 42 file 01_schema.sql → 42_map_tours_NTK.sql
+OK        Đủ 184 procedure của 42 file 01_schema.sql → 42_map_tours_NTK.sql
+OK        1 tài khoản quản trị đăng nhập được
+OK        244 lịch khởi hành còn nhận khách
+OK        Ảnh tour: đủ file của 32 ảnh lưu trên máy
+OK        Ghi được thư mục log storage\logs
+OK        Ghi được thư mục ảnh tải lên public\assets\uploads\tours (hiện có 0 ảnh)
+OK        Ghi được thư mục phiên đăng nhập của PHP (<isolated-temp>)
+OK        Có public\index.php, public\router.php (php -S), .htaccess và public\.htaccess (Apache)
+INSTALL_CHECK_EXIT=0
+PASS TC01_CATALOG_MATCHES_27_PUBLIC_RECORDS_AND_SUMMARIES
+PASS TC01_PENDING_AND_REJECTED_TOURS_ARE_NOT_PUBLIC
+PASS TC02_DETAIL_USES_CORRECT_TOUR_AND_ORDERED_CONTENT
+PASS TC02_ONLY_APPROVED_REVIEWS_COUNT_AND_RENDER
+PASS TC02_UNAVAILABLE_OPTIONAL_VALUES_ARE_NOT_INFERRED
+PASS TC05_CHROME_TOTAL_RECALCULATES_PER_GROUP_AND_PER_PERSON
+PASS TC05_STALE_TOTAL_REJECTED_WITHOUT_RESERVING_SEATS
+PASS TC05_ADULT_CHILD_AND_EXTRAS_MATCH_SAVED_TOTAL
+PASS TC08_TWO_SESSIONS_THREE_SEATS_FIRST_HOLDS_TWO_SECOND_TWO_REJECTED_409_ONE_LEFT
+PASS TC06_NONPACKAGED_ORDER_HOLDS_TWO_SEATS_FOR_30_MINUTES
+PASS TC06_PACKAGED_ORDER_USES_PACKAGE_PRICE_AND_HOLDS_ONE_SEAT
+PASS TC06_REPEAT_SUBMISSION_REUSES_ORDER_AND_HOLD
+PASS TC28_PENDING_REFUND: 0
+PASS TC28_ONE_PAYOUT: 1
+PASS TC28_AMOUNTS: 800000	80000	720000
+PASS TC28_BLANK_REFERENCE: reference_required
+PASS TC28_UNVERIFIED_BANK: bank_unverified
+PASS TC28_VERIFY: ok
+PASS TC28_RECORD: ok
+PASS TC28_RECORD_AUDIT: paid	QA-TRANSFER	1
+PASS TC11_EXACT: ok
+PASS TC11_SUBMIT: ok
+PASS TC11_RECONCILIATION: awaiting_reconciliation	awaiting_payment
+PASS TC11_LATE: vietqr_closed
+Disposable MariaDB stopped and temporary data removed.

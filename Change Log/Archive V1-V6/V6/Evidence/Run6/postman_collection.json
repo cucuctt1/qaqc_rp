@@ -1,0 +1,248 @@
+{
+  "info": {
+    "name": "LocalTour Round 1 QA API Regression & Boundary Suite",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Independent Round 1 QA/QC Postman CLI suite verifying functional contracts, boundary values, RBAC, and performance on LocalTour Legacy V1.0 vs Reference."
+  },
+  "variable": [
+    { "key": "base_url", "value": "http://127.0.0.1:8088" },
+    { "key": "tour_1", "value": "c0000000-0000-4000-8000-000000000001" },
+    { "key": "tour_2", "value": "c0000000-0000-4000-8000-000000000002" },
+    { "key": "tour_3", "value": "c0000000-0000-4000-8000-000000000003" },
+    { "key": "tour_4", "value": "c0000000-0000-4000-8000-000000000004" }
+  ],
+  "item": [
+    {
+      "name": "API-01 [FR-01/TC-01] GET /api/tours catalog list",
+      "request": { "method": "GET", "url": "{{base_url}}/api/tours" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Returns 29 approved tours', () => {",
+            "  const j = pm.response.json();",
+            "  pm.expect(j.success).to.eql(true);",
+            "  pm.expect(j.data.tours.length).to.eql(29);",
+            "});",
+            "pm.test('NFR-03 response time < 3000ms', () => pm.expect(pm.response.responseTime).to.be.below(3000));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-02 [FR-06/TC-03] GET /api/tours?q=<100 chars> (exact max keyword boundary)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/tours?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('Exact 100-char keyword must be accepted (HTTP 200)', () => pm.response.to.have.status(200));",
+            "pm.test('JSON success=true', () => pm.expect(pm.response.json().success).to.eql(true));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-03 [FR-06/TC-03] GET /api/tours?q=<101 chars> (over max keyword boundary -> 400)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/tours?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('101-char keyword rejected with HTTP 400', () => pm.response.to.have.status(400));",
+            "pm.test('JSON success=false', () => pm.expect(pm.response.json().success).to.eql(false));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-04 [FR-06/TC-30] GET /api/tours?price_min=650000&price_max=650000 (equal price boundary)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/tours?price_min=650000&price_max=650000" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('price_min == price_max must be accepted (HTTP 200)', () => pm.response.to.have.status(200));",
+            "pm.test('JSON success=true', () => pm.expect(pm.response.json().success).to.eql(true));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-05 [FR-06/TC-30] GET /api/tours?price_min=900000&price_max=500000 (inverted range -> 422)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/tours?price_min=900000&price_max=500000" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('Inverted price range rejected with 422', () => pm.response.to.have.status(422));",
+            "pm.test('JSON success=false', () => pm.expect(pm.response.json().success).to.eql(false));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-06 [FR-15/TC-04] GET /api/compare with 3 valid tours (max boundary = 3)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/compare?ids={{tour_1}},{{tour_2}},{{tour_3}}" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('Comparing 3 tours must succeed (HTTP 200)', () => pm.response.to.have.status(200));",
+            "pm.test('Returns 3 tour headers', () => {",
+            "  const j = pm.response.json();",
+            "  pm.expect(j.success).to.eql(true);",
+            "  pm.expect(j.data.tours.length).to.eql(3);",
+            "});"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-07 [FR-15/TC-04] GET /api/compare with 4 tours (over max -> 422)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/compare?ids={{tour_1}},{{tour_2}},{{tour_3}},{{tour_4}}" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('Comparing 4 tours rejected with 422', () => pm.response.to.have.status(422));",
+            "pm.test('JSON success=false', () => pm.expect(pm.response.json().success).to.eql(false));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-08 [FR-15/TC-04] GET /api/compare with 1 tour (under min -> 422)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/compare?ids={{tour_1}}" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('Comparing 1 tour rejected with 422', () => pm.response.to.have.status(422));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-09 [FR-02/TC-02] GET /api/tours/{{tour_1}} detail & capture schedule_id",
+      "request": { "method": "GET", "url": "{{base_url}}/api/tours/{{tour_1}}" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+            "const j = pm.response.json();",
+            "pm.test('Tour detail has schedules', () => pm.expect(j.data.schedules.length).to.be.above(0));",
+            "const s = j.data.schedules.find(x => Number(x.remaining) >= 1 && Number(x.remaining) <= 10) || j.data.schedules[0];",
+            "if (s) {",
+            "  pm.collectionVariables.set('schedule_id', s.schedule_id);",
+            "  pm.collectionVariables.set('schedule_remaining', String(s.remaining));",
+            "}"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-10 [FR-05/TC-08] GET /api/schedules/{{schedule_id}}/availability?people={{schedule_remaining}} (exact capacity boundary)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/schedules/{{schedule_id}}/availability?people={{schedule_remaining}}" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Booking exact remaining seats must have enough=true', () => {",
+            "  const j = pm.response.json();",
+            "  pm.expect(j.success).to.eql(true);",
+            "  pm.expect(j.data.bookable).to.eql(true);",
+            "  pm.expect(j.data.enough).to.eql(true);",
+            "});"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-11 [FR-34/TC-34] GET /api/tours/{{tour_1}}/comments?page=1 (pagination has_more check)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/tours/{{tour_1}}/comments?page=1" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('has_more is strictly (page * page_size < total)', () => {",
+            "  const j = pm.response.json();",
+            "  const expectedMore = (j.data.page * j.data.page_size) < j.data.total;",
+            "  pm.expect(j.data.has_more).to.eql(expectedMore);",
+            "});"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-12 [FR-31/TC-31] GET /api/social/tours with 60 IDs (exact MAX_IDS=60 boundary)",
+      "request": { "method": "GET", "url": "{{base_url}}/api/social/tours?ids=c0000000-0000-4000-8000-000000000001,c0000000-0000-4000-8000-000000000002,c0000000-0000-4000-8000-000000000003,c0000000-0000-4000-8000-000000000004,c0000000-0000-4000-8000-000000000005,c0000000-0000-4000-8000-000000000006,c0000000-0000-4000-8000-000000000007,c0000000-0000-4000-8000-000000000008,c0000000-0000-4000-8000-000000000009,c0000000-0000-4000-8000-000000000010,c0000000-0000-4000-8000-000000000011,c0000000-0000-4000-8000-000000000012,c0000000-0000-4000-8000-000000000013,c0000000-0000-4000-8000-000000000014,c0000000-0000-4000-8000-000000000015,c0000000-0000-4000-8000-000000000016,c0000000-0000-4000-8000-000000000017,c0000000-0000-4000-8000-000000000018,c0000000-0000-4000-8000-000000000019,c0000000-0000-4000-8000-000000000020,c0000000-0000-4000-8000-000000000021,c0000000-0000-4000-8000-000000000022,c0000000-0000-4000-8000-000000000023,c0000000-0000-4000-8000-000000000024,c0000000-0000-4000-8000-000000000025,c0000000-0000-4000-8000-000000000026,c0000000-0000-4000-8000-000000000027,c0000000-0000-4000-8000-000000000028,c0000000-0000-4000-8000-000000000029,c0000000-0000-4000-8000-000000000030,c0000000-0000-4000-8000-000000000031,c0000000-0000-4000-8000-000000000032,c0000000-0000-4000-8000-000000000033,c0000000-0000-4000-8000-000000000034,c0000000-0000-4000-8000-000000000035,c0000000-0000-4000-8000-000000000036,c0000000-0000-4000-8000-000000000037,c0000000-0000-4000-8000-000000000038,c0000000-0000-4000-8000-000000000039,c0000000-0000-4000-8000-000000000040,c0000000-0000-4000-8000-000000000041,c0000000-0000-4000-8000-000000000042,c0000000-0000-4000-8000-000000000043,c0000000-0000-4000-8000-000000000044,c0000000-0000-4000-8000-000000000045,c0000000-0000-4000-8000-000000000046,c0000000-0000-4000-8000-000000000047,c0000000-0000-4000-8000-000000000048,c0000000-0000-4000-8000-000000000049,c0000000-0000-4000-8000-000000000050,c0000000-0000-4000-8000-000000000051,c0000000-0000-4000-8000-000000000052,c0000000-0000-4000-8000-000000000053,c0000000-0000-4000-8000-000000000054,c0000000-0000-4000-8000-000000000055,c0000000-0000-4000-8000-000000000056,c0000000-0000-4000-8000-000000000057,c0000000-0000-4000-8000-000000000058,c0000000-0000-4000-8000-000000000059,c0000000-0000-4000-8000-000000000060" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('60 unique tour IDs must be accepted (HTTP 200)', () => pm.response.to.have.status(200));",
+            "pm.test('JSON success=true', () => pm.expect(pm.response.json().success).to.eql(true));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-13 [NFR-04/TC-43] POST /api/tours/{{tour_1}}/like without auth -> 401/403",
+      "request": { "method": "POST", "url": "{{base_url}}/api/tours/{{tour_1}}/like" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('Unauthenticated like rejected (401/403)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403]));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-14 [FR-01/NFR-03] GET /api/destinations",
+      "request": { "method": "GET", "url": "{{base_url}}/api/destinations" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('destinations array present', () => pm.expect(pm.response.json().data.destinations).to.be.an('array'));"
+          ]
+        }
+      }]
+    },
+    {
+      "name": "API-15 [FR-01/NFR-03] GET /api/categories",
+      "request": { "method": "GET", "url": "{{base_url}}/api/categories" },
+      "event": [{
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test('HTTP 200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('categories array present', () => pm.expect(pm.response.json().data.categories).to.be.an('array'));"
+          ]
+        }
+      }]
+    }
+  ]
+}

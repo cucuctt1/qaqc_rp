@@ -1,0 +1,131 @@
+01:40:43.427 INFO  Scanner configuration file: [WORK]\sonar-scanner-7.2.0.5079\bin\..\conf\sonar-scanner.properties
+01:40:43.429 INFO  Project root configuration file: NONE
+01:40:43.439 INFO  SonarScanner CLI 7.2.0.5079
+01:40:43.443 INFO  Windows 11 10.0 amd64
+01:40:45.346 INFO  Communicating with SonarQube Community Build 26.11.0.134175
+01:40:45.348 INFO  JRE provisioning is disabled
+01:40:45.348 INFO  Using the java executable 'C:\Program Files\Java\jdk-25\bin\java.exe' from JAVA_HOME
+01:40:45.678 INFO  Starting SonarScanner Engine...
+01:40:45.679 INFO  Java 25 Oracle Corporation (64-bit)
+01:40:47.537 INFO  Load global settings
+01:40:47.611 INFO  Load global settings (done) | time=74ms
+01:40:47.612 INFO  Server id: 147B411E-AaKAI2IiB3eEyZGFD_7P
+01:40:47.874 INFO  Loading required plugins
+01:40:47.874 INFO  Load plugins index
+01:40:47.895 INFO  Load plugins index (done) | time=19ms
+01:40:47.895 INFO  Load/download plugins
+01:40:47.906 INFO  Load/download plugins (done) | time=11ms
+01:40:48.144 INFO  Load project settings for component key: 'localtour-rc2-v5'
+01:40:48.161 INFO  Load project settings for component key: 'localtour-rc2-v5' (done) | time=16ms
+01:40:48.179 INFO  Process project properties
+01:40:48.192 INFO  Process project properties (done) | time=12ms
+01:40:48.205 INFO  Project key: localtour-rc2-v5
+01:40:48.205 INFO  Base dir: [WORK]\rc5\src
+01:40:48.205 INFO  Working dir: [WORK]\working5
+01:40:48.359 INFO  Load quality profiles
+01:40:48.409 INFO  Load quality profiles (done) | time=52ms
+01:40:48.438 INFO  Load active rules
+01:40:48.608 INFO  Load active rules (done) | time=170ms
+01:40:48.615 INFO  Load analysis cache
+01:40:48.659 INFO  Load analysis cache | time=44ms
+01:40:48.751 INFO  Preprocessing files...
+01:40:49.236 INFO  3 languages detected in 300 preprocessed files (done) | time=484ms
+01:40:49.237 INFO  0 files ignored because of scm ignore settings
+01:40:49.238 INFO  Loading plugins for detected languages
+01:40:49.238 INFO  Load/download plugins
+01:40:49.254 INFO  Load/download plugins (done) | time=16ms
+01:40:49.384 INFO  Load project repositories
+01:40:49.487 INFO  Load project repositories (done) | time=102ms
+01:40:49.519 INFO  Indexing files...
+01:40:49.519 INFO  Project configuration:
+01:40:49.851 INFO  300 files indexed (done) | time=332ms
+01:40:49.853 INFO  Quality profile for css: Sonar way core
+01:40:49.853 INFO  Quality profile for js: Sonar way core
+01:40:49.854 INFO  Quality profile for php: Sonar way core
+01:40:49.854 INFO  ------------- Run sensors on module localtour-rc2-v5
+01:40:49.897 INFO  Load metrics repository
+01:40:49.916 INFO  Load metrics repository (done) | time=20ms
+01:40:50.386 INFO  Reflections took 85 ms to scan 1 urls, producing 30 keys and 313 values
+01:40:50.483 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+01:40:50.490 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=8ms
+01:40:50.490 INFO  Sensor PHP sensor [php]
+01:40:50.590 INFO  Starting PHP symbol indexer
+01:40:50.592 INFO  182 source files to be analyzed
+01:40:52.927 INFO  182/182 source files have been analyzed
+01:40:52.927 INFO  Cached information of global symbols will be used for 0 out of 182 files. Global symbols were recomputed for the remaining files.
+01:40:52.946 INFO  Starting PHP rules
+01:40:52.948 INFO  182 source files to be analyzed
+01:40:57.776 INFO  182/182 source files have been analyzed
+01:40:57.776 INFO  The PHP analyzer was able to leverage cached data from previous analyses for 0 out of 182 files. These files were not parsed.
+01:40:57.777 INFO  Sensor PHP sensor [php] (done) | time=7285ms
+01:40:57.777 INFO  Sensor Analyzer for "php.ini" files [php]
+01:40:57.778 INFO  Sensor Analyzer for "php.ini" files [php] (done) | time=1ms
+01:40:57.778 INFO  Sensor PHPUnit report sensor [php]
+01:40:57.778 INFO  No PHPUnit tests reports provided (see 'sonar.php.tests.reportPath' property)
+01:40:57.778 INFO  No PHPUnit coverage reports provided (see 'sonar.php.coverage.reportPaths' property)
+01:40:57.794 INFO  Sensor PHPUnit report sensor [php] (done) | time=16ms
+01:40:57.794 INFO  Sensor IaC hadolint report Sensor [iac]
+01:40:57.795 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+01:40:57.795 INFO  Sensor Java Config Sensor [iac]
+01:40:57.795 INFO  There are no files to be analyzed for the Java language
+01:40:57.795 INFO  Sensor Java Config Sensor [iac] (done) | time=1ms
+01:40:57.795 INFO  Sensor IaC Docker Sensor [iac]
+01:40:57.801 INFO  There are no files to be analyzed for the Docker language
+01:40:57.801 INFO  Sensor IaC Docker Sensor [iac] (done) | time=4ms
+01:40:57.801 INFO  Sensor HTML [web]
+01:40:58.363 INFO  Sensor HTML [web] (done) | time=562ms
+01:40:58.363 INFO  Sensor TextAndSecretsSensor [text]
+01:40:58.385 INFO  Available processors: 16
+01:40:58.385 INFO  Using 16 threads for analysis.
+01:40:58.652 INFO  The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+01:40:58.673 INFO  Start fetching files for the text and secrets analysis
+01:40:58.762 INFO  Using Git CLI to retrieve dirty files
+01:40:58.801 INFO  Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+01:40:58.802 INFO  Starting the text and secrets analysis
+01:40:58.803 INFO  209 source files to be analyzed for the text and secrets analysis
+01:40:58.904 INFO  209/209 source files have been analyzed for the text and secrets analysis
+01:40:58.907 INFO  Sensor TextAndSecretsSensor [text] (done) | time=544ms
+01:40:58.909 INFO  ------------- Run sensors on project
+01:40:59.121 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript]
+01:40:59.818 INFO  'sonar.scanner.skipNodeProvisioning' is set. Skipping embedded Node.js runtime deployment.
+01:40:59.875 INFO  Forcing to use Node.js from the host.
+01:40:59.876 INFO  Using Node.js executable: 'C:\Program Files\nodejs\node.exe'.
+01:41:01.517 INFO  Memory configuration: OS (32581 MB), Node.js (4288 MB).
+01:41:01.530 INFO  gRPC analyze-project server listening on 127.0.0.1:55034
+01:41:01.699 INFO  Plugin version: [14.3.0.46350]
+01:41:03.247 INFO  Some of the project files were automatically excluded because they looked like generated code. Enable debug logging to see which files were excluded. You can disable bundle detection by setting sonar.javascript.detectBundles=false
+01:41:03.383 INFO  Found 0 tsconfig.json file(s): []
+01:41:03.763 INFO  14 source files to be analyzed
+01:41:03.765 INFO  14/14 source files have been analyzed
+01:41:03.772 INFO  Hit the cache for 0 out of 13
+01:41:03.772 INFO  Miss the cache for 13 out of 13: ANALYSIS_MODE_INELIGIBLE [13/13]
+01:41:03.772 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=4652ms
+01:41:03.772 INFO  Sensor Generic Coverage Report
+01:41:03.772 INFO  Parsing [WORK]\coverage.xml
+01:41:03.810 INFO  Imported coverage data for 13 files
+01:41:03.810 INFO  Sensor Generic Coverage Report (done) | time=36ms
+01:41:03.810 INFO  Sensor IaC Project Sensor [iac]
+01:41:03.811 INFO  Sensor IaC Project Sensor [iac] (done) | time=2ms
+01:41:03.812 INFO  Sensor Zero Coverage Sensor
+01:41:03.904 INFO  Sensor Zero Coverage Sensor (done) | time=92ms
+01:41:03.905 INFO  ------------- Gather SCA dependencies on project
+01:41:03.908 INFO  Dependency analysis skipped
+01:41:04.008 INFO  CPD Executor 27 files had no CPD blocks
+01:41:04.008 INFO  CPD Executor Calculating CPD for 169 files
+01:41:04.138 INFO  CPD Executor CPD calculation finished (done) | time=129ms
+01:41:04.142 INFO  SCM revision ID 'ddfab9febb55ca86e69b226f6c878b84aad8ea83'
+01:41:04.557 INFO  Analysis report generated in 334ms, dir size=3.3 MB
+01:41:05.504 INFO  Analysis report compressed in 946ms, zip size=1.8 MB
+01:41:05.575 INFO  Analysis report uploaded in 71ms
+01:41:05.577 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://127.0.0.1:49325/dashboard?id=localtour-rc2-v5
+01:41:05.578 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+01:41:05.578 INFO  More about the report processing at http://127.0.0.1:49325/api/ce/task?id=df2fb4a9-2146-4a80-bfa9-b9ab6a6bb0b0
+01:41:06.027 INFO  Analysis total time: 20.318 s
+01:41:06.049 INFO  SonarScanner Engine completed successfully
+01:41:06.072 INFO  EXECUTION SUCCESS
+01:41:06.073 INFO  Total time: 22.648s

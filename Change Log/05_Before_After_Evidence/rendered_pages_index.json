@@ -1,0 +1,42 @@
+{
+  "revised_total_pages": 109,
+  "baseline_total_pages": 84,
+  "rendered": {
+    "toc": {
+      "revised_page": 2,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p002_toc.png"
+    },
+    "ch2_sqa_diagram": {
+      "revised_page": 5,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p005_ch2_sqa_diagram.png"
+    },
+    "ch2_metrics": {
+      "revised_page": 7,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p007_ch2_metrics.png"
+    },
+    "ch3_sonar_gate": {
+      "revised_page": 5,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p005_ch3_sonar_gate.png"
+    },
+    "ch3_scm": {
+      "revised_page": 2,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p002_ch3_scm.png"
+    },
+    "ch4_uat_crossmap": {
+      "revised_page": 8,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p008_ch4_uat_crossmap.png"
+    },
+    "ch5_coq": {
+      "revised_page": 3,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p003_ch5_coq.png"
+    },
+    "ch5_cmmi": {
+      "revised_page": 3,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p003_ch5_cmmi.png"
+    },
+    "ch5_closed_loop": {
+      "revised_page": 3,
+      "png": "D:\\dan\\qaqc\\rp\\Change Log\\05_Before_After_Evidence\\revised_p003_ch5_closed_loop.png"
+    }
+  }
+}
